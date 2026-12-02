@@ -16,15 +16,16 @@ Education
   
 Skills
 ======
-* programing
+* Programing
   * R is main
   * python and SAS are possible
   * C++ and java are little bit
 
- * certification
-
- * license
- 
+* Certification
+  * Data analysis - (Adsp, Sqld, Dasp ...)
+  
+* license
+  * Preparing to become a Korean actuary
 
 {% comment %}
 Publications
@@ -59,6 +60,10 @@ Service and leadership
   - Honorably discharged as Sergeant
   - Feb 2025 – Aug 2025
 
- * volunteering
-
- * leadership
+* volunteering
+  * NaRanHi GeadGi(Walking Side by Side) - (Assistance and Education for Children with Developmental Disabilities)
+ 
+* leadership
+  * Statistics Department, Class of 2023, Representative of the First Group
+  * Head of Planning, Department of Statistics, Class of 2024
+  * NaRanHi GeadGi(Walking Side by Side) Planning Department
