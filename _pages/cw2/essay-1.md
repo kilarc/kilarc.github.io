@@ -9,6 +9,11 @@ cw2_preview: >-
   It considers legal, political, and economic explanations and argues that differences in trust,
   fairness, and expectations help explain the generational divide.
 author_profile: true
+# Optional image below the age-group survey results.
+# cw2_image:
+#   src: /images/cw2/essay-1-survey.png
+#   alt: "Describe the image"
+#   caption: "Add a caption and source credit if needed"
 ---
 
 [CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
@@ -24,6 +29,8 @@ Now, back to the first question. What answer did you give? In Korea, different a
 ## Legal Perspective
 
 First, let us look at the legal side for statistic: after the reform passed, 63% of people aged 18-29 and 58% in their 30's opposed it, compared with 50% in their 40's, 45% in their 50's, 36% in their 60's, and 24% among those 70 or older (KBS World, 2025). Does the opposition of the young generation not stand out?
+
+{% include cw2-image.html %}
 
 There was also a clear benefit for young people-more exactly, for everyone. The revised law says the state will guarantee stable and continuous payment of the National Pension (National Assembly Budget Office, 2025). Simply, even if the fund runs out and the state has to take debt, the pension is still guaranteed. If young people still oppose the reform, their opposition cannot be explained only by fear of receiving nothing.
 

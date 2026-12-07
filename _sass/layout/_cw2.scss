@@ -29,6 +29,21 @@
       margin-bottom: 0;
     }
   }
+
+  .cw2-feedback {
+    margin-top: 2em;
+    padding: 1em;
+    border: 1px solid var(--global-border-color);
+    border-radius: $border-radius;
+
+    h2 {
+      margin-top: 0;
+    }
+
+    p {
+      margin-bottom: 0;
+    }
+  }
 }
 .cw2-essay-list {
   > li {

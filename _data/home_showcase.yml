@@ -42,13 +42,14 @@ portfolio:
   - title: "FM24 Injury Data"
     description: "Player injury data extraction for football insurance research."
     tags: [FM24, InjuryData, Insurance]
-    url: https://github.com/kilarc/fmsave-fm24
+    url: /portfolio/2026/career-projects/
     # Daniil Komov: https://www.pexels.com/photo/34804005/
     image: /images/home/fm24-research.jpg
     alt: "A laptop displaying data analysis software"
   - title: "Fashion Across Countries"
     description: "Which fashion elements matter most in different countries?"
     tags: [Fashion, Culture, CrossCountry]
+    url: /portfolio/2026/hobby-projects/
     # Pexels: https://www.pexels.com/photo/1884581/
     image: /images/home/fashion-research.jpg
     alt: "Folded clothes and shoes on display shelves"

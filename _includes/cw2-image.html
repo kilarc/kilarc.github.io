@@ -1,0 +1,8 @@
+{% if page.cw2_image.src and page.cw2_image.src != '' %}
+<figure class="cw2-figure">
+  <img src="{{ page.cw2_image.src | relative_url }}" alt="{{ page.cw2_image.alt | escape }}" loading="lazy">
+  {% if page.cw2_image.caption and page.cw2_image.caption != '' %}
+    <figcaption>{{ page.cw2_image.caption | escape }}</figcaption>
+  {% endif %}
+</figure>
+{% endif %}

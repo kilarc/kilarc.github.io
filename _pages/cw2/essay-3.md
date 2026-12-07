@@ -9,6 +9,11 @@ cw2_preview: >-
   misuse of biometric data, and exposure of sensitive locations. It proposes safeguards that
   keep the use of recorded images within its intended public-safety purpose.
 author_profile: true
+# Optional image after the discussion of biometric misuse.
+# cw2_image:
+#   src: /images/cw2/essay-3-biometric-example.png
+#   alt: "Describe the image"
+#   caption: "Add a caption and source credit if needed"
 ---
 
 [CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
@@ -26,6 +31,8 @@ The first hidden cost of video surveillance is the unauthorized access to record
 ## Biometric Misuse: Misidentification and Identity Theft
 
 The second hidden cost is that personal and biometric data collected by cameras can be used in the wrong way. Cameras often collect data of facial recognition. Generally speaking, it helps to identify a criminal suspect or to push the clock-in button in businesses. However, biometric identification systems, including facial and gait recognition, are not always accurate and can mistakenly identify an innocent person. When the results are not accurate, an innocent person can be falsely accused, and a 2025 review demonstrates how identifying a person through facial recognition can lead to wrongful arrests and psychological trauma (Jones, 2025). Since biometric identifiers, such as facial features, are difficult to change once compromised, collecting or using them without a legitimate basis can create serious risks. Simultaneously, a malicious abuser can use the data to impersonate another person. The Federal Bureau of Investigation (FBI, 2025\) recently warned of North Korean IT workers using artificial intelligence and face-swapping technology to hide their identities during online job interviews. Such cases show that personal and biometric information can be used to create a false identity. A report by Microsoft Threat Intelligence (2025) said that, in several cases, manipulated photographs and personal documents had been used to fabricate false professional identities. Although CCTV footage had not been used in these cases, the hackers illustrate how visual information can be used for financial and political gain. If malicious actors gained access to facial images from compromised cameras along with other personal information, the North Korean hackers could potentially misuse these materials to impersonate South Korean job applicants when applying to foreign companies. Therefore, protecting a video means protecting even the identification information contained within it.
+
+{% include cw2-image.html %}
 
 ## Exposure of Sensitive Locations and National Security
 

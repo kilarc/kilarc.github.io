@@ -55,6 +55,13 @@ layout: default
         %}         
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
+
+        {% if page.cw2_essay %}
+          <section id="comments" class="cw2-feedback" aria-labelledby="cw2-feedback-title">
+            <h2 id="cw2-feedback-title">Comments</h2>
+            <p>Peer feedback will appear here.</p>
+          </section>
+        {% endif %}
       </section>
 
       <footer class="page__meta">

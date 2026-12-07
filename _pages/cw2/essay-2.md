@@ -9,6 +9,11 @@ cw2_preview: >-
   It explains how evidence, operator records, and dispute resolution could support claims for medical expenses
   and documented work-related losses.
 author_profile: true
+# Optional image after the introduction, before the section on existing solutions.
+# cw2_image:
+#   src: /images/cw2/essay-2-parking-example.png
+#   alt: "Describe the image"
+#   caption: "Add a caption and source credit if needed"
 ---
 
 [CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
@@ -26,6 +31,8 @@ The problem of illegal parking is greater than an inconvenience. A parked shared
 </figure>
 
 This essay is based on the premise that fines, towing, and collection systems have not been enough to prevent accidents caused by illegally parked shared bicycles and scooters. These measures work before damage occurs, but they offer little once someone has been injured. Therefore, Korea should add a post-damage compensation system to existing preventive policies. Injured pedestrians should be able to claim their medical expenses from the responsible user or the shared-mobility operator. The system should also compensate for certain work-related losses, such as missing a business meeting because of a shared bicycle blocking a road.
+
+{% include cw2-image.html %}
 
 ## Existing Solutions and Their Limits
 {: .cw2-apa-heading}
