@@ -88,7 +88,8 @@
   }
 
   #hcb_file_label .btn-secondary {
-    color: var(--global-text-color);
+    // The theme's shared button rule sets white text with !important.
+    color: var(--global-text-color) !important;
     background-color: var(--global-code-background-color);
     border: 1px solid var(--global-border-color);
     cursor: pointer;
