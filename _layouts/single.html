@@ -17,7 +17,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="page{% if page.cw2_essay %} cw2-page{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date_to_xmlschema }}">{% endif %}
@@ -45,7 +45,22 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
-        {{ content }}
+        {% if page.cw2_essay %}
+          <div class="cw2-reading">
+            <div class="cw2-reading__body">{{ content }}</div>
+            {% assign sidebar_media = page.cw2_media | where: 'placement', 'sidebar' %}
+            {% if sidebar_media.size > 0 %}
+              <aside class="cw2-media" aria-labelledby="cw2-media-title">
+                <h2 id="cw2-media-title">Multimedia</h2>
+                {% for medium in sidebar_media %}
+                  {% include cw2-media.html item=medium %}
+                {% endfor %}
+              </aside>
+            {% endif %}
+          </div>
+        {% else %}
+          {{ content }}
+        {% endif %}
 
         {% include /components/citations.html
             citation=page.citation
@@ -59,7 +74,7 @@ layout: default
         {% if page.cw2_essay %}
           <section id="comments" class="cw2-feedback" aria-labelledby="cw2-feedback-title">
             <h2 id="cw2-feedback-title">Comments</h2>
-            <p>Peer feedback will appear here.</p>
+            {% include cw2-comments.html %}
           </section>
         {% endif %}
       </section>

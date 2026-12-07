@@ -1,0 +1,13 @@
+{% assign commentbox_moderator = site.cw2_commentbox_moderator | default: '' | strip %}
+{% if commentbox_moderator != '' %}
+  {% assign commentbox_page = page.url | absolute_url %}
+  <div id="HCB_comment_box" data-comment-page="{{ commentbox_page | escape }}" aria-live="polite">Loading comments…</div>
+  <script>
+    window.hcb_user = { PAGE: document.getElementById('HCB_comment_box').dataset.commentPage };
+  </script>
+  {% comment %}Options: replies, placeholder labels, profanity filter, dates and newest first. The email field is hidden.{% endcomment %}
+  <script defer src="https://www.htmlcommentbox.com/jread?page={{ commentbox_page | url_encode | escape }}&amp;mod={{ commentbox_moderator | url_encode | escape }}&amp;opts=16662&amp;num=10"></script>
+  <noscript>Enable JavaScript to read and write comments.</noscript>
+{% else %}
+  <p>Comments will open when the comment service is connected.</p>
+{% endif %}

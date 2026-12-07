@@ -9,6 +9,24 @@ cw2_preview: >-
   It explains how evidence, operator records, and dispute resolution could support claims for medical expenses
   and documented work-related losses.
 author_profile: true
+cw2_media:
+  - id: image
+    label: Image
+    placement: sidebar
+    # src: /images/cw2/essay-2-parking-photo.png
+    # alt: "Describe the image"
+    # caption: "Add a caption and source credit if needed"
+  - id: video
+    label: Video
+    placement: sidebar
+    # youtube_id: "ID from a YouTube link"
+    # src: /files/example.mp4
+    # title: "Video title"
+  - id: link
+    label: Related reading
+    placement: sidebar
+    title: "The Korea Herald · Shared e-scooters and e-bikes in Seoul"
+    url: https://www.koreaherald.com/article/10597670
 # Optional image after the introduction, before the section on existing solutions.
 # cw2_image:
 #   src: /images/cw2/essay-2-parking-example.png

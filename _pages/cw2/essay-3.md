@@ -9,6 +9,24 @@ cw2_preview: >-
   misuse of biometric data, and exposure of sensitive locations. It proposes safeguards that
   keep the use of recorded images within its intended public-safety purpose.
 author_profile: true
+cw2_media:
+  - id: image
+    label: Image
+    placement: sidebar
+    # src: /images/cw2/essay-3-camera-photo.png
+    # alt: "Describe the image"
+    # caption: "Add a caption and source credit if needed"
+  - id: video
+    label: Video
+    placement: sidebar
+    # youtube_id: "ID from a YouTube link"
+    # src: /files/example.mp4
+    # title: "Video title"
+  - id: link
+    label: Related reading
+    placement: sidebar
+    title: "Li et al. · Privacy risks in home security cameras"
+    url: https://repository.hkust.edu.hk/ir/Record/1783.1-162075
 # Optional image after the discussion of biometric misuse.
 # cw2_image:
 #   src: /images/cw2/essay-3-biometric-example.png

@@ -1,0 +1,39 @@
+{% assign media_item = include.item %}
+{% if include.id %}
+  {% assign media_item = page.cw2_media | where: 'id', include.id | where: 'placement', 'inline' | first %}
+{% endif %}
+{% if media_item %}
+  <figure class="cw2-media-card">
+    <p class="cw2-media-card__type">{{ media_item.label | escape }}</p>
+    {% case media_item.id %}
+      {% when 'image' %}
+        {% if media_item.src and media_item.src != '' %}
+          <img src="{{ media_item.src | relative_url | escape }}" alt="{{ media_item.alt | escape }}" loading="lazy" decoding="async">
+        {% else %}
+          <p class="cw2-media-card__empty">Image coming soon.</p>
+        {% endif %}
+      {% when 'video' %}
+        {% if media_item.youtube_id and media_item.youtube_id != '' %}
+          <iframe src="https://www.youtube-nocookie.com/embed/{{ media_item.youtube_id | url_encode }}" title="{{ media_item.title | default: 'Essay video' | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        {% elsif media_item.src and media_item.src != '' %}
+          <video src="{{ media_item.src | relative_url | escape }}" controls preload="metadata" aria-label="{{ media_item.title | default: 'Essay video' | escape }}"></video>
+        {% else %}
+          <p class="cw2-media-card__empty">Video coming soon.</p>
+        {% endif %}
+      {% when 'link' %}
+        {% assign media_url_protocol = media_item.url | slice: 0, 8 %}
+        {% if media_url_protocol == 'https://' %}
+          <p><a href="{{ media_item.url | escape }}">{{ media_item.title | default: 'Open source' | escape }}</a></p>
+        {% else %}
+          <p class="cw2-media-card__empty">Related resource coming soon.</p>
+        {% endif %}
+    {% endcase %}
+    {% if media_item.caption and media_item.caption != '' %}
+      <figcaption>{{ media_item.caption | escape }}</figcaption>
+    {% endif %}
+    {% assign credit_protocol = media_item.credit_url | slice: 0, 8 %}
+    {% if media_item.credit and credit_protocol == 'https://' %}
+      <p class="cw2-media-card__credit"><a href="{{ media_item.credit_url | escape }}">{{ media_item.credit | escape }}</a></p>
+    {% endif %}
+  </figure>
+{% endif %}

@@ -9,6 +9,26 @@ cw2_preview: >-
   It considers legal, political, and economic explanations and argues that differences in trust,
   fairness, and expectations help explain the generational divide.
 author_profile: true
+cw2_media:
+  - id: image
+    label: Image
+    placement: sidebar
+    src: /images/home/pension.jpg
+    alt: "Pedestrians and traffic at a Seoul intersection"
+    caption: "Seoul street scene"
+    credit: "Photo by Andre Tran (Pexels)"
+    credit_url: https://www.pexels.com/photo/38837815/
+  - id: video
+    label: Video
+    placement: sidebar
+    # youtube_id: "ID from a YouTube link"
+    # src: /files/example.mp4
+    # title: "Video title"
+  - id: link
+    label: Related reading
+    placement: sidebar
+    title: "KBS World · National Barometer Survey"
+    url: "https://world.kbs.co.kr/service/news_view.htm?Seq_Code=191934&lang=e"
 # Optional image below the age-group survey results.
 # cw2_image:
 #   src: /images/cw2/essay-1-survey.png
