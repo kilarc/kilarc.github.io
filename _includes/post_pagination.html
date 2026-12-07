@@ -1,14 +1,34 @@
 {% include base_path %}
 
-{% if page.previous or page.next %}
+{% assign previous_article = page.previous %}
+{% assign next_article = page.next %}
+{% if page.cw2_essay %}
+  {% assign previous_article = nil %}
+  {% assign next_article = nil %}
+  {% assign essays = site.pages | where_exp: 'essay', 'essay.cw2_essay' | sort: 'cw2_essay' %}
+  {% for essay in essays %}
+    {% if essay.url == page.url %}
+      {% unless forloop.first %}
+        {% assign previous_index = forloop.index0 | minus: 1 %}
+        {% assign previous_article = essays[previous_index] %}
+      {% endunless %}
+      {% unless forloop.last %}
+        {% assign next_article = essays[forloop.index] %}
+      {% endunless %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if previous_article or next_article %}
   <nav class="pagination">
-    {% if page.previous %}
-      <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+    {% if previous_article %}
+      <a href="{{ base_path }}{{ previous_article.url }}" class="pagination--pager" title="{{ previous_article.title | markdownify | strip_html | escape_once }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% endif %}
-    {% if page.next %}
-      <a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+    {% if next_article %}
+      <a href="{{ base_path }}{{ next_article.url }}" class="pagination--pager" title="{{ next_article.title | markdownify | strip_html | escape_once }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% endif %}
