@@ -18,10 +18,7 @@
       {% endif %}
     </p>
   {% endif %}
-  {% if include.preview and summary != '' %}
-    <details class="cw2-preview">
-      <summary>Preview</summary>
-      <p>{{ summary | escape_once }}</p>
-    </details>
+  {% if include.preview %}
+    {% include portfolio-preview.html article=entry summary=summary %}
   {% endif %}
 </li>

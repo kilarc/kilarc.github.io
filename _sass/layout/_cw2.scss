@@ -232,9 +232,34 @@
     }
   }
 
-  > p {
-    margin: 0.45em 0 0;
-    max-width: 70ch;
-    font-size: 0.9em;
+  &__body {
+    display: grid;
+    gap: .75rem;
+    margin-top: .45em;
+
+    > p {
+      margin: 0;
+      max-width: 70ch;
+      font-size: .9em;
+    }
+  }
+
+  &__body--with-image {
+    @include breakpoint($medium) {
+      grid-template-columns: minmax(0, 1fr) clamp(10rem, 20vw, 13rem);
+      align-items: start;
+    }
+  }
+
+  &__thumbnail {
+    display: block;
+    width: 100%;
+    max-width: 13rem;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border: 1px solid var(--global-border-color);
+    border-radius: $border-radius;
+    background-color: var(--global-code-background-color);
   }
 }
