@@ -46,17 +46,24 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {% if page.cw2_essay %}
+          <p class="cw2-comments-jump"><a href="#comments">Jump to comments</a></p>
           <div class="cw2-reading">
             <div class="cw2-reading__body">{{ content }}</div>
-            {% assign sidebar_media = page.cw2_media | where: 'placement', 'sidebar' %}
-            {% if sidebar_media.size > 0 %}
-              <aside class="cw2-media" aria-labelledby="cw2-media-title">
-                <h2 id="cw2-media-title">Multimedia</h2>
-                {% for medium in sidebar_media %}
-                  {% include cw2-media.html item=medium %}
-                {% endfor %}
-              </aside>
-            {% endif %}
+            <aside class="cw2-reading__side" aria-label="Multimedia and comments">
+              {% assign sidebar_media = page.cw2_media | where: 'placement', 'sidebar' %}
+              {% if sidebar_media.size > 0 %}
+                <section class="cw2-media" aria-labelledby="cw2-media-title">
+                  <h2 id="cw2-media-title">Multimedia</h2>
+                  {% for medium in sidebar_media %}
+                    {% include cw2-media.html item=medium %}
+                  {% endfor %}
+                </section>
+              {% endif %}
+              <section id="comments" class="cw2-feedback" aria-labelledby="cw2-feedback-title">
+                <h2 id="cw2-feedback-title">Comments</h2>
+                {% include cw2-comments.html %}
+              </section>
+            </aside>
           </div>
         {% else %}
           {{ content }}
@@ -71,12 +78,6 @@ layout: default
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
 
-        {% if page.cw2_essay %}
-          <section id="comments" class="cw2-feedback" aria-labelledby="cw2-feedback-title">
-            <h2 id="cw2-feedback-title">Comments</h2>
-            {% include cw2-comments.html %}
-          </section>
-        {% endif %}
       </section>
 
       <footer class="page__meta">

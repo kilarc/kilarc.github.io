@@ -1,4 +1,4 @@
-.cw2-page:has(.cw2-media) {
+.cw2-page {
   @include breakpoint($large) {
     padding-inline-end: 0;
   }
@@ -9,11 +9,15 @@
   gap: 1.5rem;
   grid-template-columns: minmax(0, 1fr);
 
-  &:has(.cw2-media) {
-    @include breakpoint($large) {
-      grid-template-columns: minmax(0, 1fr) clamp(10rem, 17vw, 15rem);
-      align-items: start;
-    }
+  @include breakpoint($large) {
+    grid-template-columns: minmax(0, 1fr) clamp(13rem, 23vw, 18rem);
+    align-items: start;
+  }
+}
+
+.cw2-comments-jump {
+  @include breakpoint($large) {
+    display: none;
   }
 }
 
@@ -78,6 +82,23 @@
   margin-block: 1rem;
 }
 
+.cw2-feedback #HCB_comment_box {
+  > h3 {
+    display: none;
+  }
+
+  #hcb_file_label .btn-secondary {
+    color: var(--global-text-color);
+    background-color: var(--global-code-background-color);
+    border: 1px solid var(--global-border-color);
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--global-link-color);
+    }
+  }
+}
+
 .page__content {
   .cw2-apa-heading {
     text-align: center;
@@ -111,13 +132,16 @@
   }
 
   .cw2-feedback {
-    margin-top: 2em;
-    padding: 1em;
+    margin-block-start: 1rem;
+    padding: .7rem;
     border: 1px solid var(--global-border-color);
     border-radius: $border-radius;
+    overflow-wrap: anywhere;
+    scroll-margin-block-start: calc(#{$masthead-height} + .75rem);
 
     h2 {
       margin-top: 0;
+      font-size: 1rem;
     }
 
     p {
