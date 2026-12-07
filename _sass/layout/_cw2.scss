@@ -2,6 +2,11 @@
   @include breakpoint($large) {
     padding-inline-end: 0;
   }
+
+  .page__title {
+    font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+    line-height: 1.15;
+  }
 }
 
 .cw2-reading {
@@ -22,7 +27,24 @@
 }
 
 .cw2-reading__body {
+  font-size: max(15px, .9375rem);
+  line-height: 1.65;
   overflow-wrap: anywhere;
+
+  h2 {
+    font-size: 1.25em;
+  }
+
+  h3,
+  #references {
+    font-size: 1.1em;
+  }
+
+  #references ~ p,
+  .cw2-references p {
+    font-size: max(14px, .875em);
+    line-height: 1.5;
+  }
 }
 
 .page__content .cw2-media {
@@ -83,7 +105,8 @@
 }
 
 .cw2-feedback #HCB_comment_box {
-  > h3 {
+  > h3,
+  #comments_list > #no_comments {
     display: none;
   }
 

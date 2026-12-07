@@ -3,7 +3,22 @@
   {% assign commentbox_page = page.url | absolute_url %}
   <div id="HCB_comment_box" data-comment-page="{{ commentbox_page | escape }}" aria-live="polite">Loading comments…</div>
   <script>
-    window.hcb_user = { PAGE: document.getElementById('HCB_comment_box').dataset.commentPage };
+    (() => {
+      const commentBox = document.getElementById('HCB_comment_box');
+      const commentLabel = 'Enter your comment here';
+      window.hcb_user = { PAGE: commentBox.dataset.commentPage, content_label: commentLabel };
+
+      // The widget adds the marker only for an empty thread and removes it after the first comment.
+      new MutationObserver(() => {
+        const field = commentBox.querySelector('#hcb_form_content');
+        if (!field) return;
+        const emptyMessage = commentBox.querySelector('#comments_list > #no_comments');
+        field.placeholder = emptyMessage
+          ? `${commentLabel}\n${emptyMessage.textContent.trim()}`
+          : commentLabel;
+        field.setAttribute('aria-label', commentLabel);
+      }).observe(commentBox, { childList: true, subtree: true });
+    })();
   </script>
   {% comment %}Options: replies, placeholder labels, profanity filter, dates and newest first. The email field is hidden.{% endcomment %}
   <script defer src="https://www.htmlcommentbox.com/jread?page={{ commentbox_page | url_encode | escape }}&amp;mod={{ commentbox_moderator | url_encode | escape }}&amp;opts=16662&amp;num=10"></script>
