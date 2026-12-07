@@ -87,6 +87,37 @@
     display: none;
   }
 
+  #hcb_form {
+    #hcb_subscribe,
+    small:has(> #hcb_settings) {
+      display: none;
+    }
+
+    > .home-desc {
+      display: flex;
+      justify-content: flex-end;
+      margin-block-start: .45rem;
+      font-size: 0;
+
+      > .home-desc,
+      > .admin-link {
+        display: none;
+      }
+
+      > a {
+        color: var(--global-text-color-light);
+        font-size: .7rem;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+          color: var(--global-text-color);
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+
   #hcb_file_label .btn-secondary {
     // The theme's shared button rule sets white text with !important.
     color: var(--global-text-color) !important;
