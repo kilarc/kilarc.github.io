@@ -8,7 +8,7 @@
       const commentLabel = 'Enter your comment here';
       window.hcb_user = { PAGE: commentBox.dataset.commentPage, content_label: commentLabel };
 
-      // The widget adds the marker only for an empty thread and removes it after the first comment.
+      /* The widget removes the empty marker after the first comment. */
       new MutationObserver(() => {
         const field = commentBox.querySelector('#hcb_form_content');
         if (!field) return;
