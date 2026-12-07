@@ -1,0 +1,19 @@
+---
+layout: archive
+---
+
+<p><a href="{{ '/portfolio/' | relative_url }}">Portfolio</a></p>
+
+{{ content }}
+
+{% assign group_path = page.url | replace_first: '/portfolio/', '_portfolio/' %}
+{% assign entries = site.portfolio | where_exp: 'entry', 'entry.relative_path contains group_path' | sort_natural: 'title' %}
+{% if entries.size > 0 %}
+  <ul class="portfolio-entries">
+    {% for project in entries %}
+      {% include portfolio-entry.html entry=project preview=true %}
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>No projects yet.</p>
+{% endif %}

@@ -5,7 +5,14 @@ permalink: /portfolio/
 author_profile: true
 ---
 
-{% assign projects_by_year = site.portfolio | group_by_exp: 'project', "project.relative_path | split: '/' | slice: 1, 1 | first" %}
+{% assign top_level_projects = '' | split: '' %}
+{% for project in site.portfolio %}
+  {% assign path_parts = project.relative_path | split: '/' %}
+  {% if path_parts.size == 3 %}
+    {% assign top_level_projects = top_level_projects | push: project %}
+  {% endif %}
+{% endfor %}
+{% assign projects_by_year = top_level_projects | group_by_exp: 'project', "project.relative_path | split: '/' | slice: 1, 1 | first" %}
 {% assign years = site.data.portfolio_years %}
 {% for group in projects_by_year %}
   {% assign year_number = group.name | plus: 0 %}
@@ -21,11 +28,15 @@ author_profile: true
   <details class="portfolio-year">
     <summary>{{ year | escape }}</summary>
     <div class="portfolio-year__projects">
-      {% for post in year_group.items reversed %}
-        {% include archive-single.html portfolio_year=true %}
+      {% if year_group.items.size > 0 %}
+        <ul class="portfolio-entries">
+          {% for project in year_group.items reversed %}
+            {% include portfolio-entry.html entry=project %}
+          {% endfor %}
+        </ul>
       {% else %}
         <p>No projects yet.</p>
-      {% endfor %}
+      {% endif %}
     </div>
   </details>
 {% endfor %}

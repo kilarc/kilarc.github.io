@@ -1,0 +1,27 @@
+{% assign entry = include.entry %}
+{% assign period = entry.work_period | default: '' | strip %}
+{% assign publication = entry.published_on | default: '' | strip %}
+{% assign summary = entry.excerpt | markdownify | strip_html | normalize_whitespace %}
+{% assign inline_summary = summary %}
+{% if include.preview %}{% assign inline_summary = '' %}{% endif %}
+<li class="portfolio-entry">
+  <h2><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h2>
+  {% if period != '' or publication != '' or inline_summary != '' %}
+    <p class="portfolio-entry__detail">
+      {% if period != '' %}{{ period | escape }}{% endif %}
+      {% if publication != '' %}
+        {% if period != '' %} · {% endif %}
+        <span>Published <time datetime="{{ publication | date: '%Y-%m-%d' }}">{{ publication | date: '%b %d, %Y' }}</time></span>
+      {% endif %}
+      {% if inline_summary != '' %}
+        {% if period != '' or publication != '' %} · {% endif %}{{ inline_summary | escape_once }}
+      {% endif %}
+    </p>
+  {% endif %}
+  {% if include.preview and summary != '' %}
+    <details class="cw2-preview">
+      <summary>Preview</summary>
+      <p>{{ summary | escape_once }}</p>
+    </details>
+  {% endif %}
+</li>
