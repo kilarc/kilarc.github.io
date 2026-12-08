@@ -7,8 +7,8 @@ cw2_essay: 1
 cw2_preview: >-
   South Korea promised to protect future pensions, yet opposition to its 2025 reform was highest among younger adults. What would it take for them to trust that promise?
 cw2_keywords: [National Pension, Generational fairness, Institutional trust]
-preview_image: /images/cw2/pension-opposition-by-age.png
-preview_image_alt: "Opposition to Korea’s pension reform by age, from 63% among adults aged 18–29 to 24% among those aged 70 and over."
+preview_image: /images/cw2/pension-generations-cover.webp
+preview_image_alt: "AI-generated illustration of a young worker holding a pay statement and an older woman holding a passbook as they talk."
 author_profile: true
 cw2_media:
   - id: video

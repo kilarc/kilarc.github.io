@@ -7,8 +7,8 @@ cw2_essay: 2
 cw2_preview: >-
   What happens after a wrongly parked rental bike or scooter causes harm? We propose a way to document the incident, recover medical costs and assess work-related losses.
 cw2_keywords: [Shared mobility, Pedestrian safety, Compensation]
-preview_image: /images/cw2/essay-2-figure-2.png
-preview_image_alt: "Seoul scooter parking reports rose from 94,181 in 2022 to 141,031 in 2023."
+preview_image: /images/cw2/shared-scooter-curb-ramp-cover.webp
+preview_image_alt: "AI-generated illustration of a wheelchair user facing an orange rental scooter across a curb ramp."
 author_profile: true
 cw2_media:
   - id: video

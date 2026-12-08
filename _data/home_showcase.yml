@@ -23,16 +23,14 @@ portfolio:
     description: "Why the 2025 pension reform divided Koreans by age, even with a legal promise to pay benefits."
     tags: [PensionReform, Generations, Trust]
     url: /portfolio/2026/cw2/essay-1/
-    image: /images/cw2/pension-opposition-by-age.png
-    alt: "Opposition to Korea’s pension reform by age, from 63% among adults aged 18–29 to 24% among those aged 70 and over."
-    fit: contain
+    image: /images/cw2/pension-generations-cover.webp
+    alt: "AI-generated illustration of a young worker holding a pay statement and an older woman holding a passbook as they talk."
   - title: "Shared Bikes, Scooters & Injury Claims"
     description: "After a rental bike or scooter blocks the way, how can someone who is hurt make a claim?"
     tags: [SharedMobility, PedestrianSafety, Compensation]
     url: /portfolio/2026/cw2/essay-2/
-    image: /images/cw2/essay-2-figure-2.png
-    alt: "In Seoul, electric scooter parking complaints increased from 94,181 in 2022 to 141,031 in 2023."
-    fit: contain
+    image: /images/cw2/shared-scooter-curb-ramp-cover.webp
+    alt: "AI-generated illustration of a wheelchair user facing an orange rental scooter across a curb ramp."
   - title: "The Hidden Costs of Image Surveillance"
     description: "A camera can help explain a crash. Who gets to use the image afterward, and for what purpose?"
     tags: [ImageSurveillance, Biometrics, Privacy]
