@@ -1,0 +1,4 @@
+interface:
+  display_name: "어휘 제한 글쓰기"
+  short_description: "AVL 500과 필수 연구용어로 작성하고 유의어 개수까지 검사하며 수정"
+  default_prompt: "$write-with-locked-vocabulary로 허용 어휘만 사용해 유의어 1개와 2개 버전을 작성하고 위반이 없어질 때까지 검사하고 수정해."
