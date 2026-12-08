@@ -23,7 +23,7 @@ cw2_media:
     label: "Related reading"
     placement: sidebar
     title: "Li et al. · What home security camera use can reveal"
-    url: https://repository.hkust.edu.hk/ir/Record/1783.1-162075
+    url: https://hdl.handle.net/1783.1/162075
 ---
 
 [CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
@@ -76,9 +76,9 @@ The camera at the start of the essay can help explain a crash. To keep that bene
 
 Associated Press. (2026, February 27). [South Korea allows Google to export map data after years of frustration over Google Maps](https://apnews.com/article/74d8c4d3e041a055f0bf1524ebdb9149).
 
-Federal Trade Commission. (2023, December 19). [Rite Aid banned from using AI facial recognition after FTC says retailer deployed technology without reasonable safeguards](https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without).
+Federal Trade Commission. (2023, December 19). [Complaint for permanent injunction and other relief in FTC v. Rite Aid Corp.](https://www.ftc.gov/system/files/ftc_gov/pdf/2023190_riteaid_complaint_filed.pdf#page=2). [Associated Press coverage](https://apnews.com/article/e8deb16296d9cef78faca2761b2efb48).
 
-Li, J., Li, Z., Tyson, G., & Xie, G. (2022). [Characterising usage patterns and privacy risks of a home security camera service](https://repository.hkust.edu.hk/ir/Record/1783.1-162075). *IEEE Transactions on Mobile Computing, 21*(7), 2344–2357.
+Li, J., Li, Z., Tyson, G., & Xie, G. (2022). [Characterising usage patterns and privacy risks of a home security camera service](https://hdl.handle.net/1783.1/162075). *IEEE Transactions on Mobile Computing, 21*(7), 2344–2357.
 
 Microsoft Threat Intelligence. (2025, June 30). [Jasper Sleet: North Korean remote IT workers’ evolving tactics to infiltrate organizations](https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/). *Microsoft Security Blog*.
 
