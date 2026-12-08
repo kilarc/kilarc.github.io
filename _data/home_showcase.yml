@@ -20,25 +20,25 @@ personal:
 
 portfolio:
   - title: "National Pension Reform"
-    description: "How younger and older Koreans responded to pension reform."
-    tags: [Pension, SouthKorea, Generations]
+    description: "Why the 2025 pension reform divided Koreans by age, even with a legal promise to pay benefits."
+    tags: [PensionReform, Generations, Trust]
     url: /portfolio/2026/cw2/essay-1/
-    # Andre Tran: https://www.pexels.com/photo/38837815/
-    image: /images/home/pension.jpg
-    alt: "Pedestrians and traffic at a Seoul intersection"
+    image: /images/cw2/pension-opposition-by-age.png
+    alt: "Opposition to Korea’s pension reform by age, from 63% among adults aged 18–29 to 24% among those aged 70 and over."
+    fit: contain
   - title: "Shared Bikes, Scooters & Injury Claims"
-    description: "A compensation process for injuries caused by shared bikes and scooters."
-    tags: [SharedMobility, InjuryClaims, Compensation]
+    description: "After a rental bike or scooter blocks the way, how can someone who is hurt make a claim?"
+    tags: [SharedMobility, PedestrianSafety, Compensation]
     url: /portfolio/2026/cw2/essay-2/
-    image: /images/cw2/essay-2-figure-1.png
-    alt: "Chart of Seoul's towing rate from 2021 to 2023"
+    image: /images/cw2/essay-2-figure-2.png
+    alt: "In Seoul, electric scooter parking complaints increased from 94,181 in 2022 to 141,031 in 2023."
     fit: contain
   - title: "The Hidden Costs of Image Surveillance"
-    description: "Three image surveillance risks and ways to reduce them."
-    tags: [Surveillance, Privacy, PublicSafety]
+    description: "A camera can help explain a crash. Who gets to use the image afterward, and for what purpose?"
+    tags: [ImageSurveillance, Biometrics, Privacy]
     url: /portfolio/2026/cw2/essay-3/
     image: /images/cw2/essay-3-figure-1.png
-    alt: "Street View image with a facility blurred behind trees"
+    alt: "A Naver Map street image blurs a facility while leaving the road and trees visible."
   - title: "FM24 Injury Data"
     description: "Player injury data extraction for football insurance research."
     tags: [FM24, InjuryData, Insurance]

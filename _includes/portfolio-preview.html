@@ -12,7 +12,14 @@
   <details class="cw2-preview">
     <summary>Preview</summary>
     <div class="cw2-preview__body{% if preview_text != '' and thumbnail_path != '' %} cw2-preview__body--with-image{% endif %}">
-      {% if preview_text != '' %}<p>{{ preview_text | escape_once }}</p>{% endif %}
+      {% if preview_text != '' %}
+        <p>
+          {{ preview_text | escape_once }}
+          {% if include.article.cw2_essay and include.article.cw2_keywords.size > 0 %}
+            <br><small>Keywords · {{ include.article.cw2_keywords | join: ' · ' | escape }}</small>
+          {% endif %}
+        </p>
+      {% endif %}
       {% if thumbnail_path != '' %}
         <img class="cw2-preview__thumbnail" src="{{ thumbnail_path | relative_url | escape }}" alt="{{ thumbnail_alt | escape }}" loading="lazy" decoding="async" width="320" height="180">
       {% endif %}

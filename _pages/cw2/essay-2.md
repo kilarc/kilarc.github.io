@@ -5,133 +5,93 @@ redirect_from:
   - /cw2/essay-2/
 cw2_essay: 2
 cw2_preview: >-
-  This essay proposes a compensation process for people harmed by improperly parked shared bicycles or scooters.
-  It explains how evidence, operator records, and dispute resolution could support claims for medical expenses
-  and documented work-related losses.
+  What happens after a wrongly parked rental bike or scooter causes harm? We propose a way to document the incident, recover medical costs and assess work-related losses.
+cw2_keywords: [Shared mobility, Pedestrian safety, Compensation]
+preview_image: /images/cw2/essay-2-figure-2.png
+preview_image_alt: "Seoul scooter parking reports rose from 94,181 in 2022 to 141,031 in 2023."
 author_profile: true
 cw2_media:
-  - id: image
-    label: Image
-    placement: sidebar
-    # src: /images/cw2/essay-2-parking-photo.png
-    # alt: "Describe the image"
-    # caption: "Add a caption and source credit if needed"
   - id: video
-    label: Video
-    placement: sidebar
-    # youtube_id: "ID from a YouTube link"
-    # src: /files/example.mp4
-    # title: "Video title"
+    label: "A sidewalk seen from street level"
+    placement: inline
+    youtube_id: uRafiG3Zh7A
+    title: "KBS News report on shared e-bikes blocking roads"
+    caption: "Notice how a single bike can block the approach to a crosswalk. The report covers removal in Seoul’s Seocho District."
+    credit: "KBS News · Watch on YouTube"
+    credit_url: https://www.youtube.com/watch?v=uRafiG3Zh7A
   - id: link
-    label: Related reading
+    label: "Related reading"
     placement: sidebar
-    title: "The Korea Herald · Shared e-scooters and e-bikes in Seoul"
-    url: https://www.koreaherald.com/article/10597670
-# Optional image after the introduction, before the section on existing solutions.
-# cw2_image:
-#   src: /images/cw2/essay-2-parking-example.png
-#   alt: "Describe the image"
-#   caption: "Add a caption and source credit if needed"
+    title: "Seoul Metropolitan Government · Designated e-scooter parking and towing"
+    url: https://english.seoul.go.kr/seoul-prepares-measures-for-safe-use-of-e-scooters-including-parking-areas-for-personal-mobility/
 ---
 
 [CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
 
 *Junkyo Kim and Kilho Choi*
 
-Shared bicycles and scooters[^1] have made urbanites’ lives more convenient. These personal mobilities help users to reach subway stations, workplaces, and shops without relying on a car. However, this convenience has rather produced a growing problem on Korean sidewalks. When people used shared mobility, many leave their devices wherever that happens to be. As a result, shared bicycles and scooters are left to block sidewalks, cross alleys and other public areas.
+A rented bicycle leaning across a curb ramp may be easy for one person to step around. For someone using a wheelchair, it may mean turning back or entering the road. A fallen scooter creates a different problem at night, when its handlebar can be difficult to see. Seoul pedestrians interviewed by *The Asia Business Daily* described nearly falling or having to change course around parked scooters (The Asia Business Daily, 2020).
 
-The problem of illegal parking is greater than an inconvenience. A parked shared bicycle in front of a crosswalk could force pedestrians into traffic, while a parked shared scooter on the sidewalk could cause them to trip over it. Especially at night, a fallen handlebar is difficult to recognize. One Seoul resident reported seeing improperly parked personal mobilities “about once a day” and falling several times while walking (Asia Business Daily, 2020). Reporting such devices does not always solve the problem quickly. Although residents raised 141,031 complaints through Seoul’s reporting system in 2023, the city’s towing rate fell from 70 percent in 2021 to 44 percent in 2023, and some residents found the illegally parked devices still in the same place (Asia Business Daily, 2024). This delay leaves the personal mobilities on routes and increases the chance of an accident.
+Now suppose someone falls and needs treatment. Towing the scooter clears the next pedestrian’s path, but the person who fell still has a medical bill. We propose a claim process that starts with the rental operator, which can match the incident to a device and a trip. It should cover documented medical expenses and, with stronger evidence, certain financial losses caused by an obstruction. Here, shared bicycles and scooters are conventional bicycles, e-bikes and e-scooters rented through apps.
 
-<figure class="cw2-figure">
-  <figcaption><strong>Figure 1</strong><br><em>Fluctuation of Towing Rates from 2021 to 2023 in Seoul</em></figcaption>
-  <img src="{{ '/images/cw2/essay-2-figure-1.png' | relative_url }}?v=20261125" alt="Chart showing that Seoul’s towing rate fell between 2021 and 2023." loading="lazy">
-  <p class="cw2-figure__note"><em>Note.</em> Source: Asia Business Daily (2024)</p>
-</figure>
+## What towing solves and where it stops
 
-This essay is based on the premise that fines, towing, and collection systems have not been enough to prevent accidents caused by illegally parked shared bicycles and scooters. These measures work before damage occurs, but they offer little once someone has been injured. Therefore, Korea should add a post-damage compensation system to existing preventive policies. Injured pedestrians should be able to claim their medical expenses from the responsible user or the shared-mobility operator. The system should also compensate for certain work-related losses, such as missing a business meeting because of a shared bicycle blocking a road.
+Seoul introduced complaint-based towing and designated parking areas for scooters. The designated spaces give riders somewhere to leave a scooter, while towing deals with hazards that have already been reported (Seoul Metropolitan Government, 2021). A study in Gangnam found that the areas around buildings, crossings and parking zones were associated with different patterns of towing. Its findings suggest that where the city provides parking matters to how the system works (Kim & Kim, 2026).
 
-{% include cw2-image.html %}
+{% include cw2-media.html id="video" %}
 
-## Existing Solutions and Their Limits
-{: .cw2-apa-heading}
-
-Local governments have tried to solve illegal parking in several ways. The most common responses have been to fine users or remove improperly parked personal mobilities. Seoul introduced a towing system in 2021\. Under this system, the devices left near subway stations, bus stops, crosswalks, or on sidewalks can be collected. Operators are charged a towing fee of 40,000 won and a storage fee of 700 won per thirty minutes (Korea JoongAng Daily, 2026).[^2] Seoul has also expanded priority towing zones and protections zones for children, seniors, and people with disabilities (Asia Business Daily, 2024). More recently, the city has attempted to make operators take responsibility by assessing them based on complaints, accident records, relocation speed, and public satisfaction (Korea JoongAng Daily, 2026).
-
-Yet the results leave room for improvements. Seoul received 141,031 complaints through its parking-violation reporting system in 2023, which was a 49.7 percent increase from 94,181 complaints in 2022 (Asia Business Daily, 2024). The number shows that, rather than people’s becoming familiarized with the reporting system, many citizens still see parking the personal mobilities in undesignated zone as a dire problem.
+In 2023, Seoul recorded 141,031 scooter parking complaints, up from 94,181 in 2022. Over a different period, the number of tows as a share of complaints fell from 70% in 2021 to 44% in 2023 (The Asia Business Daily, 2024). Read the two figures together. More reports tell us that people were flagging more obstructions, while the lower towing share shows that a report did not necessarily result in a tow. Neither measure counts injuries or records whether pedestrians were compensated.
 
 <figure class="cw2-figure">
-  <figcaption><strong>Figure 2</strong><br><em>Increase in Parking Violation Reports Between 2022 and 2023</em></figcaption>
-  <img src="{{ '/images/cw2/essay-2-figure-2.png' | relative_url }}?v=20261125" alt="Chart comparing parking violation reports in 2022 and 2023." loading="lazy">
-  <p class="cw2-figure__note"><em>Note.</em> Source: Asia Business Daily (2024)</p>
+  <img src="{{ '/images/cw2/essay-2-figure-1.png' | relative_url }}" alt="Towing as a share of electric scooter parking complaints fell from 70% in 2021 to 44% in 2023." loading="lazy">
+  <figcaption><strong>Figure 1.</strong> Seoul’s reported towing share fell by 26 percentage points. <a href="https://view.asiae.co.kr/en/article/2024041817251735049">Source: <em>The Asia Business Daily</em> (2024)</a>.</figcaption>
 </figure>
-
-Several reasons suggest why preventive measures have not worked well. First, fines may too low to effectively influence users’ behavior. If a user is in a hurry, just leaving a bicycle nearby may seem much easier than finding a designated parking area. Second, simply removing (or towing) shared bicycles and scooters parked in violation of the regulations does not help a victim severely injured by the devices. Third, it is impossible to have all the workers who are assigned to collect and park the shared devices search every street, alley, and subway entrance 24/7. Finally, responsibility is unclear. The rider, the operator, and sometimes the city may all be involved. When an accident occurs, an injured pedestrian may not know who should reimburse his or her medical expenses or how to make a claim.
-
-A recent study also points out that Seoul’s complaint-based towing process is mainly reactive. In other words, the city usually acts after someone reports a problem, which means there can be a delay before the obstruction is addressed (Journal of Korean Society of Transportation, 2026). This delay matters since a shared bicycle may block a sidewalk for hours before collected, and during that time a pedestrian could be a victim.
-
-## The Need for Post-Damage Compensation and Related Procedures
-{: .cw2-apa-heading}
-
-Because prevention has not fully solved the problem, Korea needs a stronger system for dealing with harm after it occurs. This does not mean that fines and towing are useless. They should remain important. On the other hand, a fair policy needs to protect those who accidentally were damaged by an illegally-parked shared bicycle or scooter. The procedures for post-damage compensation needs to be simple, based on evidence and to be used by everyone.
-
-### Procedure for Medical Expenses
-
-When a pedestrian is injured because of an improperly parked personal mobilities, the first step is to document the accident. If the injured person receives medical treatment, he or she should keep all receipts and medical records, including the doctor’s prescriptions. The photographs of the device, its location, and the surrounding area should also be taken. If possible, the victim should record the time, the device’s serial number, the operator’s name, and any security cameras near the accident point. This evidence is important because the injured person must show that the device was parked in an undesignated zone in a dangerous way.
-
-The second step is accident reporting. The victim should report the accident through the company’s operating app or customer-service center and, if necessary, also to the local government or police. The company already has information about the user who rented the device and the time when its use ended. In many cases, the return location can also be checked. Therefore, user records, trip records and return photos should be kept after an accident report. Leaving these records can make it harder for a user to remain unidentified or avoid responsibility for their mistake just because the device was shared.
-
-The third step is compensation claiming. The victim submits medical receipts, photos, a simple explanation of the accident and the evidence they have collected to the operating company. The company should be given a certain investigation period, such as thirty days. If the investigation identifies the last user and finds that the user was at fault, the medical costs should be paid by that user. However, there are also cases where responsibility occurs for the company. If the company received a report that the sidewalk was blocked but did not move the device within a reasonable time, it should share the responsibility. In the case where the company has the technology to check the user but cannot check who the user was, the company should also take responsibility.
-
-If agreement between the company and the victim is not made, the case should be linked to a simple procedure for dispute solving. Evidence review can be done at a court dealing with small claims, a consumer dispute mediation institution or a committee in charge of compensation for shared vehicles. Preparing this process is more realistic than requiring all victims to file a full civil lawsuit. Even if the injury is minor, medical costs, time when the victim could not work and stress can be a large burden. Therefore, the process should be made simple so that ordinary citizens can actually request compensation.
 
 <figure class="cw2-figure">
-  <figcaption><strong>Figure 3</strong><br><em>Proposed Compensation Procedure for Medical Expense Compensation</em></figcaption>
-  <img src="{{ '/images/cw2/essay-2-figure-3.png' | relative_url }}" alt="Flowchart showing the proposed medical expense compensation procedure." loading="lazy">
+  <img src="{{ '/images/cw2/essay-2-figure-2.png' | relative_url }}" alt="Seoul electric scooter parking complaints rose from 94,181 in 2022 to 141,031 in 2023." loading="lazy">
+  <figcaption><strong>Figure 2.</strong> Scooter parking reports rose by nearly half in one year. The figures count reports, including complaints from people who were not injured. <a href="https://view.asiae.co.kr/en/article/2024041817251735049">Source: <em>The Asia Business Daily</em> (2024)</a>.</figcaption>
 </figure>
 
-### Procedure for Work-Related Losses
+Seoul also announced closer oversight of how operators respond to complaints and collect abandoned devices (Korea JoongAng Daily, 2026). Measures like these can help the city reduce risk before an incident. The process below addresses what happens after an incident and sets out responsibilities we think the city and operators should adopt.
 
-Among the damages caused by illegal parking, there is also financial damage. Let’s show the one example, a situation could be thought of where a worker is driving for an important appointment with a client but cannot pass through a narrow alley because a shared bicycle is illegally parked there. The worker has to stop, reverse or find another road, and becomes late during this process. The situation can then continue to the client cancelling the meeting, the company losing a contract and the worker being dismissed. In this case, the damage is a financial loss related to work, rather than a physical injury.
+## If a pedestrian has medical expenses
 
-At present, a special procedure applying to this situation is not well known. Making a civil claim under general tort law is possible in theory, but the process of proving it is difficult. This is because the worker needs to show the relation that the illegally parked bicycle made the delay, the delay made the worker miss the meeting, and through this, a loss that can be checked as an amount of money occurred. The dismissal also needs to be shown as connected to this loss, not to other problems inside the workplace. Therefore, a clear process for checking these connections is needed.
-
-The procedure for this can be organized as follows. First, the victim secures evidence right after the incident. Here, photos of the blocked road, navigation records with the time marked, messages about the appointment and communications exchanged with the client or employer can be included. Afterwards, the victim makes a compensation claim to the operating company with an explanation of which device blocked the passage and how the delay occurred because of it. Lastly, an independent institution, such as a dispute mediation institution or a court handling small claims, judges the validity of the claim.
-
-However, receiving compensation should not be made possible just with the fact that the person was late. The person making the claim should also have acted reasonably. For example, they should have allowed enough travel time, tried to contact the client and considered another route if possible. Several factors can influence a dismissal, so the compensation range should also be limited to the loss clearly caused by the obstruction. For example, if there is a specific loss, such as a commission the worker did not receive, it would be easier to calculate than the total value of future employment. Through this, actual victims can be protected while exaggerated claims can also be reduced.
+1. **Document the incident when it is safe to do so.** After seeking care, keep medical records and receipts. A wide photo can show how the device blocked the path. A closer photo can capture the operator’s name or the device number. Note the time and place.
+2. **Send one report to the operator.** The operator should acknowledge it, preserve the trip record and any end-of-trip photo, and match them to the incident. It can contact the last rider or provide records through an appropriate official process. The pedestrian should be able to start a claim without knowing who last rented the device.
+3. **Review responsibility and offer a way to dispute the outcome.** If the evidence shows a rider created the hazard, the rider may bear responsibility under the proposed system. An operator that failed to act on a prior report within a reasonable time should also have its role reviewed. The claimant should get a written decision about the documented medical costs, with access to independent review if the evidence or decision is disputed.
 
 <figure class="cw2-figure">
-  <figcaption><strong>Figure 4</strong><br><em>Proposed Compensation Procedure for Work-Related Losses</em></figcaption>
-  <img src="{{ '/images/cw2/essay-2-figure-4.png' | relative_url }}" alt="Flowchart showing the proposed compensation procedure for work-related losses." loading="lazy">
+  <img src="{{ '/images/cw2/mobility-medical-claim.png' | relative_url }}" alt="Medical expenses: document the incident, report the obstruction, submit a claim and review responsibility." width="1000" height="749" loading="lazy">
+  <figcaption><strong>Figure 3.</strong> Adapted from the authors’ medical-expense flowchart. The operator is the point of contact because it can connect evidence from the scene with the trip record.</figcaption>
 </figure>
 
-## Conclusion
-{: .cw2-apa-heading}
+## If an obstruction costs someone income
 
-Illegally parked shared bicycles and kickboards have become a serious problem affecting pedestrian safety. Citizens’ experiences of almost falling, finding sidewalks blocked and facing dangerous situations at night show that this problem is connected to daily life (Asia Business Daily, 2020). Cities in Korea have responded through fines, towing, designated parking areas and an increase in collection workers. However, from the point that complaints continue to increase, these preventive measures alone can be considered insufficient (Asia Business Daily, 2024; Korea JoongAng Daily, 2026).
+Imagine that a bicycle blocks a narrow road and a worker misses a meeting as a result. The client cancels, and the worker loses a commission that can be documented. There are several links to check between the obstruction and the loss. A photograph may show why traffic stopped. It cannot show why the client cancelled or what the worker would have earned.
 
-Therefore, a clear compensation system should be prepared together with preventive measures. The aim is to let victims record the accident, report it to the operating company and then claim medical costs through a simple process. Companies should keep user and trip records and identify the responsible user where possible. If they did not move a reported hazard, they should also share the responsibility. For work-related losses, whether compensation should be given must be judged after checking the connection between the illegally parked device, the delay and the financial loss through evidence.
+The proposed process would ask the worker to report the obstruction and submit time-stamped route records, meeting messages and evidence of the amount lost. An independent reviewer would then check whether the delay caused the loss and whether the worker took reasonable steps to reduce it, such as contacting the client or taking an available detour. Missed pay or a lost commission with a documented amount is easier to assess than future earnings after a dismissal, which can have several causes.
 
-In future research, it is necessary to check how often these devices cause injuries to pedestrians and what kinds of injuries happen most often. It should also examine whether requiring operating companies to have insurance can make compensation simpler, and whether accident reports through apps and return photos can be used as reliable evidence. This research can help prepare a system that goes further than moving abandoned devices and protects the people who use the same sidewalks every day.
+<figure class="cw2-figure">
+  <img src="{{ '/images/cw2/mobility-work-loss-claim.png' | relative_url }}" alt="Work-related losses: collect evidence, make a claim and seek independent review." width="1000" height="601" loading="lazy">
+  <figcaption><strong>Figure 4.</strong> Adapted from the authors’ work-loss flowchart. Independent review checks the connection between an obstruction, the delay and the documented financial loss.</figcaption>
+</figure>
+
+## What happens after the sidewalk is cleared?
+
+Clear parking rules and faster collection make shared bicycles and scooters safer to live with. A claim process would give people somewhere to go when prevention fails. Starting with the operator would make it easier to connect a medical bill or other loss to the device and the trip. Independent review would give claimants a way to challenge a rejection and limit payments to losses the evidence supports. A pilot could test how often bystanders are hurt, whether trip records and parking photos help establish what happened, and whether operator insurance would make valid claims easier to resolve.
 
 ## References
-{: .cw2-apa-heading}
 
 <div class="cw2-references" markdown="1">
 
-Asia Business Daily. (2020, June 2). *Report: “I almost fell” electric scooter ‘illegal parking’ causes pedestrian inconvenience.* [https\://view.asiae.co.kr/en/article/2020052211222948554](https://view.asiae.co.kr/en/article/2020052211222948554)
+Kim, J., & Kim, S. (2026). [Analyzing factors influencing shared e-scooter towing based on building-adjacent characteristics: A case study of Gangnam-gu, Seoul](https://www.jkst.or.kr/articles/article/mVM2/). *Journal of Korean Society of Transportation, 44*(4), 624–640.
 
-Asia Business Daily. (2024, April 22). Colliding and tripping … the nuisance of ‘unauthorized parking’ of electric scooters. *The Asia Business Daily.* [https\://www\.asiae.co.kr/en/article/2024041 817251735049](https://www.asiae.co.kr/en/article/2024041%20817251735049)
+Korea JoongAng Daily. (2026, October 5). [Seoul tightens oversight of e-scooter operators, abandoned devices](https://www.koreajoongangdaily.com/korea/seoul-tightens-oversight-of-escooter-operators-abandoned-devices/12904966).
 
-Journal of Korean Society of Transportation. (2026, August 31). Analyzing factors influencing shared e-scooter towing based on building and neighborhood characteristics. *Journal of Korean Society of Transportation.* [https\://www\.jkst.or.kr/articles/article/mVM2/](https://www.jkst.or.kr/articles/article/mVM2/)
+Seoul Metropolitan Government. (2021, October 21). [Seoul prepares measures for safe use of e-scooters, including parking areas for personal mobility](https://english.seoul.go.kr/seoul-prepares-measures-for-safe-use-of-e-scooters-including-parking-areas-for-personal-mobility/).
 
-Korea JoongAng Daily. (2026, October 5). Seoul tightens oversight of e-scooter operators, abandoned devices. *The Korea JoongAng Daily.* [https\://www\.koreajoongangdaily.com/korea/seoul-tightens-oversight-of-escooter-operators-abandoned-devices/12904966](https://www.koreajoongangdaily.com/korea/seoul-tightens-oversight-of-escooter-operators-abandoned-devices/12904966)
+The Asia Business Daily. (2020, June 2). [“I almost fell”: Electric scooter illegal parking causes pedestrian inconvenience](https://view.asiae.co.kr/en/article/2020052211222948554).
 
-Korea Herald. (2025, October 21). Do Seoulites really need e-scooters or e-bikes? The city isn’t sure. *The Korea Herald.* [https\://www\.koreaherald.com/article/10597670](https://www.koreaherald.com/article/10597670)
-
-Seoul Economic Daily. (2026, September 15). Seoul weighs towing fees for shared e-bikes, drawing industry pushback. *The Seoul Economic Daily.* [https\://en.sedaily.com/technology/2026/09/15/seo ul-weighs-towing-fees-for-shared-e-bikes-drawing](https://en.sedaily.com/technology/2026/09/15/seo%20ul-weighs-towing-fees-for-shared-e-bikes-drawing)
+The Asia Business Daily. (2024, April 22). [Colliding and tripping: The nuisance of unauthorized abandoned kickboards](https://view.asiae.co.kr/en/article/2024041817251735049).
 
 </div>
-
-[^1]: In this essay, *shared bicycles and scooters* refer to conventional bicycles, electric bicycles, and electric scooters that users can rent through dedicated applications.
-
-[^2]: Other cities such as Daejeon and Suwon have used similar methods. They have designated parking zones, required users to take photos after parking, and increased the number of workers who collect shared bicycles and electric scooters placed in undesignated zones.
