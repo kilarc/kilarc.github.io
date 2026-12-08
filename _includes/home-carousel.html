@@ -45,7 +45,7 @@
           {% else %}
             <div class="home-carousel__card">
           {% endif %}
-            <img class="home-carousel__image{% if slide.fit == 'contain' %} home-carousel__image--contain{% endif %}" src="{{ slide.image | relative_url }}" alt="{{ slide.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async">
+            <img class="home-carousel__image{% if slide.fit == 'contain' %} home-carousel__image--contain{% elsif slide.image_focus == 'top' %} home-carousel__image--top{% endif %}" src="{{ slide.image | relative_url }}" alt="{{ slide.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async">
             <div class="home-carousel__caption">
               <h3 data-slide-title>{{ slide.title | escape }}</h3>
               {% if slide.description %}<p>{{ slide.description | escape }}</p>{% endif %}

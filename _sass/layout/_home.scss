@@ -146,6 +146,10 @@ $home-column-gap: 2rem;
   object-fit: cover;
 }
 
+.home-carousel__card .home-carousel__image--top {
+  object-position: center top;
+}
+
 .home-carousel__card .home-carousel__image--contain {
   background: #f5f6f8;
   object-fit: contain;
