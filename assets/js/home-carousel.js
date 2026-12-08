@@ -50,7 +50,7 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
     musicPlayer.hidden = true;
     musicCover.hidden = false;
     musicToggle.textContent = "▶";
-    musicToggle.setAttribute("aria-label", "Play sample track");
+    musicToggle.setAttribute("aria-label", `Play ${musicToggle.closest("[data-music]").querySelector("[data-slide-title]").textContent}`);
     playingMusic = false;
   }
 

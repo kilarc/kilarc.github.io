@@ -28,9 +28,9 @@
               <div>
                 <h3 data-slide-title>{{ slide.title | escape }}</h3>
                 <p>{{ slide.description | escape }}</p>
-                <a href="{{ slide.url | escape }}">YouTube Music <span aria-hidden="true">↗</span></a>
+                <a href="{{ slide.url | escape }}">YouTube <span aria-hidden="true">↗</span></a>
               </div>
-              <button class="home-music__toggle" type="button" data-music-toggle="{{ slide.youtube_id | escape }}" aria-label="Play sample track" hidden>▶</button>
+              <button class="home-music__toggle" type="button" data-music-toggle="{{ slide.youtube_id | escape }}" aria-label="Play {{ slide.title | escape }}" hidden>▶</button>
             </div>
           </div>
         {% else %}
@@ -49,7 +49,13 @@
             <div class="home-carousel__caption">
               <h3 data-slide-title>{{ slide.title | escape }}</h3>
               {% if slide.description %}<p>{{ slide.description | escape }}</p>{% endif %}
-              {% if slide.photo_credit %}<small>Photo by {{ slide.photo_credit | escape }} · {{ slide.photo_license | escape }} · cropped</small>{% endif %}
+              {% if slide.photo_credit %}
+                {% if slide.url %}
+                  <small>Photo by {{ slide.photo_credit | escape }} · {{ slide.photo_license | escape }} · cropped</small>
+                {% else %}
+                  <small>Photo by <a href="{{ slide.photo_source | escape }}">{{ slide.photo_credit | escape }}</a> · <a href="{{ slide.photo_license_url | escape }}">{{ slide.photo_license | escape }}</a> · cropped</small>
+                {% endif %}
+              {% endif %}
               {% if slide.tags and slide.tags != empty %}
                 <ul class="home-carousel__tags" aria-label="Project keywords">
                   {% for tag in slide.tags %}

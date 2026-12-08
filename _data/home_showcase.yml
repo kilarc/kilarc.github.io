@@ -1,22 +1,28 @@
 personal:
-  - title: "Feather"
-    description: "Nujabes · Sample track"
-    url: https://music.youtube.com/watch?v=hQ5x8pHoIPA
-    youtube_id: hQ5x8pHoIPA
+  - title: "Smells Like Teen Spirit"
+    description: "Nirvana · Nevermind"
+    url: https://www.youtube.com/watch?v=hTWKbfoikeg
+    youtube_id: hTWKbfoikeg
     # Robin Godefridi: https://www.pexels.com/photo/37173060/
     image: /images/home/music.jpg
     alt: "A vinyl record on a turntable"
-  - title: "Football"
-    description: "Matchday under the lights"
-    # Siarhei Nester: https://www.pexels.com/photo/28827841/
-    image: /images/home/football.jpg
-    alt: "A football match in a stadium under floodlights"
-  - title: "Photo journal"
-    description: "Instagram · Sample link"
-    url: https://www.instagram.com/
-    # Andrea De Santis: https://www.pexels.com/photo/8692830/
-    image: /images/home/photo-journal.jpg
-    alt: "A Seoul street lit by shop signs at night"
+  - title: "Stadio Olimpico"
+    description: "AS Roma vs HJK Helsinki · Europa League, 2022"
+    image: /images/home/as-roma-stadio-olimpico.webp
+    alt: "The pitch and stands of Rome’s Stadio Olimpico before an AS Roma match under floodlights."
+    photo_credit: "Vincenzo.togni"
+    photo_source: "https://commons.wikimedia.org/wiki/File:The_Stadio_Olimpico_di_Roma_before_the_match_AS_Roma_vs_HJK_Helsinki_(2022).jpg"
+    photo_license: "CC BY-SA 4.0"
+    photo_license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  - title: "Instagram"
+    description: "@c_kilh"
+    url: https://www.instagram.com/c_kilh/
+    image: /images/home/paris-street-fashion.webp
+    alt: "Two people in streetwear on a Paris street, photographed by Toni Malfilatre."
+    photo_credit: "Toni Malfilatre"
+    photo_source: "https://www.pexels.com/photo/street-style-fashion-in-paris-urban-setting-28751291/"
+    photo_license: "Pexels License"
+    photo_license_url: "https://www.pexels.com/license/"
 
 portfolio:
   - title: "National Pension Reform"
@@ -45,17 +51,17 @@ portfolio:
     url: /portfolio/2026/cw2/essay-3/
     image: /images/cw2/essay-3-figure-1.png
     alt: "A Naver Map street image blurs a facility while leaving the road and trees visible."
-  - title: "FM24 Injury Data"
-    description: "Player injury data extraction for football insurance research."
-    tags: [FM24, InjuryData, Insurance]
-    url: /portfolio/2026/career-projects/
+  - title: "Football Injury Insurance with FM24"
+    description: "When could clubs in the EPL and K League 1 afford a premium their insurer would accept?"
+    tags: [FM24, ActuarialModeling, FootballInsurance]
+    url: /portfolio/2026/career-projects/fm24-injury-data/
     # Daniil Komov: https://www.pexels.com/photo/34804005/
     image: /images/home/fm24-research.jpg
     alt: "A laptop displaying data analysis software"
   - title: "Fashion Across Countries"
-    description: "Which fashion elements matter most in different countries?"
-    tags: [Fashion, Culture, CrossCountry]
-    url: /portfolio/2026/hobby-projects/
+    description: "What echoes of clothing history show up in the language of brands across seven countries?"
+    tags: [Fashion, TextAnalysis, ClothingHistory]
+    url: /portfolio/2026/hobby-projects/fashion-across-countries/
     # Pexels: https://www.pexels.com/photo/1884581/
     image: /images/home/fashion-research.jpg
     alt: "Folded clothes and shoes on display shelves"
