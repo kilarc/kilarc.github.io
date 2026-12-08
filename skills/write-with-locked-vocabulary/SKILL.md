@@ -1,8 +1,6 @@
 ---
-{
-  "name": "write-with-locked-vocabulary",
-  "description": "Write or rewrite English using only AVL ranks 1–500 and essential research terms, lock the first one or two synonymous choices per meaning, and check and revise until no vocabulary violations remain. Use for strict word lists, AVL 500, no synonym rotation, or one-choice and two-choice versions. Apply the limit to articles, pronouns, prepositions, auxiliaries and all other function words too."
-}
+name: write-with-locked-vocabulary
+description: "Write with AVL ranks 1-500 and essential research terms. Lock the first one or two synonyms per meaning. Check every word, including function words, and revise until no violations remain."
 ---
 
 # Write with locked vocabulary
