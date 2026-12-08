@@ -1,0 +1,45 @@
+.page__content {
+  .research-figure {
+    display: block;
+    margin: 1rem 0 1.65rem;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: $border-radius;
+    }
+
+    figcaption {
+      margin: 0.55rem 0 0;
+      font-family: inherit;
+      font-size: 0.8em;
+      color: inherit;
+    }
+  }
+
+  .research-photo-pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+    gap: 1rem;
+    margin: 1.1rem 0 1.65rem;
+
+    .research-figure {
+      margin: 0;
+
+      img {
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+        background: var(--global-border-color);
+      }
+    }
+  }
+
+  .research-background {
+    margin: 1.25rem 0;
+
+    summary {
+      cursor: pointer;
+    }
+  }
+}

@@ -18,7 +18,7 @@
           {% if include.article.cw2_essay and include.article.cw2_keywords.size > 0 %}
             <br><small>Keywords · {{ include.article.cw2_keywords | join: ' · ' | escape }}</small>
           {% endif %}
-          {% if include.article.cw2_essay and home_card.photo_credit %}
+          {% if home_card.photo_credit and thumbnail_path == home_card.image %}
             <br><small>Photo by <a href="{{ home_card.photo_source | escape }}">{{ home_card.photo_credit | escape }}</a> · <a href="{{ home_card.photo_license_url | escape }}">{{ home_card.photo_license | escape }}</a> · cropped</small>
           {% endif %}
         </p>
