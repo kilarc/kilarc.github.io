@@ -7,8 +7,8 @@ cw2_essay: 1
 cw2_preview: >-
   South Korea promised to protect future pensions, yet opposition to its 2025 reform was highest among younger adults. What would it take for them to trust that promise?
 cw2_keywords: [National Pension, Generational fairness, Institutional trust]
-preview_image: /images/cw2/pension-generations-cover.webp
-preview_image_alt: "AI-generated illustration of a young worker holding a pay statement and an older woman holding a passbook as they talk."
+preview_image: /images/cw2/seoul-older-couple-photo.webp
+preview_image_alt: "An older couple walks with canes up a hillside street in Seoul."
 author_profile: true
 cw2_media:
   - id: video
@@ -48,7 +48,7 @@ The amendment sets the nominal income replacement rate, the share of earnings th
 In a March 2025 survey of 1,001 adults, however, 63% of respondents aged 18–29 opposed the reform. Opposition declined across each successive age group, reaching 24% among those aged 70 and over (KBS World, 2025; Yonhap News Agency, 2025). The steady decline matters because it gives us more to explain than a single split between “young” and “old.” The poll describes who opposed the reform. It does not establish why they did so.
 
 <figure class="cw2-figure">
-  <img src="{{ '/images/cw2/pension-opposition-by-age.png' | relative_url }}" alt="Opposition by age: 18–29, 63%; 30–39, 58%; 40–49, 50%; 50–59, 45%; 60–69, 36%; 70 and over, 24%." width="1200" height="675" loading="lazy">
+  <img src="{{ '/images/cw2/pension-opposition-excel.png' | relative_url }}" alt="Opposition by age: 18–29, 63%; 30–39, 58%; 40–49, 50%; 50–59, 45%; 60–69, 36%; 70 and over, 24%." width="1150" height="708" loading="lazy">
   <figcaption><strong>Figure 1.</strong> Opposition fell by 39 percentage points from the youngest to the oldest group. This was one survey conducted March 24–26, 2025. <a href="https://www.yna.co.kr/view/AKR20250327089700001">Source: National Barometer Survey figures reported by Yonhap</a>.</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ Look at the debate after the vote, though. Younger lawmakers from several partie
 The National Pension fund reported a strong return in 2025. Yet a separate Korea Employers Federation survey cited by Kim (2026) found that only 30.8% of respondents in their twenties and 25.3% of those in their thirties said they trusted the pension system. That survey asked about trust, whereas the March poll asked about support for a specific reform. The two results cannot tell us whether the same individuals both distrusted the system and opposed the bill. They do suggest that a good investment year can coexist with serious doubts among younger contributors.
 
 <figure class="cw2-figure">
-  <img src="{{ '/images/cw2/pension-trust-twenties-thirties.png' | relative_url }}" alt="In a separate survey, 30.8% of respondents in their twenties and 25.3% in their thirties said they trusted the National Pension." width="1200" height="675" loading="lazy">
+  <img src="{{ '/images/cw2/pension-trust-excel.png' | relative_url }}" alt="In a separate survey, 30.8% of respondents in their twenties and 25.3% in their thirties said they trusted the National Pension." width="1150" height="517" loading="lazy">
   <figcaption><strong>Figure 2.</strong> Fewer than one in three respondents in either age group said they trusted the system. This survey asked a different question from Figure 1. <a href="https://en.sedaily.com/finance/2026/02/23/young-koreans-distrust-national-pension-despite-record">Source: Korea Employers Federation survey, reported in <em>Seoul Economic Daily</em></a>.</figcaption>
 </figure>
 

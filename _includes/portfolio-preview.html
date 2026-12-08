@@ -1,9 +1,9 @@
 {% assign preview_text = include.summary | default: '' | strip %}
+{% assign home_card = site.data.home_showcase.portfolio | where: 'url', include.article.url | first %}
 {% assign thumbnail_path = include.article.preview_image | default: '' | strip %}
 {% if thumbnail_path != '' %}
   {% assign thumbnail_alt = include.article.preview_image_alt | default: '' %}
 {% else %}
-  {% assign home_card = site.data.home_showcase.portfolio | where: 'url', include.article.url | first %}
   {% assign thumbnail_path = home_card.image | default: '' %}
   {% assign thumbnail_alt = home_card.alt | default: '' %}
 {% endif %}
@@ -17,6 +17,9 @@
           {{ preview_text | escape_once }}
           {% if include.article.cw2_essay and include.article.cw2_keywords.size > 0 %}
             <br><small>Keywords · {{ include.article.cw2_keywords | join: ' · ' | escape }}</small>
+          {% endif %}
+          {% if include.article.cw2_essay and home_card.photo_credit %}
+            <br><small>Photo by <a href="{{ home_card.photo_source | escape }}">{{ home_card.photo_credit | escape }}</a> · <a href="{{ home_card.photo_license_url | escape }}">{{ home_card.photo_license | escape }}</a> · cropped</small>
           {% endif %}
         </p>
       {% endif %}

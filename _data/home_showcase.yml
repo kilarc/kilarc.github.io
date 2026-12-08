@@ -23,14 +23,22 @@ portfolio:
     description: "Why the 2025 pension reform divided Koreans by age, even with a legal promise to pay benefits."
     tags: [PensionReform, Generations, Trust]
     url: /portfolio/2026/cw2/essay-1/
-    image: /images/cw2/pension-generations-cover.webp
-    alt: "AI-generated illustration of a young worker holding a pay statement and an older woman holding a passbook as they talk."
+    image: /images/cw2/seoul-older-couple-photo.webp
+    alt: "An older couple walks with canes up a hillside street in Seoul."
+    photo_credit: "Theodore Nguyen"
+    photo_source: "https://www.pexels.com/photo/elderly-couple-walking-in-seoul-street-32028728/"
+    photo_license: "Pexels License"
+    photo_license_url: "https://www.pexels.com/license/"
   - title: "Shared Bikes, Scooters & Injury Claims"
     description: "After a rental bike or scooter blocks the way, how can someone who is hurt make a claim?"
     tags: [SharedMobility, PedestrianSafety, Compensation]
     url: /portfolio/2026/cw2/essay-2/
-    image: /images/cw2/shared-scooter-curb-ramp-cover.webp
-    alt: "AI-generated illustration of a wheelchair user facing an orange rental scooter across a curb ramp."
+    image: /images/cw2/rental-scooter-sidewalk-photo.webp
+    alt: "A green and white Lime rental scooter parked on a pedestrian sidewalk."
+    photo_credit: "Ivan Radic"
+    photo_source: "https://commons.wikimedia.org/wiki/File:Lime_electric_scooter_for_rent_parked_on_a_sidewalk_(50722767922).jpg"
+    photo_license: "CC BY 2.0"
+    photo_license_url: "https://creativecommons.org/licenses/by/2.0/"
   - title: "The Hidden Costs of Image Surveillance"
     description: "A camera can help explain a crash. Who gets to use the image afterward, and for what purpose?"
     tags: [ImageSurveillance, Biometrics, Privacy]
