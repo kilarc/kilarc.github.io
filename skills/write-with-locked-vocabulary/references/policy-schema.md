@@ -1,54 +1,81 @@
-# Policy and annotation schema
+# Task contract
 
-Use UTF-8 text and JSON. Character offsets are Python Unicode character indices in the exact UTF-8 text, read without newline conversion. Do not normalize line endings after annotation.
+Use UTF-8 files. Preserve exact text bytes when calculating SHA256 and annotation offsets. Offsets are Python Unicode character positions, not byte offsets. Freeze the policy and vocabulary before revision; changing them requires a real user-authorized condition change and a new declared contract.
+
+## Generic lexicon
+
+```json
+{
+  "source": "The actual user-specified list, sample or criterion",
+  "case_sensitive": false,
+  "entries": [
+    {"lemma": "study", "forms": ["studies"]},
+    {"lemma": "examine", "forms": ["examines", "examined"]}
+  ]
+}
+```
+
+There is no required name, rank system or entry count. List only authorized forms. If the user permits only exact sample forms, treat each observed form as a lexical choice unless an explicitly approved lemma map groups them. Do not infer derivations or alternate spellings.
 
 ## Policy
 
 ```json
 {
-  "technical": [
-    {"text": "injury", "lemma": "injury", "reason": "Player injury outcome studied in the source"},
-    {"text": "injuries", "lemma": "injury", "reason": "Explicit plural of the same necessary research term"}
+  "declaration": "적용 조건 1: 지정 목록의 단어만 사용. 2: 같은 의미의 첫 단어 하나만 유지. 3: 예외 없음.",
+  "conditions_declared_to_user": true,
+  "conditions": [
+    {"id": "vocabulary", "original": "지정 목록만", "interpreted": "lexicon.json에 명시된 형태만 허용", "validator": "vocabulary"},
+    {"id": "synonyms", "original": "유의어 하나", "interpreted": "문맥상 같은 의미는 첫 lemma 하나로 고정", "validator": "synonyms"},
+    {"id": "exceptions", "original": "예외 없이", "interpreted": "허용 목록 밖 예외 없음", "validator": "exceptions"}
   ],
-  "protected": [
-    {"text": "EPL", "kind": "name", "source": "Exact league identifier from the source"}
-  ],
+  "exception_mode": "none",
+  "exceptions": [],
+  "synonym_cap": 1,
   "concepts": {
-    "research-action": {"meaning": "Examine a research question in this context", "lemmas": ["examine", "investigate"]},
-    "player-injury": {"meaning": "A player injury", "lemmas": ["injury"]}
-  }
+    "research-action": {"meaning": "Examine this research question", "lemmas": ["examine", "analyze"]}
+  },
+  "forbidden": [],
+  "required": [],
+  "max_occurrences": {},
+  "extra_checks": {}
 }
 ```
 
-List each allowed technical inflection; do not infer derivatives. A multiword exception must be a genuine fixed technical term, never a drafted clause or a way to smuggle connecting words into the list. Prefer an accepted technical abbreviation where possible. The validator rejects ordinary function words added as technical terms.
+Declare the conditions in the actual conversation before setting `conditions_declared_to_user` true. This is an audit record, not a substitute for showing them. Each condition must bind to `vocabulary`, `synonyms`, `exceptions`, `scope`, `inflections`, `case`, `forbidden`, `required`, `max_occurrences`, or `extra:<id>`. Use the corresponding built-in field or a registered custom check; never leave a condition unbound.
 
-Protected kinds: `name`, `citation`, `reference`, `identifier`, `unit`, `notation`. Require exact source literals and provenance. Exclude these literal source strings from synonym counts; they are not stylistic alternatives. Do not auto-exempt quoted prose, capitalized words, bibliography-like lines or entire reference sections. Preserve actual source numerals and mathematical relationships independently.
+Omit `synonym_cap` or set it to null when no synonym cap was requested. Positive integers are supported. A cap is per contextual meaning, not a cap on repetitions. Without a cap, semantic annotation is not required just for vocabulary checking.
 
-Define a contextual concept for every ordinary/technical lexical choice. Group actual synonyms together; do not invent different concepts to evade a cap. Distinct senses may use separate concepts. Count lemmas, not appearances or inflections. Review phrase-level paraphrases manually as well; the script verifies the declared sense map rather than discovering all synonyms.
+Ordinary numerals and punctuation are outside lexical-word matching. Declare this scope explicitly. If the user's conditions include numeric tokens, formatting, sentence structure or another rule not captured by the built-in gate, register an `extra:<id>` checker instead of pretending the vocabulary gate covers it.
 
-## Ledger
+### Exception decisions
 
-Run `inventory` for exact offsets and SHA256 first. Every token not protected or purely numeric requires one annotation:
+Default `exception_mode` is `none`, which disallows every exception even if a list was accidentally populated with an approval. Under `approved-only`, only entries with `decision: approved` and an actual user approval record can apply:
+
+```json
+{"id":"term-1","text":"injury","lemma":"injury","kind":"term","decision":"approved","approval":"Exact user message permitting this term"}
+```
+
+Use `kind: literal` only for an explicitly approved exact name/citation/notation string that is excluded from matching. A term remains part of synonym checks. Use `decision: rejected` or `pending` to preserve a proposal for auditing without granting permission. Never invent approval, infer it from silence or recycle approval from a different task. If an otherwise rejected string is already part of the original allowed vocabulary, its normal in-list use remains permitted; the rejection denies only an exception.
+
+## Ledger for synonym checks
 
 ```json
 {
-  "text_sha256": "SHA256_OF_EXACT_DRAFT_BYTES",
+  "text_sha256": "SHA256_OF_EXACT_TEXT_BYTES",
   "semantic_review_complete": true,
   "occurrences": [
-    {"start": 0, "end": 7, "lemma": "examine", "concept": "research-action"},
-    {"start": 8, "end": 15, "lemma": "injury", "concept": "player-injury"}
-  ]
+    {"start":0,"end":7,"lemma":"examine","concept":"research-action"}
+  ],
+  "additional_checks": {}
 }
 ```
 
-Only mark the review complete after inspecting actual contextual meanings, including near-synonyms and multiword paraphrases. This flag records the agent's review; it does not turn code into a semantic classifier. Recheck after every edit. Missing, duplicate, stale, wrong-offset or unreviewed annotations fail validation.
+Every checked token requires one annotation when a synonym cap is active. Perform real contextual review before setting the review flag. Missing/duplicate annotations, wrong offsets, changed text hashes and invented concept membership fail. Contextual grouping and point-by-point meaning preservation remain the authoring agent's responsibility.
 
-## Locks
+## Additional conditions
 
-`lock` retains the first distinct permitted lemma(s) per concept from the initial full draft. It can freeze the first choices even when the initial draft contains later synonym violations: the next check requires removing those later choices. Out-of-list words must be fixed before freezing. Do not overwrite locks.
+Register `extra_checks: {"rule-id": {"sha256":"SHA256_OF_ACTUALLY_EXECUTED_CHECKER", "description":"What it checks"}}` and bind a condition to `extra:rule-id`. Execute the checker, then put its actual result in `ledger.additional_checks["rule-id"]` with `passed`, `text_sha256`, and `checker_sha256`. The gate requires an exact successful match; it does not execute arbitrary paths or trust a stale success. Never fabricate a checker result.
 
-An initial draft must cover every source point before freezing, because a concept absent at that stage has no chosen word. Freeze policy and lexicon hashes with the locks. For genuinely new user-authorized source content, start a new expanded task rather than silently resetting the previous locks.
+## Final output
 
-## Artifact scope
-
-Include every editable prose field from the exported artifact in reading order. Protect literal source references only at exact span level. Compare all final source points, quantities, negation, comparisons, conditions, uncertainty and technical distinctions against the original. Approximate wording is allowed; missing content is not. A passing earlier draft cannot certify a changed final file.
+After final text checks, show each declared condition with its compliance result. Do not claim a hidden exception is necessary. If the user rejects an optional exception, continue under the unchanged rule with simpler or approximate wording, preserving each source point as closely as permitted.
