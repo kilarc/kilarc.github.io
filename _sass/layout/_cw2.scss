@@ -263,3 +263,25 @@
     background-color: var(--global-code-background-color);
   }
 }
+
+.page__content .cw2-feedback > details {
+  > summary {
+    cursor: pointer;
+
+    > h2 {
+      display: inline;
+    }
+  }
+
+  &:not([open]) > summary > .click-hint--close {
+    display: none;
+  }
+
+  &[open] > summary {
+    margin-block-end: .6rem;
+  }
+}
+
+.click-hint--close {
+  color: var(--global-text-color-light);
+}

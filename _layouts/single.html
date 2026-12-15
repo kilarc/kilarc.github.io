@@ -100,8 +100,22 @@ layout: default
                 </section>
               {% endif %}
               <section id="comments" class="cw2-feedback" aria-labelledby="cw2-feedback-title">
-                <h2 id="cw2-feedback-title">Comments</h2>
-                {% include cw2-comments.html %}
+                <details>
+                  <summary><h2 id="cw2-feedback-title">Comments</h2> <small class="click-hint">(Click to open)</small><small class="click-hint--close">(Click to close)</small></summary>
+                  {% include cw2-comments.html %}
+                </details>
+                <script>
+                  (() => {
+                    const openComments = () => {
+                      if (location.hash === '#comments') document.querySelector('#comments > details').open = true;
+                    };
+                    openComments();
+                    window.addEventListener('hashchange', openComments);
+                    document.querySelector('a[href="#comments"]')?.addEventListener('click', () => {
+                      document.querySelector('#comments > details').open = true;
+                    });
+                  })();
+                </script>
               </section>
             </aside>
           </div>
