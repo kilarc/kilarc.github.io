@@ -173,6 +173,49 @@
   line-height: 1.4;
 }
 
+.cw2-reader__media button.cw2-image-zoom {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.cw2-image-dialog {
+  position: fixed;
+  inset: 0;
+  width: max-content;
+  max-width: min(94vw, 80rem);
+  max-height: 94dvh;
+  margin: auto;
+  padding: 0.65rem;
+  border: 1px solid var(--global-border-color);
+  border-radius: 0.55rem;
+  color: var(--global-text-color);
+  background: var(--global-bg-color);
+}
+
+.cw2-image-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.76);
+}
+
+.cw2-image-dialog form {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 0.5rem;
+}
+
+.cw2-image-dialog img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(94dvh - 4rem);
+  margin: 0 auto;
+  object-fit: contain;
+}
+
 :is(.cw2-reader, .cw2-profile--media-open) .cw2-reader__media iframe {
   display: block;
   width: 100%;

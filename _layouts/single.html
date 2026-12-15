@@ -84,6 +84,10 @@ layout: default
                     <button type="button" data-cw2-step="1">Next <span aria-hidden="true">→</span></button>
                   </nav>
                   <div class="cw2-reader__source">{{ content }}</div>
+                  <dialog class="cw2-image-dialog" aria-label="Expanded image">
+                    <form method="dialog"><button type="submit" autofocus>Close</button></form>
+                    <img alt="">
+                  </dialog>
                 </div>
                 <script defer src="{{ '/assets/js/cw2-reader.js' | relative_url }}?v={{ cw2_reader_version }}"></script>
               {% else %}

@@ -9,7 +9,9 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   imageDialog?.addEventListener("click", (event) => {
     if (event.target === imageDialog) imageDialog.close();
   });
-  imageDialog?.addEventListener("close", () => expandedImage.removeAttribute("src"));
+  imageDialog?.addEventListener("close", () => {
+    if (!imageDialog.open) expandedImage.removeAttribute("src");
+  });
   const buttons = Array.from(navigation.querySelectorAll("[data-cw2-step]"));
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const layout = reader.closest(".cw2-reading");
