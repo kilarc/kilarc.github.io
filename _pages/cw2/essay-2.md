@@ -22,13 +22,12 @@ cw2_media:
   - id: link
     label: "Related reading"
     placement: sidebar
+    section: what-towing-solves-and-where-it-stops
     title: "Seoul Metropolitan Government · Designated e-scooter parking and towing"
     url: https://english.seoul.go.kr/seoul-prepares-measures-for-safe-use-of-e-scooters-including-parking-areas-for-personal-mobility/
 ---
 
-[CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
-
-*Junkyo Kim and Kilho Choi*
+<p class="cw2-byline"><em>Choi Kilho and Junkyo Kim</em></p>
 
 A rented bicycle leaning across a curb ramp may be easy for one person to step around. For someone using a wheelchair, it may mean turning back or entering the road. A fallen scooter creates a different problem at night, when its handlebar can be difficult to see. Seoul pedestrians interviewed by *The Asia Business Daily* described nearly falling or having to change course around parked scooters (The Asia Business Daily, 2020).
 

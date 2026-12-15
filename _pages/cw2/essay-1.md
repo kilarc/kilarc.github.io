@@ -14,6 +14,7 @@ cw2_media:
   - id: video
     label: "What changed in 2025"
     placement: sidebar
+    section: what-a-legal-guarantee-resolves
     youtube_id: MXo_BUaU9DI
     title: "Arirang News explains South Korea’s pension reform"
     caption: "Watch how the contribution rate and pension formula changed. The survey below shows who was least convinced."
@@ -22,6 +23,7 @@ cw2_media:
   - id: image
     label: "Seoul, South Korea"
     placement: sidebar
+    section: introduction
     src: /images/home/pension.jpg
     alt: "Pedestrians and traffic on a street in Seoul."
     credit: "Photo by Andre Tran (Pexels)"
@@ -29,13 +31,12 @@ cw2_media:
   - id: link
     label: "Related reading"
     placement: sidebar
+    section: what-a-legal-guarantee-resolves
     title: "National Assembly Budget Office · A guide to the 2025 amendment"
     url: https://korea.nabo.go.kr/En/report/findAnalysisAllInfo.do?bbsId=BMSR00154&boardId=3368&boardId=3370&boardId=3373&key=2510020001&pageIndex=3
 ---
 
-[CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
-
-*Kilho Choi*
+<p class="cw2-byline"><em>Choi Kilho</em></p>
 
 Imagine you are in your twenties, earning ₩3.09 million a month. Under South Korea’s 2025 pension reform, a new worker on that salary would pay about ₩54 million more over 40 years and receive about ₩22 million more in pension payments after retirement, according to one estimate (Kim, 2025). The state also puts its promise to pay pensions into law. Would that promise make you more comfortable paying the higher contribution?
 

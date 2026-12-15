@@ -22,13 +22,12 @@ cw2_media:
   - id: link
     label: "Related reading"
     placement: sidebar
+    section: who-can-see-a-recording
     title: "Li et al. · What home security camera use can reveal"
     url: https://hdl.handle.net/1783.1/162075
 ---
 
-[CW2 essays]({{ '/portfolio/2026/cw2/' | relative_url }})
-
-*Jun Kyo Kim and Kilho Choi*
+<p class="cw2-byline"><em>Choi Kilho and Jun Kyo Kim</em></p>
 
 After a traffic accident, you might be glad that a camera recorded what happened. If the same camera records every time you leave your building, you might ask who can watch those recordings and what they can learn about you. You usually have little say in either decision when you are the person being filmed.
 
