@@ -4,6 +4,7 @@ permalink: /portfolio/2026/cw2/essay-2/
 redirect_from:
   - /cw2/essay-2/
 cw2_essay: 2
+cw2_byline: Choi Kilho and Junkyo Kim
 cw2_preview: >-
   Therefore, Korea should add a post-damage compensation system to existing preventive policies.
 cw2_keywords: ["medical expenses", "work-related losses", "compensation"]
@@ -27,8 +28,6 @@ cw2_media:
 
 <h2 id="1-introduction">1. Introduction</h2>
 
-<p class="cw2-byline"><em>Choi Kilho and Junkyo Kim</em><br>Department of English Education and Department of Statistics<br>Hankuk University of Foreign Studies<br>Critical Writing (2) – Wed 3 4<br>Prof. Garrett Dehond<br>November 2, 2026</p>
-
 <p>Shared bicycles and scooters<sup><a id="note-ref-1" href="#note-1">[1]</a></sup> have made urbanites’ lives more convenient. These personal mobilities help users to reach subway stations, workplaces, and shops without relying on a car. However, this convenience has rather produced a growing problem on Korean sidewalks. When people used shared mobility, many leave their devices wherever that happens to be. As a result, shared bicycles and scooters are left to block sidewalks, cross alleys and other public areas.</p>
 
 <p>The problem of illegal parking is greater than an inconvenience. A parked shared bicycle in front of a crosswalk could force pedestrians into traffic, while a parked shared scooter on the sidewalk could cause them to trip over it. Especially at night, a fallen handlebar is difficult to recognize. One Seoul resident reported seeing improperly parked personal mobilities “about once a day” and falling several times while walking (Asia Business Daily, 2020).</p>
@@ -38,7 +37,7 @@ cw2_media:
 <figure class="cw2-figure">
   <figcaption><strong>&lt;Figure 01&gt;</strong> <em>Fluctuation of Towing Rates from 2021 to 2023 in Seoul</em></figcaption>
   <img src="/images/cw2/essay-2-figure-1.png" alt="Fluctuation of Towing Rates from 2021 to 2023 in Seoul — 2021: 70%, 2023: 44%." loading="lazy">
-  <p class="cw2-figure__note">Source: Asia Business Daily (2024)</p>
+  <p class="cw2-figure__note">Seoul’s reported towing share fell by 26 percentage points. <a href="https://view.asiae.co.kr/en/article/2024041817251735049">Source: <em>The Asia Business Daily</em> (2024)</a>.</p>
 </figure>
 
 <p>This essay is based on the premise that fines, towing, and collection systems have not been enough to prevent accidents caused by illegally parked shared bicycles and scooters. These measures work before damage occurs, but they offer little once someone has been injured. Therefore, Korea should add a post-damage compensation system to existing preventive policies. Injured pedestrians should be able to claim their medical expenses from the responsible user or the shared-mobility operator. The system should also compensate for certain work-related losses, such as missing a business meeting because of a shared bicycle blocking a road.</p>
@@ -54,7 +53,7 @@ cw2_media:
 <figure class="cw2-figure">
   <figcaption><strong>&lt;Figure 02&gt;</strong> <em>Increase in Parking Violation Reports between 2022 and 2023</em></figcaption>
   <img src="/images/cw2/essay-2-figure-2.png" alt="Increase in Parking Violation Reports between 2022 and 2023 — 2022: 94,181; 2023: 141,031." loading="lazy">
-  <p class="cw2-figure__note">Source: Asia Business Daily (2024)</p>
+  <p class="cw2-figure__note">Scooter parking reports rose by nearly half in one year. The figures count reports, including complaints from people who were not injured. <a href="https://view.asiae.co.kr/en/article/2024041817251735049">Source: <em>The Asia Business Daily</em> (2024)</a>.</p>
 </figure>
 
 {% include cw2-media.html id="video" %}
@@ -86,6 +85,7 @@ cw2_media:
 <figure class="cw2-figure">
   <figcaption><strong>&lt;Figure 03&gt;</strong> <em>Proposed Compensation Procedure for Medical Expense Compensation</em></figcaption>
   <img src="/images/cw2/essay-2-figure-3.png" alt="1. Document: Treatment, receipts, photos → 2. Report: App or service center → 3. Claim: Submit evidence and costs → 4. Investigate: Identify responsibility" loading="lazy">
+  <p class="cw2-figure__note">The operator is the point of contact because it can connect evidence from the scene with the trip record.</p>
 </figure>
 
 <h2 id="32-procedure-for-work-related-losses">3.2. Procedure for Work-Related Losses</h2>
@@ -103,6 +103,7 @@ cw2_media:
 <figure class="cw2-figure">
   <figcaption><strong>&lt;Figure 04&gt;</strong> <em>Proposed Compensation Procedure for Work-Related Losses</em></figcaption>
   <img src="/images/cw2/essay-2-figure-4.png" alt="1. Collect evidence: Photos, time records, messages → 2. Make a claim: Explain the blockage and delay → 3. Independent review: Check causation and proven loss" loading="lazy">
+  <p class="cw2-figure__note">Independent review checks the connection between an obstruction, the delay and the documented financial loss.</p>
 </figure>
 
 <h2 id="4-conclusion">4. Conclusion</h2>

@@ -4,6 +4,7 @@ permalink: /portfolio/2026/cw2/essay-3/
 redirect_from:
   - /cw2/essay-3/
 cw2_essay: 3
+cw2_byline: Choi Kilho and Jun Kyo Kim
 cw2_preview: >-
   The use of the technology must be limited to clear scopes such as public safety and crime prevention, and the misuse beyond those scopes must be restricted.
 cw2_keywords: ["public safety", "biometric information", "sensitive locations"]
@@ -26,8 +27,6 @@ cw2_media:
 ---
 
 <h2 id="when-protection-becomes-a-privacy-problem">When Protection Becomes a Privacy Problem</h2>
-
-<p class="cw2-byline"><em>Choi Kilho and Jun Kyo Kim</em><br>Department of English Education and Department of Statistics<br>Hankuk University of Foreign Studies<br>Critical Writing (2) – Wed 3 4<br>Prof. Garrett Dehond<br>November 23, 2026</p>
 
 <p>Have you ever wondered who might watch you through CCTV? It is self-evident that, in this modern society, CCTV is an indispensable tool for public safety. This technology helps gather evidence in accidents, prevent crimes, and even identify or arrest criminals. Yet the information collected from CCTVs and other image surveillance tools, such as street-view services, is not always safe. This issue stems from the following facts: (a) anyone can access the recordings without permission; (b) there is a possibility of misusing personal and/ or biometric information; (c) the locations of certain government facilities are sensitive and should not be publicly disclosed. Further, unlike information people voluntarily provide when signing up for services based on their needs, images may be collected from individuals who have little control over when or how they are recorded.</p>
 
@@ -60,7 +59,7 @@ cw2_media:
 <figure class="cw2-figure">
   <figcaption><strong>Figure 1</strong> <em>Blurred Facility in a Street-View Image</em></figcaption>
   <img src="/images/cw2/essay-3-figure-1.png" alt="Blurred Facility in a Street-View Image" loading="lazy">
-  <p class="cw2-figure__note">Note. Screenshot from Naver Map (n.d.).</p>
+  <p class="cw2-figure__note">In this example, the blur obscures the facility, while the road and fence remain visible. <a href="https://map.naver.com/">Source: Naver Map, as reproduced in the original essay</a>.</p>
 </figure>
 
 {% include cw2-media.html id="video" %}
@@ -78,6 +77,7 @@ cw2_media:
 <figure class="cw2-figure">
   <figcaption><strong>Figure 2</strong> <em>Risks of Image Surveillance and the Proposed Measures</em></figcaption>
   <img src="/images/cw2/essay-3-figure-2.png" alt="Unauthorized viewing of recordings → Limit access, strengthen passwords and encryption, control the camera network, and set rules for storing and sharing images. Misuse of personal and biometric information → Collect biometric data only with a legitimate legal basis, and use it to support investigations, not decide them. Exposure of sensitive locations → Leave sensitive areas out of filming routes, or have the authorities review images before they are posted. ↓ Keep image data within its proper purpose." loading="lazy">
+  <p class="cw2-figure__note">The risk-and-safeguard diagram from the original essay links each risk to the decision where it can be reduced.</p>
 </figure>
 
 <h2 id="references">References</h2>

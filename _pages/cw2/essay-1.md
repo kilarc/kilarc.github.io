@@ -4,6 +4,7 @@ permalink: /portfolio/2026/cw2/essay-1/
 redirect_from:
   - /cw2/essay-1/
 cw2_essay: 1
+cw2_byline: Choi Kilho
 cw2_preview: >-
   I think the part that best explains this opposition is morality, exactly the difference in values between generations.
 cw2_keywords: ["National Pension", "social conflict", "difference in values"]
@@ -32,8 +33,6 @@ cw2_media:
     url: https://korea.nabo.go.kr/En/report/findAnalysisAllInfo.do?bbsId=BMSR00154&boardId=3368&boardId=3370&boardId=3373&key=2510020001&pageIndex=3
 ---
 
-<p class="cw2-byline"><em>Choi Kilho</em><br>Hankuk University of Foreign Studies<br>Critical Writing 2<br>Garrett Dehond<br>September 30, 2026</p>
-
 <p>Assume you are a worker in your 20's earning 3.09 million won a month. Someone says that if you pay about 50 million won more from now, you will receive about 20 million won more after retirement. Ah, you were already paying into this system: your income now supports the retirement of the generation before you, and later generations will support yours. Before, the promise to pay you a pension later was not clearly written in law, but now the state says it will write that promise into law. What do you think? This is a question given to Korean people in 2026.</p>
 
 <p>For a new member with a monthly income of 3.09 million won in 2026, total contributions increase by 54.14 million won, while total pension benefits increase by 21.69 million won (Kim, 2025). The reform also raises the contribution rate from 9% to 13%, fixes the nominal income replacement rate at 43%, and writes the state's duty to guarantee pension payment into law (National Assembly Budget Office, 2025).</p>
@@ -49,8 +48,8 @@ cw2_media:
 <p>There was also a clear benefit for young people-more exactly, for everyone. The revised law says the state will guarantee stable and continuous payment of the National Pension (National Assembly Budget Office, 2025). Simply, even if the fund runs out and the state has to take debt, the pension is still guaranteed. If young people still oppose the reform, their opposition cannot be explained only by fear of receiving nothing.</p>
 
 <figure class="cw2-figure">
-  <figcaption><strong>(KBS World, 2025)</strong> <em></em></figcaption>
   <img src="/images/cw2/pension-opposition-excel.png" alt="63%, 58%, 50%, 45%, 36%, 24%" loading="lazy">
+  <figcaption class="cw2-figure__note"><strong>Figure 1.</strong> Opposition fell by 39 percentage points from the youngest to the oldest group. This was one survey conducted March 24–26, 2025. <a href="https://world.kbs.co.kr/service/news_view.htm?Seq_Code=191934&amp;lang=e">Source: National Barometer Survey figures reported by KBS World (2025)</a>.</figcaption>
 </figure>
 
 <h2 id="political-perspective">Political Perspective</h2>
@@ -68,8 +67,8 @@ cw2_media:
 <p>The National Pension recorded an annual investment return of 18.82% in 2025, and by June 2026 its temporary return reached 27.22%, with the total fund at about 1,865.6 trillion won (National Pension Service Investment Management, n.d.). Even with these results, only 30.8% of people in their 20's and 25.3% in their 30's said they trusted the National Pension, while 55.8% in their 50's and 62.9% of those 60 or older said they trusted it (Kim, 2026). From this view, the economic side also does not explain the issue exactly.</p>
 
 <figure class="cw2-figure">
-  <figcaption><strong>(Kim, 2026)</strong> <em></em></figcaption>
   <img src="/images/cw2/pension-trust-excel.png" alt="30.8%, 25.3%, 55.8%, 62.9%" loading="lazy">
+  <figcaption class="cw2-figure__note"><strong>Figure 2.</strong> Fewer than one in three respondents in either younger age group said they trusted the system. This survey asked a different question from Figure 1. <a href="https://en.sedaily.com/finance/2026/02/23/young-koreans-distrust-national-pension-despite-record">Source: Korea Employers Federation survey, reported in <em>Seoul Economic Daily</em></a>.</figcaption>
 </figure>
 
 <h2 id="moral-perspective">Moral Perspective</h2>
