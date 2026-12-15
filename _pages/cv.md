@@ -58,7 +58,7 @@ Service and leadership
 * Military Service, Republic of Korea Army
   - Administrative Specialist, 32nd Infantry Division
   - Honorably discharged as Sergeant
-  - Feb 2025 – Aug 2025
+  - Feb 2025 – Aug 2026
 
 * volunteering
   * NaRanHi GeadGi(Walking Side by Side) - (Assistance and Education for Children with Developmental Disabilities)
