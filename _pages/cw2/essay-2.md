@@ -14,7 +14,7 @@ author_profile: true
 cw2_media:
   - id: video
     label: "Video"
-    placement: inline
+    placement: sidebar
     youtube_id: uRafiG3Zh7A
     title: "KBS News report on shared e-bikes blocking roads"
     credit: "KBS News · Watch on YouTube"
@@ -61,8 +61,6 @@ cw2_media:
   <img src="/images/cw2/essay-2-figure-2.png" alt="Increase in Parking Violation Reports between 2022 and 2023 — 2022: 94,181; 2023: 141,031." loading="lazy">
   <p class="cw2-figure__note">Scooter parking reports rose by nearly half in one year. The figures count reports, including complaints from people who were not injured. <a href="https://view.asiae.co.kr/en/article/2024041817251735049">Source: <em>The Asia Business Daily</em> (2024)</a>.</p>
 </figure>
-
-{% include cw2-media.html id="video" %}
 
 <p>Several reasons suggest why preventive measures have not worked well. First, fines may too low to effectively influence users’ behavior. If a user is in a hurry, just leaving a bicycle nearby may seem much easier than finding a designated parking area.</p>
 
