@@ -21,14 +21,13 @@ cw2_media:
   - id: link
     label: "Related reading"
     placement: sidebar
-    section: unauthorized-access-to-recorded-footage-and-personal-privacy
     title: "Characterising usage patterns and privacy risks of a home security camera service"
     url: https://hdl.handle.net/1783.1/162075
 ---
 
 <h2 id="when-protection-becomes-a-privacy-problem">When Protection Becomes a Privacy Problem</h2>
 
-<p class="cw2-byline"><em>Jun Kyo Kim and Kilho Choi</em><br>Department of English Education and Department of Statistics<br>Hankuk University of Foreign Studies<br>Critical Writing (2) – Wed 3 4<br>Prof. Garrett Dehond<br>November 23, 2026</p>
+<p class="cw2-byline"><em>Choi Kilho and Jun Kyo Kim</em><br>Department of English Education and Department of Statistics<br>Hankuk University of Foreign Studies<br>Critical Writing (2) – Wed 3 4<br>Prof. Garrett Dehond<br>November 23, 2026</p>
 
 <p>Have you ever wondered who might watch you through CCTV? It is self-evident that, in this modern society, CCTV is an indispensable tool for public safety. This technology helps gather evidence in accidents, prevent crimes, and even identify or arrest criminals. Yet the information collected from CCTVs and other image surveillance tools, such as street-view services, is not always safe. This issue stems from the following facts: (a) anyone can access the recordings without permission; (b) there is a possibility of misusing personal and/ or biometric information; (c) the locations of certain government facilities are sensitive and should not be publicly disclosed. Further, unlike information people voluntarily provide when signing up for services based on their needs, images may be collected from individuals who have little control over when or how they are recorded.</p>
 

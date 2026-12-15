@@ -14,7 +14,6 @@ cw2_media:
   - id: video
     label: "Video"
     placement: sidebar
-    section: legal-perspective
     youtube_id: MXo_BUaU9DI
     title: "Arirang News explains South Korea’s pension reform"
     credit: "Arirang News · Watch on YouTube"
@@ -22,7 +21,6 @@ cw2_media:
   - id: image
     label: "Seoul, South Korea"
     placement: sidebar
-    section: introduction
     src: /images/home/pension.jpg
     alt: "Pedestrians and traffic on a street in Seoul."
     credit: "Photo by Andre Tran (Pexels)"
@@ -30,12 +28,11 @@ cw2_media:
   - id: link
     label: "Related reading"
     placement: sidebar
-    section: legal-perspective
     title: "Fiscal and policy implications of the 2025 National Pension Act amendment"
     url: https://korea.nabo.go.kr/En/report/findAnalysisAllInfo.do?bbsId=BMSR00154&boardId=3368&boardId=3370&boardId=3373&key=2510020001&pageIndex=3
 ---
 
-<p class="cw2-byline"><em>Kilho Choi</em><br>Hankuk University of Foreign Studies<br>Critical Writing 2<br>Garrett Dehond<br>September 30, 2026</p>
+<p class="cw2-byline"><em>Choi Kilho</em><br>Hankuk University of Foreign Studies<br>Critical Writing 2<br>Garrett Dehond<br>September 30, 2026</p>
 
 <p>Assume you are a worker in your 20's earning 3.09 million won a month. Someone says that if you pay about 50 million won more from now, you will receive about 20 million won more after retirement. Ah, you were already paying into this system: your income now supports the retirement of the generation before you, and later generations will support yours. Before, the promise to pay you a pension later was not clearly written in law, but now the state says it will write that promise into law. What do you think? This is a question given to Korean people in 2026.</p>
 

@@ -21,14 +21,13 @@ cw2_media:
   - id: link
     label: "Related reading"
     placement: sidebar
-    section: 2-existing-solutions-and-their-limits
     title: "Do Seoulites really need e-scooters or e-bikes? The city isn’t sure."
     url: https://www.koreaherald.com/article/10597670
 ---
 
 <h2 id="1-introduction">1. Introduction</h2>
 
-<p class="cw2-byline"><em>Kim, Junkyo and Choi, Kilho</em><br>Department of English Education and Department of Statistics<br>Hankuk University of Foreign Studies<br>Critical Writing (2) – Wed 3 4<br>Prof. Garrett Dehond<br>November 2, 2026</p>
+<p class="cw2-byline"><em>Choi Kilho and Junkyo Kim</em><br>Department of English Education and Department of Statistics<br>Hankuk University of Foreign Studies<br>Critical Writing (2) – Wed 3 4<br>Prof. Garrett Dehond<br>November 2, 2026</p>
 
 <p>Shared bicycles and scooters<sup><a id="note-ref-1" href="#note-1">[1]</a></sup> have made urbanites’ lives more convenient. These personal mobilities help users to reach subway stations, workplaces, and shops without relying on a car. However, this convenience has rather produced a growing problem on Korean sidewalks. When people used shared mobility, many leave their devices wherever that happens to be. As a result, shared bicycles and scooters are left to block sidewalks, cross alleys and other public areas.</p>
 

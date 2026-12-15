@@ -65,18 +65,12 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {% if has_article_comments %}
-          {% if page.cw2_essay %}
-            <nav class="cw2-essay-links" aria-label="Essay links">
-              <a href="{{ '/portfolio/2026/cw2/' | relative_url }}">CW2 essays</a>
-              <a href="#comments">Comments</a>
-            </nav>
-          {% else %}
-            <p class="cw2-comments-jump"><a href="#comments">Jump to comments</a></p>
-          {% endif %}
+          <p class="cw2-comments-jump"><a href="#comments">Jump to comments</a></p>
           <div class="cw2-reading">
             <div class="cw2-reading__body">
               {% if portfolio_group %}<p><a href="{{ portfolio_group.url | relative_url }}">{{ portfolio_group.title | escape }}</a></p>{% endif %}
               {% if page.cw2_essay %}
+                <p><a href="{{ '/portfolio/2026/cw2/' | relative_url }}">CW2 essays</a></p>
                 <div class="cw2-reader" data-cw2-reader>
                   <nav class="cw2-reader__nav" aria-label="Essay sections" hidden>
                     <button type="button" data-cw2-step="-1"><span aria-hidden="true">←</span> Previous</button>
@@ -100,9 +94,7 @@ layout: default
                 <section class="cw2-media" aria-labelledby="cw2-media-title">
                   <h2 id="cw2-media-title">Multimedia</h2>
                   {% for medium in sidebar_media %}
-                    <div data-cw2-section="{{ medium.section | escape }}">
-                      {% include cw2-media.html item=medium %}
-                    </div>
+                    {% include cw2-media.html item=medium %}
                   {% endfor %}
                 </section>
               {% endif %}
@@ -136,7 +128,7 @@ layout: default
 
       {% if page.share %}{% include social-share.html %}{% endif %}
 
-      {% unless page.cw2_essay %}{% include post_pagination.html %}{% endunless %}
+      {% include post_pagination.html %}
     </div>
 
     {% if site.comments.provider and page.comments %}
