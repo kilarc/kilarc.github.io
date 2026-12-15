@@ -26,7 +26,7 @@ personal:
 
 portfolio:
   - title: "National Pension Reform"
-    description: "I think the part that best explains this opposition is morality, exactly the difference in values between generations."
+    description: "Why did younger Koreans oppose pension reform more often? I think differences in values between generations best explain it."
     tags: ["NationalPension", "socialconflict", "differenceinvalues"]
     url: /portfolio/2026/cw2/essay-1/
     image: /images/cw2/seoul-older-couple-photo.webp
@@ -36,7 +36,7 @@ portfolio:
     photo_license: "Pexels License"
     photo_license_url: "https://www.pexels.com/license/"
   - title: "Post-Damage Compensation"
-    description: "Therefore, Korea should add a post-damage compensation system to existing preventive policies."
+    description: "How can people claim medical costs or certain work-related losses after an illegally parked bike or scooter causes harm?"
     tags: ["medicalexpenses", "work-relatedlosses", "compensation"]
     url: /portfolio/2026/cw2/essay-2/
     image: /images/cw2/rental-scooter-sidewalk-photo.webp
@@ -46,7 +46,7 @@ portfolio:
     photo_license: "CC BY 2.0"
     photo_license_url: "https://creativecommons.org/licenses/by/2.0/"
   - title: "Three Hidden Costs of Image Surveillance"
-    description: "The use of the technology must be limited to clear scopes such as public safety and crime prevention, and the misuse beyond those scopes must be restricted."
+    description: "Three risks show why surveillance must stay within defined purposes such as public safety and crime prevention."
     tags: ["publicsafety", "biometricinformation", "sensitivelocations"]
     url: /portfolio/2026/cw2/essay-3/
     image: /images/cw2/essay-3-figure-1.png
