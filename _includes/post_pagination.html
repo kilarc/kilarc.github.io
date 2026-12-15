@@ -25,12 +25,12 @@
     {% if previous_article %}
       <a href="{{ base_path }}{{ previous_article.url }}" class="pagination--pager" title="{{ previous_article.title | markdownify | strip_html | escape_once }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      <a href="#" class="pagination--pager disabled">{% if page.cw2_essay %}This is the first essay{% else %}{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}{% endif %}</a>
     {% endif %}
     {% if next_article %}
       <a href="{{ base_path }}{{ next_article.url }}" class="pagination--pager" title="{{ next_article.title | markdownify | strip_html | escape_once }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+      <a href="#" class="pagination--pager disabled">{% if page.cw2_essay %}This is the last essay{% else %}{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}{% endif %}</a>
     {% endif %}
   </nav>
 {% endif %}

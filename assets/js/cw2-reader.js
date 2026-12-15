@@ -13,6 +13,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     if (!imageDialog.open) expandedImage.removeAttribute("src");
   });
   const buttons = Array.from(navigation.querySelectorAll("[data-cw2-step]"));
+  const buttonLabels = buttons.map((button) => button.innerHTML);
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const desktop = window.matchMedia("(min-width: 1024px)");
   const masthead = document.querySelector(".masthead");
@@ -159,6 +160,8 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     progress.textContent = `${index + 1} / ${slides.length}`;
     buttons[0].setAttribute("aria-disabled", String(index === 0));
     buttons[1].setAttribute("aria-disabled", String(index === slides.length - 1));
+    buttons[0].innerHTML = index === 0 ? "First page" : buttonLabels[0];
+    buttons[1].innerHTML = index === slides.length - 1 ? "Last page" : buttonLabels[1];
     if (animate && !motion.matches && section.animate) {
       slideAnimation = section.animate([
         { opacity: 0, transform: `translateX(${direction * 24}px)` },

@@ -26,11 +26,16 @@ author_profile: true
 {% for year in years %}
   {% assign year_group = projects_by_year | where: 'name', year | first %}
   <details class="portfolio-year">
-    <summary>{{ year | escape }}</summary>
+    <summary>{{ year | escape }} <small class="click-hint">(Click to open the archive)</small></summary>
     <div class="portfolio-year__projects">
       {% if year_group.items.size > 0 %}
         <ul class="portfolio-entries">
+          {% assign featured = year_group.items | where: 'featured', true %}
+          {% for project in featured %}
+            {% include portfolio-entry.html entry=project %}
+          {% endfor %}
           {% for project in year_group.items reversed %}
+            {% if project.featured %}{% continue %}{% endif %}
             {% include portfolio-entry.html entry=project %}
           {% endfor %}
         </ul>

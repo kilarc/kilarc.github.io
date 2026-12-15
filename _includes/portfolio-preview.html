@@ -10,7 +10,7 @@
 
 {% if preview_text != '' or thumbnail_path != '' %}
   <details class="cw2-preview">
-    <summary>Preview</summary>
+    <summary>Preview <small class="click-hint">(Click to open)</small></summary>
     <div class="cw2-preview__body{% if preview_text != '' and thumbnail_path != '' %} cw2-preview__body--with-image{% endif %}">
       {% if preview_text != '' %}
         <p>

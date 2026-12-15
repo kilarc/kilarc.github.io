@@ -53,7 +53,7 @@ When I compared overall vocabulary, the Italian reference corpus came first for 
 The luxury and mass-market comparison produced another exploratory result. In six country groups, the luxury group was **relatively** closer to text tagged as upper-status dress than the mass-market group was. The statistic compares two gaps between upper-status and common-dress language. Both groups can be closer to the common-dress texts and still yield a positive difference. Historical sources were uneven and often gave court and upper-status clothing more space. That limited the balance of the comparison I had originally wanted to make.
 
 <details class="research-background">
-  <summary>See the notebook’s clothing-vocabulary heatmap</summary>
+  <summary>See the notebook’s clothing-vocabulary heatmap <small class="click-hint">(Click to open)</small></summary>
   <figure class="research-figure">
     <a href="{{ '/images/projects/fashion-category-heatmap.png' | relative_url }}"><img src="{{ '/images/projects/fashion-category-heatmap.png' | relative_url }}" alt="Original heatmap of twelve categories of clothing terms in seven national Wikipedia corpora and a shared Western corpus. Garment and accessory terms account for the largest share in each corpus." width="1056" height="746" loading="lazy" decoding="async"></a>
     <figcaption>Share of recognised clothing and fashion terms in each reference corpus, with the original Korean labels. This chart covers the earlier corpus that still includes brand and fashion reality-show material.</figcaption>
