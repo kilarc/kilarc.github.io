@@ -30,7 +30,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     body.className = "cw2-reader__body";
     body.append(text);
     section.append(heading, body);
-    slides.push({ section, heading, body, text, media: [], selected: 0, mediaOpen: true });
+    slides.push({ section, heading, body, text, media: [], mediaOpen: true });
     return slides[slides.length - 1];
   }
 
@@ -69,10 +69,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     const destination = onLeft ? reader : slide.body;
     if (slide.panel.parentElement !== destination) {
       destination.prepend(slide.panel);
-      if (slide.chooser) {
-        if (onLeft) slide.panel.append(slide.chooser);
-        else slide.panel.prepend(slide.chooser);
-      }
     }
     slide.panel.classList.toggle("cw2-reader__media--left", onLeft);
     slide.body.classList.toggle("cw2-reader__body--media-open", open && !onLeft);
@@ -84,7 +80,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     slide.toggle.setAttribute("aria-expanded", String(open));
     slide.toggle.textContent = open ? "Hide media" : "Show media";
     slide.panel.hidden = !open;
-    slide.media[slide.selected].hidden = !open;
     placeMedia(slide, open);
   }
 
@@ -109,29 +104,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     toggle.setAttribute("aria-controls", panel.id);
     toggle.addEventListener("click", () => setMediaOpen(item, !item.mediaOpen));
 
-    if (media.length > 1) {
-      const chooser = document.createElement("div");
-      chooser.className = "cw2-reader__media-choices";
-      media.forEach((element, index) => {
-        const label = element.querySelector("figcaption strong");
-        const choice = document.createElement("button");
-        choice.type = "button";
-        choice.textContent = label?.textContent.trim().replace(/\.$/, "") || `Media ${index + 1}`;
-        choice.setAttribute("aria-pressed", String(index === item.selected));
-        choice.addEventListener("click", () => {
-          if (item.selected === index) return;
-          media[item.selected].hidden = true;
-          chooser.children[item.selected].setAttribute("aria-pressed", "false");
-          item.selected = index;
-          choice.setAttribute("aria-pressed", "true");
-          element.hidden = false;
-          alignLeftPanel();
-        });
-        chooser.append(choice);
-      });
-      panel.append(chooser);
-      item.chooser = chooser;
-    }
     media.forEach((element) => {
       const image = element.querySelector("img");
       image?.addEventListener("load", alignLeftPanel);
@@ -152,7 +124,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
           imageDialog.showModal();
         });
       }
-      element.hidden = true;
       panel.append(element);
     });
   });
@@ -171,7 +142,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
       previous.section.querySelectorAll(".cw2-media-card video").forEach((video) => video.pause());
       if (previous.media.length) {
         previous.panel.hidden = true;
-        previous.media[previous.selected].hidden = true;
         placeMedia(previous, false);
       }
     }

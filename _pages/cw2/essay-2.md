@@ -22,11 +22,17 @@ cw2_media:
   - id: link
     label: "Related reading"
     placement: sidebar
+    src: /images/cw2/related-2.jpg
     title: "Do Seoulites really need e-scooters or e-bikes? The city isn’t sure."
     url: https://www.koreaherald.com/article/10597670
 ---
 
 <h2 id="1-introduction">1. Introduction</h2>
+
+<figure class="cw2-figure cw2-photo">
+  <img src="/images/cw2/rental-scooter-sidewalk-photo.webp" alt="A green and white Lime rental scooter parked on a pedestrian sidewalk." loading="lazy">
+  <p class="cw2-figure__note"><a href="https://commons.wikimedia.org/wiki/File:Lime_electric_scooter_for_rent_parked_on_a_sidewalk_(50722767922).jpg">Photo by Ivan Radic (CC BY 2.0)</a></p>
+</figure>
 
 <p>Shared bicycles and scooters<sup><a id="note-ref-1" href="#note-1">[1]</a></sup> have made urbanites’ lives more convenient. These personal mobilities help users to reach subway stations, workplaces, and shops without relying on a car.</p>
 
@@ -70,11 +76,21 @@ cw2_media:
 
 <p>A recent study also points out that Seoul’s complaint-based towing process is mainly reactive. In other words, the city usually acts after someone reports a problem, which means there can be a delay before the obstruction is addressed (<a href="https://www.jkst.or.kr/articles/article/mVM2/">Journal of Korean Society of Transportation, 2026</a>). This delay matters since a shared bicycle may block a sidewalk for hours before collected, and during that time a pedestrian could be a victim.</p>
 
+<figure class="cw2-figure cw2-photo">
+  <img src="/images/cw2/photo-scooters-pole.jpg" alt="Electric scooters left beside a pole on a promenade." loading="lazy">
+  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/electric-scooters-by-pole-on-promenade-15148536/">Photo: Pexels</a></p>
+</figure>
+
 <h2 id="3-the-need-for-post-damage-compensation-and-related-procedures">3. The Need for Post-Damage Compensation and Related Procedures</h2>
 
 <p>Because prevention has not fully solved the problem, Korea needs a stronger system for dealing with harm after it occurs. This does not mean that fines and towing are useless. They should remain important.</p>
 
 <p>On the other hand, a fair policy needs to protect those who accidentally were damaged by an illegally-parked shared bicycle or scooter. The procedures for post-damage compensation needs to be simple, based on evidence and to be used by everyone.</p>
+
+<figure class="cw2-figure cw2-photo">
+  <img src="/images/cw2/photo-scooter-helmet.jpg" alt="A rental scooter and a helmet on a sidewalk." loading="lazy">
+  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/scooter-and-helmet-on-sidewalk-15780914/">Photo: Pexels</a></p>
+</figure>
 
 <h2 id="31-procedure-for-medical-expenses">3.1. Procedure for Medical Expenses</h2>
 
@@ -104,6 +120,11 @@ cw2_media:
   <figcaption><strong>&lt;Figure 03&gt;</strong> <em>Proposed Compensation Procedure for Medical Expense Compensation</em></figcaption>
   <img src="/images/cw2/essay-2-figure-3.png" alt="1. Document: Treatment, receipts, photos → 2. Report: App or service center → 3. Claim: Submit evidence and costs → 4. Investigate: Identify responsibility" loading="lazy">
   <p class="cw2-figure__note">The operator is the point of contact because it can connect evidence from the scene with the trip record.</p>
+</figure>
+
+<figure class="cw2-figure cw2-photo">
+  <img src="/images/cw2/photo-crutches.jpg" alt="A leg in a medical boot next to a pair of crutches." loading="lazy">
+  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/human-with-broken-leg-with-orthopedic-crutches-4067795/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="32-procedure-for-work-related-losses">3.2. Procedure for Work-Related Losses</h2>
@@ -136,6 +157,11 @@ cw2_media:
   <p class="cw2-figure__note">Independent review checks the connection between an obstruction, the delay and the documented financial loss.</p>
 </figure>
 
+<figure class="cw2-figure cw2-photo">
+  <img src="/images/cw2/photo-seoul-alley.jpg" alt="A narrow alley in Seoul." loading="lazy">
+  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/picturesque-alleyway-scene-in-seoul-south-korea-31680696/">Photo: Pexels</a></p>
+</figure>
+
 <h2 id="4-conclusion">4. Conclusion</h2>
 
 <p>Illegally parked shared bicycles and kickboards have become a serious problem affecting pedestrian safety. Citizens’ experiences of almost falling, finding sidewalks blocked and facing dangerous situations at night show that this problem is connected to daily life (<a href="https://view.asiae.co.kr/en/article/2020052211222948554">Asia Business Daily, 2020</a>). Cities in Korea have responded through fines, towing, designated parking areas and an increase in collection workers. However, from the point that complaints continue to increase, these preventive measures alone can be considered insufficient (<a href="https://www.asiae.co.kr/en/article/2024041817251735049">Asia Business Daily, 2024</a>; <a href="https://www.koreajoongangdaily.com/korea/seoul-tightens-oversight-of-escooter-operators-abandoned-devices/12904966">Korea JoongAng Daily, 2026</a>).</p>
@@ -147,6 +173,11 @@ cw2_media:
 <p>For work-related losses, whether compensation should be given must be judged after checking the connection between the illegally parked device, the delay and the financial loss through evidence.</p>
 
 <p>In future research, it is necessary to check how often these devices cause injuries to pedestrians and what kinds of injuries happen most often. It should also examine whether requiring operating companies to have insurance can make compensation simpler, and whether accident reports through apps and return photos can be used as reliable evidence. This research can help prepare a system that goes further than moving abandoned devices and protects the people who use the same sidewalks every day.</p>
+
+<figure class="cw2-figure cw2-photo">
+  <img src="/images/cw2/photo-seoul-pedestrians.jpg" alt="Pedestrians walking along a street in Seoul." loading="lazy">
+  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/pedestrians-walking-on-the-streets-of-seoul-south-korea-19271586/">Photo: Pexels</a></p>
+</figure>
 
 <h2 id="references">References</h2>
 
@@ -165,3 +196,8 @@ cw2_media:
 <p id="note-1"><a href="#note-ref-1">[1]</a> In this essay, shared bicycles and scooters refer to conventional bicycles, electric bicycles, and electric scooters that users can rent through dedicated applications.</p>
 
 <p id="note-2"><a href="#note-ref-2">[2]</a> Other cities such as Daejeon and Suwon have used similar methods. They have designated parking zones, required users to take photos after parking, and increased the number of workers who collect shared bicycles and electric scooters placed in undesignated zones.</p>
+
+<figure class="cw2-figure cw2-photo">
+  <img src="/images/cw2/photo-books.jpg" alt="Books and magazines stacked together." loading="lazy">
+  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/photo-of-books-stacked-together-3747565/">Photo: Pexels</a></p>
+</figure>

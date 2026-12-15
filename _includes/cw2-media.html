@@ -23,6 +23,7 @@
       {% when 'link' %}
         {% assign media_url_protocol = media_item.url | slice: 0, 8 %}
         {% if media_url_protocol == 'https://' %}
+          {% if media_item.src %}<a href="{{ media_item.url | escape }}" tabindex="-1" aria-hidden="true"><img src="{{ media_item.src | relative_url | escape }}" alt="" loading="lazy" decoding="async" style="width:100%;margin-bottom:.4rem"></a>{% endif %}
           <p><a href="{{ media_item.url | escape }}">{{ media_item.title | default: 'Open source' | escape }}</a></p>
         {% else %}
           <p class="cw2-media-card__empty">Related resource coming soon.</p>
