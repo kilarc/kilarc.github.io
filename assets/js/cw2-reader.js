@@ -32,7 +32,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   const introduction = document.createElement("h2");
   introduction.id = "introduction";
   introduction.textContent = "Introduction";
-  let slide = addSlide(introduction);
+  let slide = source.firstElementChild?.matches("h2") ? null : addSlide(introduction);
   Array.from(source.children).forEach((element) => {
     if (element.matches("h2")) {
       slide = addSlide(element);
