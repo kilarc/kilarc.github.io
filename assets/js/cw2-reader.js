@@ -8,6 +8,9 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const layout = reader.closest(".cw2-reading");
   const sidebar = layout.querySelector(".cw2-media");
+  const desktop = window.matchMedia("(min-width: 1024px)");
+  const profile = reader.closest("#main")?.querySelector(".sidebar .author__content")?.parentElement;
+  const profileDetails = profile?.querySelectorAll(":scope > .author__content, :scope > .author__urls-wrapper");
   const slides = [];
   let current = -1;
   let slideAnimation;
@@ -62,9 +65,24 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     if (!visible) element.querySelector("video")?.pause();
   }
 
+  function placeMedia(slide, open) {
+    const onProfile = Boolean(open && profile && desktop.matches);
+    const destination = onProfile ? profile : slide.body;
+    if (slide.panel.parentElement !== destination) {
+      destination.prepend(slide.panel);
+      if (slide.chooser) {
+        if (onProfile) slide.panel.append(slide.chooser);
+        else slide.panel.prepend(slide.chooser);
+      }
+    }
+    profile?.classList.toggle("cw2-profile--media-open", onProfile);
+    profileDetails?.forEach((detail) => { detail.inert = onProfile; });
+    slide.body.classList.toggle("cw2-reader__body--media-open", open && !onProfile);
+  }
+
   function setMediaOpen(slide, open) {
     slide.mediaOpen = open;
-    slide.body.classList.toggle("cw2-reader__body--media-open", open);
+    placeMedia(slide, open);
     slide.toggle.setAttribute("aria-expanded", String(open));
     slide.toggle.textContent = open ? "Hide media" : "Show media";
     slide.panel.hidden = !open;
@@ -115,6 +133,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
         chooser.append(choice);
       });
       panel.append(chooser);
+      item.chooser = chooser;
     }
     media.forEach((element) => {
       const frame = element.querySelector("iframe");
@@ -131,7 +150,11 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     slideAnimation?.cancel();
     if (previous) {
       previous.section.hidden = true;
-      if (previous.media.length) setMediaVisible(previous.media[previous.selected], false);
+      if (previous.media.length) {
+        previous.panel.hidden = true;
+        setMediaVisible(previous.media[previous.selected], false);
+        placeMedia(previous, false);
+      }
     }
 
     current = index;
@@ -167,6 +190,10 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
 
   layout.classList.add("cw2-reading--paged");
   navigation.hidden = false;
+  desktop.addEventListener("change", () => {
+    const slide = slides[current];
+    if (slide?.media.length) placeMedia(slide, slide.mediaOpen);
+  });
   window.addEventListener("hashchange", showLinkTarget);
   showLinkTarget();
   if (current === -1) show(0);

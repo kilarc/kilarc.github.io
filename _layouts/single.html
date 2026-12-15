@@ -19,7 +19,8 @@ layout: default
 {% endif %}
 
 {% if page.cw2_essay %}
-  <link rel="stylesheet" href="{{ '/assets/css/cw2-reader.css' | relative_url }}">
+  {% assign cw2_reader_version = site.time | date: '%s' %}
+  <link rel="stylesheet" href="{{ '/assets/css/cw2-reader.css' | relative_url }}?v={{ cw2_reader_version }}">
 {% endif %}
 
 {% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
@@ -84,7 +85,7 @@ layout: default
                   </nav>
                   <div class="cw2-reader__source">{{ content }}</div>
                 </div>
-                <script defer src="{{ '/assets/js/cw2-reader.js' | relative_url }}"></script>
+                <script defer src="{{ '/assets/js/cw2-reader.js' | relative_url }}?v={{ cw2_reader_version }}"></script>
               {% else %}
                 {{ content }}
               {% endif %}
