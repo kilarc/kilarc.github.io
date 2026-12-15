@@ -4,7 +4,7 @@
 {% endif %}
 {% if media_item %}
   <figure class="cw2-media-card">
-    <p class="cw2-media-card__type">{{ media_item.label | escape }}</p>
+    <p class="cw2-media-card__type">{{ media_item.label | escape }}{% if page.cw2_essay and media_item.id == 'video' %} (Before you read){% endif %}</p>
     {% case media_item.id %}
       {% when 'image' %}
         {% if media_item.src and media_item.src != '' %}

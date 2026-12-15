@@ -14,7 +14,7 @@ author_profile: true
 cw2_media:
   - id: video
     label: "Video"
-    placement: inline
+    placement: sidebar
     youtube_id: dRaFTXzbIzg
     title: "KBS News on South Korea’s conditional approval of map data exports"
     credit: "KBS News · Watch on YouTube"
@@ -79,8 +79,6 @@ cw2_media:
   <img src="/images/cw2/essay-3-figure-1.png" alt="Blurred Facility in a Street-View Image" loading="lazy">
   <p class="cw2-figure__note">In this example, the blur obscures the facility, while the road and fence remain visible. <a href="https://map.naver.com/">Source: Naver Map, as reproduced in the original essay</a>.</p>
 </figure>
-
-{% include cw2-media.html id="video" %}
 
 <h2 id="conclusion-find-the-balance-between-security-and-privacy">Conclusion: Find the Balance Between Security and Privacy</h2>
 

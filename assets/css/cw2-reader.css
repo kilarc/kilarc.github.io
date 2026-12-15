@@ -212,10 +212,14 @@
   left: var(--cw2-panel-left);
   width: var(--cw2-panel-width);
   max-height: calc(100dvh - var(--cw2-panel-top) - 0.5rem);
-  min-height: min(var(--cw2-panel-min-height), calc(100dvh - var(--cw2-panel-top) - 0.5rem));
   padding: 0.55rem 5px;
   overflow: auto;
   overflow-wrap: anywhere;
+}
+
+.cw2-reader .cw2-reader__media--left img {
+  max-height: min(72dvh, 38rem);
+  object-position: center;
 }
 
 .cw2-reader__media--left .cw2-reader__media-choices {

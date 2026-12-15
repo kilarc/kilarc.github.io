@@ -15,8 +15,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   const buttons = Array.from(navigation.querySelectorAll("[data-cw2-step]"));
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const desktop = window.matchMedia("(min-width: 1024px)");
-  const profileName = reader.closest("#main")?.querySelector(".sidebar .author__content");
-  const profileLinks = profileName?.parentElement.querySelector(".author__urls-wrapper");
+  const masthead = document.querySelector(".masthead");
   const slides = [];
   let current = -1;
   let slideAnimation;
@@ -51,41 +50,42 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
 
   function alignLeftPanel() {
     const panel = slides[current]?.panel;
-    if (!panel?.classList.contains("cw2-reader__media--left")) return;
+    if (!panel?.classList.contains("cw2-reader__media--left") || panel.hidden) return;
     const right = Math.floor(reader.getBoundingClientRect().left) - 2;
-    const width = Math.min(right - 2, 400);
-    const top = Math.ceil(profileName.getBoundingClientRect().top);
+    const width = Math.min(right - 2, 560);
     panel.style.setProperty("--cw2-panel-left", `${right - width}px`);
     panel.style.setProperty("--cw2-panel-width", `${width}px`);
+
+    const readerTop = Math.ceil(navigation.getBoundingClientRect().top);
+    const mastheadBottom = Math.ceil(masthead?.getBoundingClientRect().bottom ?? 0);
+    const preferredTop = Math.min(readerTop, mastheadBottom + 64);
+    const contentHeight = panel.scrollHeight + panel.offsetHeight - panel.clientHeight;
+    const top = Math.max(mastheadBottom + 8, Math.min(preferredTop, window.innerHeight - contentHeight - 8));
     panel.style.setProperty("--cw2-panel-top", `${top}px`);
-    const profileBottom = profileLinks?.getBoundingClientRect().bottom ?? profileName.getBoundingClientRect().bottom;
-    panel.style.setProperty("--cw2-panel-min-height", `${Math.ceil(profileBottom - top)}px`);
   }
 
   function placeMedia(slide, open) {
-    const onProfile = Boolean(open && profileName && desktop.matches);
-    const destination = onProfile ? reader : slide.body;
+    const onLeft = open && desktop.matches;
+    const destination = onLeft ? reader : slide.body;
     if (slide.panel.parentElement !== destination) {
       destination.prepend(slide.panel);
       if (slide.chooser) {
-        if (onProfile) slide.panel.append(slide.chooser);
+        if (onLeft) slide.panel.append(slide.chooser);
         else slide.panel.prepend(slide.chooser);
       }
     }
-    slide.panel.classList.toggle("cw2-reader__media--left", onProfile);
-    profileName?.toggleAttribute("inert", onProfile);
-    profileLinks?.toggleAttribute("inert", onProfile);
-    slide.body.classList.toggle("cw2-reader__body--media-open", open && !onProfile);
-    if (onProfile) alignLeftPanel();
+    slide.panel.classList.toggle("cw2-reader__media--left", onLeft);
+    slide.body.classList.toggle("cw2-reader__body--media-open", open && !onLeft);
+    if (onLeft) alignLeftPanel();
   }
 
   function setMediaOpen(slide, open) {
     slide.mediaOpen = open;
-    placeMedia(slide, open);
     slide.toggle.setAttribute("aria-expanded", String(open));
     slide.toggle.textContent = open ? "Hide media" : "Show media";
     slide.panel.hidden = !open;
     slide.media[slide.selected].hidden = !open;
+    placeMedia(slide, open);
   }
 
   slides.forEach((item) => {
@@ -125,6 +125,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
           item.selected = index;
           choice.setAttribute("aria-pressed", "true");
           element.hidden = false;
+          alignLeftPanel();
         });
         chooser.append(choice);
       });
@@ -133,6 +134,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     }
     media.forEach((element) => {
       const image = element.querySelector("img");
+      image?.addEventListener("load", alignLeftPanel);
       if (image && imageDialog?.showModal) {
         const zoom = document.createElement("button");
         zoom.type = "button";
@@ -213,10 +215,8 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     const slide = slides[current];
     if (slide?.media.length) placeMedia(slide, slide.mediaOpen);
   });
-  if (profileName && typeof ResizeObserver !== "undefined") {
-    const profileLayout = new ResizeObserver(alignLeftPanel);
-    profileLayout.observe(profileName.parentElement);
-    profileLayout.observe(reader);
+  if (typeof ResizeObserver !== "undefined") {
+    new ResizeObserver(alignLeftPanel).observe(reader);
   }
   window.addEventListener("resize", alignLeftPanel);
   window.addEventListener("hashchange", showLinkTarget);
