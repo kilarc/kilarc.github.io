@@ -58,8 +58,10 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
 
     const readerTop = Math.ceil(navigation.getBoundingClientRect().top);
     const mastheadBottom = Math.ceil(masthead?.getBoundingClientRect().bottom ?? 0);
-    const preferredTop = Math.min(readerTop, mastheadBottom + 64);
     const contentHeight = panel.scrollHeight + panel.offsetHeight - panel.clientHeight;
+    const preferredTop = slides[current].media.length === 1
+      ? Math.round((mastheadBottom + window.innerHeight - contentHeight) / 2)
+      : Math.min(readerTop, mastheadBottom + 64);
     const top = Math.max(mastheadBottom + 8, Math.min(preferredTop, window.innerHeight - contentHeight - 8));
     panel.style.setProperty("--cw2-panel-top", `${top}px`);
   }
