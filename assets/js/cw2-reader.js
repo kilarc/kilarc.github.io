@@ -139,8 +139,11 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
         zoom.className = "cw2-image-zoom";
         zoom.setAttribute("aria-haspopup", "dialog");
         zoom.title = "Enlarge image";
+        const hint = document.createElement("span");
+        hint.className = "cw2-image-zoom__hint";
+        hint.textContent = "Click the image to enlarge.";
         image.before(zoom);
-        zoom.append(image);
+        zoom.append(image, hint);
         zoom.addEventListener("click", () => {
           expandedImage.alt = image.alt;
           expandedImage.src = image.currentSrc || image.src;
