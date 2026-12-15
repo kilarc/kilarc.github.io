@@ -36,7 +36,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/seoul-older-couple-photo.webp" alt="An older couple walks with canes up a hillside street in Seoul." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/elderly-couple-walking-in-seoul-street-32028728/">Photo by Theodore Nguyen (Pexels)</a></p>
+  <p class="cw2-figure__note">An older couple in Seoul. The essay starts from this point: your income now supports the generation before you. <a href="https://www.pexels.com/photo/elderly-couple-walking-in-seoul-street-32028728/">Photo by Theodore Nguyen (Pexels)</a></p>
 </figure>
 
 <p>Assume you are a worker in your 20's earning 3.09 million won a month. Someone says that if you pay about 50 million won more from now, you will receive about 20 million won more after retirement.</p>
@@ -68,7 +68,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-korean-flag.jpg" alt="The South Korean flag flying against a blue sky." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/flag-of-south-korea-19590479/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">The South Korean flag. The revised law says the state will guarantee the pension payment. <a href="https://www.pexels.com/photo/flag-of-south-korea-19590479/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="political-perspective">Political Perspective</h2>
@@ -83,7 +83,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-yeouido.jpg" alt="The 63 Building in the Seoul skyline at dusk." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/63-building-in-skyline-of-seoul-south-korea-26179867/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">Yeouido, Seoul, where the National Assembly is. The reform passed there with 194 votes in favor. <a href="https://www.pexels.com/photo/63-building-in-skyline-of-seoul-south-korea-26179867/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="economic-perspective">Economic Perspective</h2>
@@ -101,7 +101,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-money.jpg" alt="A stack of coins on top of banknotes." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/assorted-banknotes-and-round-silver-colored-coins-210574/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">Money is the most direct part, but it is not the exact answer either. <a href="https://www.pexels.com/photo/assorted-banknotes-and-round-silver-colored-coins-210574/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="moral-perspective">Moral Perspective</h2>
@@ -118,7 +118,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-generations.jpg" alt="An older man and a young girl walking hand in hand." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/an-elderly-man-walking-on-the-street-while-holding-hands-of-a-young-girl-8298156/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">Two generations walking together. This part looks at the difference in values between generations. <a href="https://www.pexels.com/photo/an-elderly-man-walking-on-the-street-while-holding-hands-of-a-young-girl-8298156/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="conclusion">Conclusion</h2>
@@ -131,7 +131,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-seoul-crossing.jpg" alt="People crossing a busy street in Seoul." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/bustling-seoul-street-scene-in-springtime-31680705/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">People crossing a street in Seoul. Generations that lived in different times accept the same reform differently. <a href="https://www.pexels.com/photo/bustling-seoul-street-scene-in-springtime-31680705/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="references">References</h2>
@@ -160,5 +160,5 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-newspapers.jpg" alt="Bundled stacks of old newspapers." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/a-stack-of-newspapers-sitting-on-top-of-a-wooden-crate-27794812/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">Old newspapers. Many of the sources for this essay are news articles. <a href="https://www.pexels.com/photo/a-stack-of-newspapers-sitting-on-top-of-a-wooden-crate-27794812/">Photo: Pexels</a></p>
 </figure>

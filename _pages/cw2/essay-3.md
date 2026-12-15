@@ -31,7 +31,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/essay-3-figure-1.png" alt="A Naver Map street image blurs a facility while leaving the road and trees visible." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://map.naver.com/">Screenshot from Naver Map</a></p>
+  <p class="cw2-figure__note">A blurred facility on Naver Map. Street-view services also collect images, and page 4 comes back to this picture. <a href="https://map.naver.com/">Screenshot from Naver Map</a></p>
 </figure>
 
 <p>Have you ever wondered who might watch you through CCTV? It is self-evident that, in this modern society, CCTV is an indispensable tool for public safety. This technology helps gather evidence in accidents, prevent crimes, and even identify or arrest criminals.</p>
@@ -46,7 +46,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-cctv.jpg" alt="A CCTV camera mounted on a wall." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/cctv-camera-mounted-on-the-wall-13072973/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">A CCTV camera on a wall. Have you ever wondered who might watch you through it? <a href="https://www.pexels.com/photo/cctv-camera-mounted-on-the-wall-13072973/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="unauthorized-access-to-recorded-footage-and-personal-privacy">Unauthorized Access to Recorded Footage and Personal Privacy</h2>
@@ -57,7 +57,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-control-room.jpg" alt="A security officer in a dark control room with monitors." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/security-officer-in-dark-control-room-with-monitors-30692441/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">A control room with monitors. The first hidden cost is about who can access the recordings. <a href="https://www.pexels.com/photo/security-officer-in-dark-control-room-with-monitors-30692441/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="biometric-misuse-misidentification-and-identity-theft">Biometric Misuse: Misidentification and Identity Theft</h2>
@@ -80,7 +80,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-face-scan.jpg" alt="Red laser lines across the face of a man." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/close-up-photo-of-man-with-laser-lines-on-his-face-8090293/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">Laser lines on a face, like a face scan. Facial recognition is not always accurate. <a href="https://www.pexels.com/photo/close-up-photo-of-man-with-laser-lines-on-his-face-8090293/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="exposure-of-sensitive-locations-and-national-security">Exposure of Sensitive Locations and National Security</h2>
@@ -121,7 +121,7 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-two-cameras.jpg" alt="Two security cameras on a gray wall." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/two-gray-cctv-cameras-on-wall-397225/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">Two security cameras. It depends not only on the number of cameras but also on how responsibly the information is used. <a href="https://www.pexels.com/photo/two-gray-cctv-cameras-on-wall-397225/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="references">References</h2>
@@ -142,5 +142,5 @@ cw2_media:
 
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/photo-old-newspapers.jpg" alt="An old pile of newspapers." loading="lazy">
-  <p class="cw2-figure__note"><a href="https://www.pexels.com/photo/old-pile-of-newspapers-2058495/">Photo: Pexels</a></p>
+  <p class="cw2-figure__note">Old newspapers, for the list of sources used in this essay. <a href="https://www.pexels.com/photo/old-pile-of-newspapers-2058495/">Photo: Pexels</a></p>
 </figure>
