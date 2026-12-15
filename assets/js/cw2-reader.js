@@ -226,6 +226,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     if (index < 0) return;
     event.preventDefault();
     show(index);
+    if (slides[index].media.length && !desktop.matches) setMediaOpen(slides[index], false);
     if (location.hash !== link.hash) history.pushState(null, "", link.hash);
     target.scrollIntoView({ block: "center" });
   });
