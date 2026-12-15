@@ -4,6 +4,12 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
 
   const navigation = reader.querySelector(".cw2-reader__nav");
   const progress = navigation.querySelector("output");
+  const imageDialog = reader.querySelector(".cw2-image-dialog");
+  const expandedImage = imageDialog?.querySelector("img");
+  imageDialog?.addEventListener("click", (event) => {
+    if (event.target === imageDialog) imageDialog.close();
+  });
+  imageDialog?.addEventListener("close", () => expandedImage.removeAttribute("src"));
   const buttons = Array.from(navigation.querySelectorAll("[data-cw2-step]"));
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const layout = reader.closest(".cw2-reading");
@@ -136,6 +142,21 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
       item.chooser = chooser;
     }
     media.forEach((element) => {
+      const image = element.querySelector("img");
+      if (image && imageDialog?.showModal) {
+        const zoom = document.createElement("button");
+        zoom.type = "button";
+        zoom.className = "cw2-image-zoom";
+        zoom.setAttribute("aria-haspopup", "dialog");
+        zoom.title = "Enlarge image";
+        image.before(zoom);
+        zoom.append(image);
+        zoom.addEventListener("click", () => {
+          expandedImage.alt = image.alt;
+          expandedImage.src = image.currentSrc || image.src;
+          imageDialog.showModal();
+        });
+      }
       const frame = element.querySelector("iframe");
       if (frame) frame.dataset.cw2Src = frame.getAttribute("src");
       setMediaVisible(element, false);
@@ -195,6 +216,17 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     if (slide?.media.length) placeMedia(slide, slide.mediaOpen);
   });
   window.addEventListener("hashchange", showLinkTarget);
+  source.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#note-"]');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const target = document.getElementById(link.hash.slice(1));
+    const index = slides.findIndex(({ section }) => section.contains(target));
+    if (index < 0) return;
+    event.preventDefault();
+    show(index);
+    if (location.hash !== link.hash) history.pushState(null, "", link.hash);
+    target.scrollIntoView({ block: "center" });
+  });
   showLinkTarget();
   if (current === -1) show(0);
 });
