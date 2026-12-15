@@ -8,29 +8,29 @@
   {% assign essays = site.pages | where_exp: 'essay', 'essay.cw2_essay' | sort: 'cw2_essay' %}
   {% for essay in essays %}
     {% if essay.url == page.url %}
-      {% unless forloop.first %}
+      {% if essays.size > 1 %}
         {% assign previous_index = forloop.index0 | minus: 1 %}
         {% assign previous_article = essays[previous_index] %}
-      {% endunless %}
-      {% unless forloop.last %}
-        {% assign next_article = essays[forloop.index] %}
-      {% endunless %}
+        {% assign next_index = forloop.index | modulo: essays.size %}
+        {% assign next_article = essays[next_index] %}
+      {% endif %}
       {% break %}
     {% endif %}
   {% endfor %}
 {% endif %}
 
 {% if previous_article or next_article %}
-  <nav class="pagination">
+  <nav class="pagination"{% if page.cw2_essay %} aria-label="Other essays"{% endif %}>
+    {% if page.cw2_essay %}<p style="margin:0 0 .6rem;text-align:center;font-size:.9rem">These buttons take you to another essay.</p>{% endif %}
     {% if previous_article %}
       <a href="{{ base_path }}{{ previous_article.url }}" class="pagination--pager" title="{{ previous_article.title | markdownify | strip_html | escape_once }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{% if page.cw2_essay %}This is the first essay{% else %}{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}{% endif %}</a>
+      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% endif %}
     {% if next_article %}
       <a href="{{ base_path }}{{ next_article.url }}" class="pagination--pager" title="{{ next_article.title | markdownify | strip_html | escape_once }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% else %}
-      <a href="#" class="pagination--pager disabled">{% if page.cw2_essay %}This is the last essay{% else %}{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}{% endif %}</a>
+      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% endif %}
   </nav>
 {% endif %}

@@ -13,7 +13,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     if (!imageDialog.open) expandedImage.removeAttribute("src");
   });
   const buttons = Array.from(navigation.querySelectorAll("[data-cw2-step]"));
-  const buttonLabels = buttons.map((button) => button.innerHTML);
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const desktop = window.matchMedia("(min-width: 1024px)");
   const masthead = document.querySelector(".masthead");
@@ -131,10 +130,9 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     });
   });
 
-  function show(index, animate = false) {
+  function show(index, animate = false, direction = index > current ? 1 : -1) {
     if (index < 0 || index >= slides.length || index === current) return false;
     const previous = slides[current];
-    const direction = index > current ? 1 : -1;
     slideAnimation?.cancel();
     if (previous) {
       previous.section.hidden = true;
@@ -158,10 +156,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     });
     if (media.length) setMediaOpen(next, next.mediaOpen);
     progress.textContent = `${index + 1} / ${slides.length}`;
-    buttons[0].setAttribute("aria-disabled", String(index === 0));
-    buttons[1].setAttribute("aria-disabled", String(index === slides.length - 1));
-    buttons[0].innerHTML = index === 0 ? "First page" : buttonLabels[0];
-    buttons[1].innerHTML = index === slides.length - 1 ? "Last page" : buttonLabels[1];
     if (animate && !motion.matches && section.animate) {
       slideAnimation = section.animate([
         { opacity: 0, transform: `translateX(${direction * 24}px)` },
@@ -181,7 +175,9 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   buttons.forEach((button) => {
     button.addEventListener("click", () => {
       const scrolled = reader.getBoundingClientRect().top < navigation.getBoundingClientRect().top - 2;
-      if (show(current + Number(button.dataset.cw2Step), true) && scrolled) reader.scrollIntoView();
+      const step = Number(button.dataset.cw2Step);
+      const target = (current + step + slides.length) % slides.length;
+      if (show(target, true, step) && scrolled) reader.scrollIntoView();
     });
   });
 
