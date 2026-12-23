@@ -27,6 +27,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   const slides = [];
   const footnoteAnchors = source.querySelectorAll(".cw2-footnote-anchor");
   const footnotePreview = document.createElement("span");
+  let activeFootnote = null;
   let footnoteTimer;
   let current = -1;
   let slideAnimation;
@@ -34,6 +35,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   function hideFootnotePreview() {
     clearTimeout(footnoteTimer);
     footnotePreview.hidden = true;
+    activeFootnote = null;
   }
 
   if (footnoteAnchors.length) {
@@ -47,29 +49,40 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
       footnoteTimer = setTimeout(hideFootnotePreview, 150);
     }
 
+    function positionFootnotePreview() {
+      if (!activeFootnote) return;
+      const rect = activeFootnote.getBoundingClientRect();
+      if (rect.bottom <= 0 || rect.top >= window.innerHeight) {
+        hideFootnotePreview();
+        return;
+      }
+      const { offsetWidth: width, offsetHeight: height } = footnotePreview;
+      const left = Math.max(12, Math.min(rect.left + rect.width / 2 - width / 2, window.innerWidth - width - 12));
+      const top = rect.top >= height + 12 ? rect.top - height - 6 : rect.bottom + 6;
+      footnotePreview.style.left = `${left}px`;
+      footnotePreview.style.top = `${Math.max(6, Math.min(top, window.innerHeight - height - 6))}px`;
+    }
+
     footnoteAnchors.forEach((anchor) => {
       const ref = anchor.querySelector('[role="doc-noteref"]');
       const note = document.getElementById(ref.hash.slice(1));
       if (!note) return;
       const noteText = note.textContent.trim().replace(/^\[\d+\]\s*/, "");
 
-      function showFootnotePreview(rect) {
+      function showFootnotePreview() {
         clearTimeout(footnoteTimer);
+        activeFootnote = ref;
         footnotePreview.textContent = noteText;
         footnotePreview.hidden = false;
-        const { offsetWidth: width, offsetHeight: height } = footnotePreview;
-        const left = Math.max(12, Math.min(rect.left + rect.width / 2 - width / 2, window.innerWidth - width - 12));
-        const top = rect.top >= height + 12 ? rect.top - height - 6 : rect.bottom + 6;
-        footnotePreview.style.left = `${left}px`;
-        footnotePreview.style.top = `${Math.max(6, Math.min(top, window.innerHeight - height - 6))}px`;
+        positionFootnotePreview();
       }
 
       anchor.addEventListener("pointerenter", (event) => {
-        if (event.pointerType === "mouse") showFootnotePreview(ref.getBoundingClientRect());
+        if (event.pointerType === "mouse") showFootnotePreview();
       });
       anchor.addEventListener("pointerleave", scheduleFootnoteHide);
       ref.addEventListener("focus", () => {
-        if (ref.matches(":focus-visible")) showFootnotePreview(ref.getBoundingClientRect());
+        if (ref.matches(":focus-visible")) showFootnotePreview();
       });
       ref.addEventListener("blur", scheduleFootnoteHide);
       ref.addEventListener("click", hideFootnotePreview);
@@ -77,8 +90,8 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
 
     footnotePreview.addEventListener("pointerenter", () => clearTimeout(footnoteTimer));
     footnotePreview.addEventListener("pointerleave", scheduleFootnoteHide);
-    window.addEventListener("scroll", hideFootnotePreview, { passive: true });
-    window.addEventListener("resize", hideFootnotePreview);
+    window.addEventListener("scroll", positionFootnotePreview, { passive: true });
+    window.addEventListener("resize", positionFootnotePreview);
     window.addEventListener("keydown", (event) => {
       if (event.key === "Escape") hideFootnotePreview();
     });
