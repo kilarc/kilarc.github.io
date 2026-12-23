@@ -25,8 +25,64 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   const desktop = window.matchMedia("(min-width: 1024px)");
   const masthead = document.querySelector(".masthead");
   const slides = [];
+  const footnoteAnchors = source.querySelectorAll(".cw2-footnote-anchor");
+  const footnotePreview = document.createElement("span");
+  let footnoteTimer;
   let current = -1;
   let slideAnimation;
+
+  function hideFootnotePreview() {
+    clearTimeout(footnoteTimer);
+    footnotePreview.hidden = true;
+  }
+
+  if (footnoteAnchors.length) {
+    footnotePreview.className = "cw2-footnote-preview";
+    footnotePreview.setAttribute("aria-hidden", "true");
+    footnotePreview.hidden = true;
+    reader.append(footnotePreview);
+
+    function scheduleFootnoteHide() {
+      clearTimeout(footnoteTimer);
+      footnoteTimer = setTimeout(hideFootnotePreview, 150);
+    }
+
+    footnoteAnchors.forEach((anchor) => {
+      const ref = anchor.querySelector('[role="doc-noteref"]');
+      const note = document.getElementById(ref.hash.slice(1));
+      if (!note) return;
+      const noteText = note.textContent.trim().replace(/^\[\d+\]\s*/, "");
+
+      function showFootnotePreview(rect) {
+        clearTimeout(footnoteTimer);
+        footnotePreview.textContent = noteText;
+        footnotePreview.hidden = false;
+        const { offsetWidth: width, offsetHeight: height } = footnotePreview;
+        const left = Math.max(12, Math.min(rect.left + rect.width / 2 - width / 2, window.innerWidth - width - 12));
+        const top = rect.top >= height + 12 ? rect.top - height - 6 : rect.bottom + 6;
+        footnotePreview.style.left = `${left}px`;
+        footnotePreview.style.top = `${Math.max(6, Math.min(top, window.innerHeight - height - 6))}px`;
+      }
+
+      anchor.addEventListener("pointerenter", (event) => {
+        if (event.pointerType === "mouse") showFootnotePreview(ref.getBoundingClientRect());
+      });
+      anchor.addEventListener("pointerleave", scheduleFootnoteHide);
+      ref.addEventListener("focus", () => {
+        if (ref.matches(":focus-visible")) showFootnotePreview(ref.getBoundingClientRect());
+      });
+      ref.addEventListener("blur", scheduleFootnoteHide);
+      ref.addEventListener("click", hideFootnotePreview);
+    });
+
+    footnotePreview.addEventListener("pointerenter", () => clearTimeout(footnoteTimer));
+    footnotePreview.addEventListener("pointerleave", scheduleFootnoteHide);
+    window.addEventListener("scroll", hideFootnotePreview, { passive: true });
+    window.addEventListener("resize", hideFootnotePreview);
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") hideFootnotePreview();
+    });
+  }
 
   function showImage(figure) {
     const image = figure.querySelector("img");
@@ -201,6 +257,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
 
   function show(index, animate = false, direction = index > current ? 1 : -1) {
     if (index < 0 || index >= slides.length || index === current) return false;
+    hideFootnotePreview();
     const previous = slides[current];
     slideAnimation?.cancel();
     if (previous) {
