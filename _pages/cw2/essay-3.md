@@ -108,7 +108,7 @@ cw2_media:
 
 <p>Thus, instead of trying to prevent the collection of data, we must recognize that this is an era where individual conscience matters more than formal procedures, because once procedures exist, exploiting them also becomes easier. Still, basic technical measures remain necessary, such as strong passwords and encryption, secure camera networks, and clear rules for storing and distributing recordings.</p>
 
-<p>Biometric information must be collected on the basis of a valid legal basis. More importantly, organizations must enforce regular ethics and conscience training for the personnel responsible for managing footage, because rules alone cannot stop misuse when the people in charge lack moral responsibility.</p>
+<p>Biometric information must be collected on the basis of a valid legal basis, in accordance with each country’s personal information protection laws or, if no such laws exist, in accordance with what is reasonable and consistent with conscience and common sense. More importantly, organizations must enforce regular ethics and conscience training for the personnel responsible for managing footage, because rules alone cannot stop misuse when the people in charge lack moral responsibility.</p>
 
 <p>The identification results must be used as evidence and must not be used to decide on the guilt of a person.</p>
 

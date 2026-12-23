@@ -90,7 +90,7 @@ cw2_media:
 
 <h2 id="31-procedure-for-medical-expenses">3.1. Procedure for Medical Expenses</h2>
 
-<p>When a pedestrian is injured because of an improperly parked personal mobility device, the first step is to document the accident with readily available evidence. If the injured person receives medical treatment, he or she should keep all receipts and medical records, including the doctor’s prescriptions. The photographs of the device, its location, and the surrounding area should also be taken. If possible, the victim should record the time, the device’s serial number, the operator’s name, and any security cameras near the accident point.</p>
+<p>When a pedestrian is injured because of an improperly parked personal mobility device, the first step is to document the accident with readily available evidence (see <a href="#essay-2-figure-3" data-cw2-open-figure>Figure 3</a>). If the injured person receives medical treatment, he or she should keep all receipts and medical records, including the doctor’s prescriptions. The photographs of the device, its location, and the surrounding area should also be taken. If possible, the victim should record the time, the device’s serial number, the operator’s name, and any security cameras near the accident point.</p>
 
 <p>This evidence is important because the injured person must show that the device was parked in an undesignated zone in a dangerous way.</p>
 
@@ -134,7 +134,7 @@ cw2_media:
 
 <h3 class="cw2-web-heading">Evidence, claims and independent review</h3>
 
-<p>The procedure for this can be organized as follows. First, the victim secures evidence right after the incident. Here, photos of the blocked road, navigation records with the time marked, messages about the appointment and communications exchanged with the client or employer can be included.</p>
+<p>The procedure for this can be organized as follows (see <a href="#essay-2-figure-4" data-cw2-open-figure>Figure 4</a>). First, the victim secures evidence right after the incident. Here, photos of the blocked road, navigation records with the time marked, messages about the appointment and communications exchanged with the client or employer can be included.</p>
 
 <p>Afterwards, the victim makes a compensation claim to the operating company with an explanation of which device blocked the passage and how the delay occurred because of it.</p>
 
