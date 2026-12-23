@@ -41,7 +41,7 @@ cw2_media:
   <p class="cw2-figure__note">An older couple in Seoul. The essay starts from this point: your income now supports the generation before you. <a href="https://www.pexels.com/photo/elderly-couple-walking-in-seoul-street-32028728/">Photo by Theodore Nguyen (Pexels)</a></p>
 </figure>
 
-<p>Assume you are a worker in your 20's earning 3.09 million won a month. Someone says that if you pay about 50 million won more from now, you will receive about 20 million won more after retirement.</p>
+<p>Assume you are a worker in your 20s earning 3.09 million won a month. Someone says that if you pay about 50 million won more from now, you will receive about 20 million won more after retirement.</p>
 
 <p>Ah, you were already paying into this system: your income now supports the retirement of the generation before you, and later generations will support yours. Before, the promise to pay you a pension later was not clearly written in law, but now the state says it will write that promise into law.</p>
 
@@ -51,13 +51,13 @@ cw2_media:
 
 <p>Now, back to the first question. What answer did you give?</p>
 
-<p>In Korea, different answers came out, especially between generations. So, I want to look at this issue as one way to see general social conflict, looking at the conflict between generations caused by the National Pension from the young generation's view.</p>
+<p>In Korea, different answers came out, especially between generations. Therefore, we should view this issue as one way to see general social conflict and approach the generational conflict caused by the National Pension from the young generation's view.</p>
 
 <p>You may wonder exactly what "young" and "old" generation mean. Do not worry; that is intended. Rather than seeing this only as a difference between two groups, I hope you see age as a linear variable. Even when I write "young generation," I leave its exact range to your judgment.</p>
 
 <h2 id="legal-perspective">Legal Perspective</h2>
 
-<p>First, let us look at the legal side for statistic: after the reform passed, 63% of people aged 18-29 and 58% in their 30's opposed it, compared with 50% in their 40's, 45% in their 50's, 36% in their 60's, and 24% among those 70 or older (<a href="https://world.kbs.co.kr/service/news_view.htm?Seq_Code=191934&amp;lang=e">KBS World, 2025</a>). Does the opposition of the young generation not stand out?</p>
+<p>First, let us look at the statistics for the legal side. After the reform passed, 63% of people aged 18-29 and 58% in their 30s opposed it, compared with 50% in their 40s, 45% in their 50s, 36% in their 60s, and 24% among those 70 or older (<a href="https://world.kbs.co.kr/service/news_view.htm?Seq_Code=191934&amp;lang=e">KBS World, 2025</a>). Does the opposition of the young generation not stand out?</p>
 
 <p>There was also a clear benefit for young people-more exactly, for everyone. The revised law says the state will guarantee stable and continuous payment of the National Pension (<a href="https://korea.nabo.go.kr/En/notiComm/findPublicationsInfo.do?boardId=3368&amp;boardId=3375&amp;key=2510100003">National Assembly Budget Office, 2025</a>).</p>
 
@@ -72,11 +72,11 @@ cw2_media:
 
 <h2 id="political-perspective">Political Perspective</h2>
 
-<p>Now politics. The reform passed with 194 votes in favor, 40 against, and 43 abstentions (<a href="https://en.yna.co.kr/view/AEN20250320002352315">Yi, 2025</a>). Yet 10 of 14 lawmakers in their 30's opposed it, about 71.4%. If lawmakers in their 30's and 40's are combined, 13 of 44 opposed it, compared with 27 of 256 among those 50 or older (<a href="https://www.khan.co.kr/en/article/202606242304017">Song, 2026</a>).</p>
+<p>Now politics. The reform passed with 194 votes in favor, 40 against, and 43 abstentions (<a href="https://en.yna.co.kr/view/AEN20250320002352315">Yi, 2025</a>). Yet 10 of 14 lawmakers in their 30s opposed it, about 71.4%. If lawmakers in their 30s and 40s are combined, 13 of 44 opposed it, compared with 27 of 256 among those 50 or older (<a href="https://www.khan.co.kr/en/article/202606242304017">Song, 2026</a>).</p>
 
 <p>Then another question: is this simply because pensions are more friendly to progressive politics?</p>
 
-<p>Party differences clearly existed: in the Democratic Party, 155 voted in favor and 3 against; in the People Power Party, 37 in favor and 26 against (<a href="https://watch.peoplepower21.org/BillDetail/2209191">People's Solidarity for Participatory Democracy, 2025</a>). However, eight lawmakers in their 30's and 40's from three different parties later held a joint press conference, raising the burden on future generations and inequality between generations (<a href="https://www.koreajoongangdaily.com/opinion/young-lawmakers-speak-out-for-genuine-pension-reform/12025673">Joo, 2025</a>).</p>
+<p>Party differences clearly existed: in the Democratic Party, 155 voted in favor and 3 against; in the People Power Party, 37 in favor and 26 against (<a href="https://watch.peoplepower21.org/BillDetail/2209191">People's Solidarity for Participatory Democracy, 2025</a>). However, eight lawmakers in their 30s and 40s from three different parties later held a joint press conference, raising the burden on future generations and inequality between generations (<a href="https://www.koreajoongangdaily.com/opinion/young-lawmakers-speak-out-for-genuine-pension-reform/12025673">Joo, 2025</a>).</p>
 
 <p>This can be interpreted as generational differences having a bigger influence than party or political agenda, showing that young people's opposition cannot be reasonably explained only by political logic.</p>
 
@@ -86,7 +86,7 @@ cw2_media:
 
 <p>The National Pension recorded an annual investment return of 18.82% in 2025, and by June 2026 its temporary return reached 27.22%, with the total fund at about 1,865.6 trillion won (<a href="https://fund.nps.or.kr/eng/orinsm/orprfmnc/getOHFD0010M0.do">National Pension Service Investment Management, n.d.</a>).</p>
 
-<p>Even with these results, only 30.8% of people in their 20's and 25.3% in their 30's said they trusted the National Pension, while 55.8% in their 50's and 62.9% of those 60 or older said they trusted it (<a href="https://en.sedaily.com/finance/2026/02/23/young-koreans-distrust-national-pension-despite-record">Kim, 2026</a>). From this view, the economic side also does not explain the issue exactly.</p>
+<p>Even with these results, only 30.8% of people in their 20s and 25.3% in their 30s said they trusted the National Pension, while 55.8% in their 50s and 62.9% of those 60 or older said they trusted it (<a href="https://en.sedaily.com/finance/2026/02/23/young-koreans-distrust-national-pension-despite-record">Kim, 2026</a>). From this view, the economic side also does not explain the issue exactly.</p>
 
 <p class="cw2-reading-cue">Compare how much the four age groups trust the National Pension in <a href="#essay-1-figure-2" data-cw2-open-figure>Figure 2</a>.</p>
 
@@ -103,7 +103,7 @@ cw2_media:
 
 <p>A study on welfare attitudes in Korea also found growing differences between birth generations, and that trust in government and ideas about fairness are related to attitudes toward welfare burden (<a href="https://doi.org/10.1111/soc4.70166">Ha, 2026</a>).</p>
 
-<p>In another survey of 2,000 workers, trust in the sustainability of the National Pension was 20.5% in the 20's, 15.5% in the 30's, 24.4% in the 40's, 33.3% in the 50's, and 47.1% in the 60's. Also, the share saying unfair distribution had not been solved was over 25% in the 20's and about one-quarter in the 30's, compared with 14.6% in the 50's and 10.8% among those 60 or older.</p>
+<p>In another survey of 2,000 workers, trust in the sustainability of the National Pension was 20.5% in the 20s, 15.5% in the 30s, 24.4% in the 40s, 33.3% in the 50s, and 47.1% in the 60's. Also, the share saying unfair distribution had not been solved was over 25% in the 20s and about one-quarter in the 30s, compared with 14.6% in the 50s and 10.8% among those 60 or older. (<a href="https://www.koreajoongangdaily.com/opinion/pension-and-retirement-reform-must-address-youth-distrust/12423759">Jeon, 2025</a>)</p>
 
 <p>Young people worried more about losing control over their own pension, while older people worried more that taxpayers might pay the cost if investment losses happened (<a href="https://www.koreajoongangdaily.com/opinion/pension-and-retirement-reform-must-address-youth-distrust/12423759">Jeon, 2025</a>). So generations differed not only in support or opposition, but also in what they thought was important when judging the same pension issue.</p>
 
@@ -113,7 +113,7 @@ cw2_media:
 
 <p>Generations that lived in different times have different trust and expectations about the state, institutions, and their own future, and these differences make dissonance, and they accept the same reform differently.</p>
 
-<p>So, when we look not only at this issue but also at social conflict, especially conflict between generations, we should also pay attention to the dissonance caused by differences in values and in how each generation sees the state and the future.</p>
+<p>So, when we look not only at this issue but also at social conflict, especially conflict between generations, we should also pay attention to the Cultural dissonance caused by differences in values and in how each generation sees the state and the future.</p>
 
 <h2 id="references">References</h2>
 

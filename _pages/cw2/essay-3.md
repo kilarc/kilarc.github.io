@@ -31,9 +31,13 @@ cw2_media:
 
 <p class="cw2-reading-cue">What did South Korea require when it approved the map data exports? <a href="#before-you-read" data-cw2-open-video>Watch the KBS News video</a>, or start reading below.</p>
 
-<p>Have you ever wondered who might watch you through CCTV? It is self-evident that, in this modern society, CCTV is an indispensable tool for public safety. This technology helps gather evidence in accidents, prevent crimes, and even identify or arrest criminals.</p>
+<p>How would you feel if your face suddenly appeared in a pornographic video? Think that could never happen to you? With AI, this is no longer an issue limited to specific people; it has become a problem for all of us, whether you worry about it or not.</p>
 
-<p>Yet the information collected from CCTVs and other image surveillance tools, such as street-view services, is not always safe. This issue stems from the following facts: (a) anyone can access the recordings without permission; (b) there is a possibility of misusing personal and/ or biometric information; (c) the locations of certain government facilities are sensitive and should not be publicly disclosed.</p>
+<p>Yet have you ever thought about the machine that records you the most, the longest, and the most often? It is CCTV. This technology helps gather evidence in accidents, prevent crimes, and even identify or arrest criminals. Yet the information collected from CCTVs and other image surveillance tools, such as street-view services, is not always safe.</p>
+
+<p>In fact, footage is handled far more freely than people think: walk into your apartment's security office and ask to see the CCTV for some reason, and they will often show it to you right away. When visual records are treated this casually, you could actually end up seeing your own face in a pornographic video.</p>
+
+<p>This issue stems from the following facts: (a) anyone can access the recordings without permission; (b) there is a possibility of misusing personal and/or biometric information; (c) the locations of certain government facilities are sensitive and should not be publicly disclosed.</p>
 
 <p>Further, unlike information people voluntarily provide when signing up for services based on their needs, images may be collected from individuals who have little control over when or how they are recorded.</p>
 
@@ -50,7 +54,11 @@ cw2_media:
 
 <p>The first hidden cost of video surveillance is the unauthorized access to recorded footage. Some cameras are set to provide live streams to the public, while other cameras can be accessed by hackers when organizations fail to protect recorded footage. The 2021 Verkada security breach, which affected 97 customer organizations, is a good example of how even established governments can fail to protect their citizen’s recorded footage (<a href="https://www.verkada.com/security-update/report/">Verkada, Inc., 2021</a>).</p>
 
-<p>A study by <a href="https://doi.org/10.1109/TMC.2020.3039787">Li et al. (2022)</a> on a home security camera service also showed that camera data can expose the family’s daily habits as well as when they leave home. Continuous recordings of public spaces may similarly reveal the patterns of people's movements and daily activities. These researches implicate that organizations need to curb an unauthorized person’s access to recorded footage so as to protect their citizen’s privacy, although the CCTV technology is useful for public safety.</p>
+<p>A study by <a href="https://doi.org/10.1109/TMC.2020.3039787">Li et al. (2022)</a> on a home security camera service also showed that camera data can expose the family’s daily habits as well as when they leave home. Continuous recordings of public spaces may similarly reveal the patterns of people's movements and daily activities.</p>
+
+<p>In a stalking case, the familiar street you love walking down could turn into the setting of a thriller movie on any given night. Even if hackers are going to break in anyway, ordinary people can also access footage far too easily—simply by going to a security office, or even through websites that openly show live CCTV feeds.</p>
+
+<p>These researches implicate that organizations need to curb an unauthorized person’s access to recorded footage so as to protect their citizen’s privacy, although the CCTV technology is useful for public safety.</p>
 
 <h2 id="biometric-misuse-misidentification-and-identity-theft">Biometric Misuse: Misidentification and Identity Theft</h2>
 
@@ -68,7 +76,9 @@ cw2_media:
 
 <p>A report by <a href="https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/">Microsoft Threat Intelligence (2025)</a> said that, in several cases, manipulated photographs and personal documents had been used to fabricate false professional identities.</p>
 
-<p>Although CCTV footage had not been used in these cases, the hackers illustrate how visual information can be used for financial and political gain. If malicious actors gained access to facial images from compromised cameras along with other personal information, the North Korean hackers could potentially misuse these materials to impersonate South Korean job applicants when applying to foreign companies. Therefore, protecting a video means protecting even the identification information contained within it.</p>
+<p>Although CCTV footage had not been used in these cases, the hackers illustrate how visual information can be used for financial and political gain. If malicious actors gained access to facial images from compromised cameras along with other personal information, the North Korean hackers could potentially misuse these materials to impersonate South Korean job applicants when applying to foreign companies.</p>
+
+<p>Once biometric data from recorded footage are stolen, they cannot be changed like a leaked password; the damage goes beyond one person's wrongful arrest or impersonation and escalates into a serious threat to companies and national security.</p>
 
 <h2 id="exposure-of-sensitive-locations-and-national-security">Exposure of Sensitive Locations and National Security</h2>
 
@@ -80,7 +90,7 @@ cw2_media:
 
 <p class="cw2-reading-cue"><a href="#before-you-read" data-cw2-open-video>Reopen the KBS News video on the map data decision</a>.</p>
 
-<p>If a building in the image is blurred, some information may be obscured, but nearby roads and structures can provide subsidiary context. In some cases, the presence of blurred areas may also draw attention to locations that require special protection. Hostile organizations can use this information and other sources to investigate sensitive locations.</p>
+<p>If a building in the image is blurred, some information may be obscured, but nearby roads and structures can provide subsidiary context (see <a href="#essay-3-figure-1" data-cw2-open-figure>Figure 1</a>). In some cases, the presence of blurred areas may also draw attention to locations that require special protection. Hostile organizations can use this information and other sources to investigate sensitive locations.</p>
 
 <p>Of course, not all public visual information is at national security risk. Nonetheless, visual information related to critical locations should be evaluated with caution, as it could potentially affect the entire country.</p>
 
@@ -96,11 +106,13 @@ cw2_media:
 
 <p>There are risks of image surveillance, including the risk of unauthorized access to recorded images and other personal data, as well as misuse of biometric data and the risk of revealing sensitive locations and activities. Eliminating image surveillance is not practical, given the valuable contributions it can make to public safety, crime prevention, and the investigation of individual crimes.</p>
 
-<p>Thus, instead of trying to prevent the collection of data, organizations should concentrate on responsible management of already collected information. This means strong passwords and encryption, secure camera networks, and clear rules for storing and distributing recordings.</p>
+<p>Thus, instead of trying to prevent the collection of data, we must recognize that this is an era where individual conscience matters more than formal procedures, because once procedures exist, exploiting them also becomes easier. Still, basic technical measures remain necessary, such as strong passwords and encryption, secure camera networks, and clear rules for storing and distributing recordings.</p>
 
-<p>Biometric information must be collected on the basis of a valid legal basis. The identification results must be used as evidence and must not be used to decide on the guilt of a person.</p>
+<p>Biometric information must be collected on the basis of a valid legal basis. More importantly, organizations must enforce regular ethics and conscience training for the personnel responsible for managing footage, because rules alone cannot stop misuse when the people in charge lack moral responsibility.</p>
 
-<p>Additionally, images of sensitive locations, such as military facilities, should be carefully reviewed before public disclosure. In addition, it has to be used only for purposes of value that contribute to public safety, crime prevention, or individual criminal investigations, and the information collected must be used responsibly.</p>
+<p>The identification results must be used as evidence and must not be used to decide on the guilt of a person.</p>
+
+<p>Additionally, images of sensitive locations, such as military facilities, should be carefully reviewed before public disclosure. In addition, it has to be used only for purposes of value that contribute to public safety, crime prevention, or individual criminal investigations, and the information collected must be used responsibly (see <a href="#essay-3-figure-2" data-cw2-open-figure>Figure 2</a>).</p>
 
 <p>Ultimately, the effectiveness of image surveillance depends not only on the number of cameras installed but also on how responsibly the collected information is utilized. Future research should deeply examine whether or not these measures can reduce the misuse of surveillance data while protecting individual privacy and national security.</p>
 
