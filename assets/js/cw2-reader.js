@@ -7,10 +7,13 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   const mediaDialog = reader.querySelector(".cw2-media-dialog");
   const dialogTitle = mediaDialog.querySelector("#cw2-media-dialog-title");
   const dismissMedia = mediaDialog.querySelector("button");
-  const expandedImage = mediaDialog.querySelector("img");
+  const expandedImage = mediaDialog.querySelector(":scope > img");
   const expandedVideo = mediaDialog.querySelector(".cw2-media-dialog__video");
   const videoCredit = mediaDialog.querySelector(".cw2-media-dialog__credit");
+  const expandedReading = mediaDialog.querySelector(".cw2-media-dialog__reading");
   const reading = reader.closest(".cw2-reading");
+  const readingCard = reading.querySelector("[data-cw2-related-reading]");
+  const readingLink = readingCard?.querySelector("p a");
   const videoCard = reading.querySelector("#before-you-read");
   const smallPlayer = videoCard?.querySelector("iframe, video");
   const videoSource = smallPlayer?.getAttribute("src");
@@ -57,6 +60,23 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     mediaDialog.showModal();
   }
 
+  function showRelatedReading() {
+    dialogTitle.textContent = "Read next";
+    dismissMedia.textContent = "×";
+    dismissMedia.setAttribute("aria-label", "Close related reading");
+    expandedReading.href = readingLink.href;
+    expandedReading.querySelector("strong").textContent = readingLink.textContent;
+    const previewImage = readingCard.querySelector("img");
+    if (previewImage) {
+      const image = expandedReading.querySelector("img");
+      image.src = previewImage.currentSrc || previewImage.src;
+      image.hidden = false;
+    }
+    expandedReading.hidden = false;
+    mediaDialog.classList.add("cw2-media-dialog--reading");
+    mediaDialog.showModal();
+  }
+
   mediaDialog.addEventListener("click", (event) => {
     if (event.target === mediaDialog) mediaDialog.close();
   });
@@ -68,9 +88,10 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     }
     expandedVideo.hidden = true;
     videoCredit.hidden = true;
+    expandedReading.hidden = true;
     expandedImage.hidden = true;
     expandedImage.removeAttribute("src");
-    mediaDialog.classList.remove("cw2-media-dialog--video");
+    mediaDialog.classList.remove("cw2-media-dialog--video", "cw2-media-dialog--reading");
   });
 
   function addSlide(heading) {
@@ -227,8 +248,11 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
       const target = (current + step + slides.length) % slides.length;
       if (!show(target, true, step)) return;
       if (scrolled) reader.scrollIntoView();
-      if (step > 0 && canExpand && slides[target].media.length) {
-        const next = slides[target];
+      if (step <= 0 || !canExpand) return;
+      const next = slides[target];
+      if (next.heading.id === "references" && readingLink) {
+        showRelatedReading();
+      } else if (next.media.length) {
         if (!next.mediaOpen) setMediaOpen(next, true);
         showImage(next.media[0]);
       }

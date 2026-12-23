@@ -3,7 +3,7 @@
   {% assign media_item = page.cw2_media | where: 'id', include.id | where: 'placement', 'inline' | first %}
 {% endif %}
 {% if media_item %}
-  <figure class="cw2-media-card"{% if page.cw2_essay and media_item.id == 'video' and media_item.placement == 'sidebar' %} id="before-you-read"{% endif %}>
+  <figure class="cw2-media-card"{% if page.cw2_essay and media_item.placement == 'sidebar' %}{% if media_item.id == 'video' %} id="before-you-read"{% elsif media_item.id == 'link' %} data-cw2-related-reading{% endif %}{% endif %}>
     <p class="cw2-media-card__type">{% if page.cw2_essay and media_item.id == 'video' %}Before you read{% else %}{{ media_item.label | escape }}{% endif %}</p>
     {% case media_item.id %}
       {% when 'image' %}
