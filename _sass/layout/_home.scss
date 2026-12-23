@@ -278,16 +278,26 @@ $home-column-gap: 2rem;
 }
 
 .home-carousel--portfolio {
-  .home-carousel__card {
-    @include breakpoint($x-large) {
-      grid-template-columns: $home-columns;
-      column-gap: $home-column-gap;
+  .home-carousel__track {
+    --home-carousel-visible: 1;
+    grid-template-columns: repeat(var(--home-carousel-visible), minmax(0, 1fr));
+
+    @include breakpoint($medium) {
+      --home-carousel-visible: 2;
     }
+
+    @include breakpoint($large) {
+      --home-carousel-visible: 3;
+    }
+  }
+
+  .home-carousel__card {
+    grid-template-rows: auto 1fr;
+    height: 100%;
   }
 
   .home-carousel__card .home-carousel__image {
     aspect-ratio: 16 / 9;
-    max-height: 15rem;
   }
 
   .home-carousel__caption {
@@ -303,6 +313,15 @@ $home-column-gap: 2rem;
     p {
       font-size: 0.82rem;
     }
+
+    small {
+      margin-block-start: 0.3rem;
+      font-size: 0.68rem;
+    }
+  }
+
+  .home-carousel__tags li {
+    overflow-wrap: anywhere;
   }
 }
 

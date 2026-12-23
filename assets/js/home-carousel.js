@@ -6,6 +6,7 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
 
   const controls = carousel.querySelector("[data-controls]");
   const track = carousel.querySelector("[data-track]");
+  const portfolio = carousel.classList.contains("home-carousel--portfolio");
   const rotation = carousel.querySelector("[data-rotation]");
   const status = carousel.querySelector("[data-slide-status]");
   const musicToggle = carousel.querySelector("[data-music-toggle]");
@@ -18,6 +19,20 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
   let rotating = !reducedMotion.matches;
   let hovered = pauseOnHover && carousel.matches(":hover");
   let playingMusic = false;
+  let visibleCount = 1;
+
+  function render() {
+    const count = Number(getComputedStyle(track).getPropertyValue("--home-carousel-visible")) || 1;
+    visibleCount = Math.min(slides.length, count);
+    const visible = Array.from({ length: visibleCount }, (_, offset) => slides[(current + offset) % slides.length]);
+    const focused = document.activeElement;
+    slides.forEach((slide) => { slide.hidden = !visible.includes(slide); });
+    if (portfolio) {
+      track.prepend(...visible);
+      if (visible.some((slide) => slide.contains(focused))) focused.focus({ preventScroll: true });
+    }
+    return visible;
+  }
 
   function schedule() {
     clearTimeout(timer);
@@ -28,12 +43,13 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
 
   function show(index, announce = false) {
     if (playingMusic) closeMusic();
-    slides[current].hidden = true;
     current = (index + slides.length) % slides.length;
-    slides[current].hidden = false;
+    const visible = render();
     if (announce) {
-      const title = slides[current].querySelector("[data-slide-title]").textContent;
-      status.textContent = `Slide ${current + 1} of ${slides.length}: ${title}`;
+      const titles = visible.map((slide) => slide.querySelector("[data-slide-title]").textContent);
+      status.textContent = visible.length === 1
+        ? `Slide ${current + 1} of ${slides.length}: ${titles[0]}`
+        : titles.join(", ");
     }
     schedule();
   }
@@ -78,8 +94,15 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
     });
   }
 
-  slides.slice(1).forEach((slide) => { slide.hidden = true; });
+  render();
   controls.hidden = false;
+
+  if (portfolio) {
+    window.addEventListener("resize", () => {
+      const count = Number(getComputedStyle(track).getPropertyValue("--home-carousel-visible")) || 1;
+      if (Math.min(slides.length, count) !== visibleCount) render();
+    });
+  }
 
   controls.querySelector("[data-previous]").addEventListener("click", () => show(current - 1, true));
   controls.querySelector("[data-next]").addEventListener("click", () => show(current + 1, true));
