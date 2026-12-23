@@ -4,14 +4,19 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
 
   const navigation = reader.querySelector(".cw2-reader__nav");
   const progress = navigation.querySelector("output");
-  const imageDialog = reader.querySelector(".cw2-image-dialog");
-  const expandedImage = imageDialog?.querySelector("img");
-  imageDialog?.addEventListener("click", (event) => {
-    if (event.target === imageDialog) imageDialog.close();
-  });
-  imageDialog?.addEventListener("close", () => {
-    if (!imageDialog.open) expandedImage.removeAttribute("src");
-  });
+  const mediaDialog = reader.querySelector(".cw2-media-dialog");
+  const dialogTitle = mediaDialog.querySelector("#cw2-media-dialog-title");
+  const dismissMedia = mediaDialog.querySelector("button");
+  const expandedImage = mediaDialog.querySelector("img");
+  const expandedVideo = mediaDialog.querySelector(".cw2-media-dialog__video");
+  const videoCredit = mediaDialog.querySelector(".cw2-media-dialog__credit");
+  const reading = reader.closest(".cw2-reading");
+  const videoCard = reading.querySelector("#before-you-read");
+  const smallPlayer = videoCard?.querySelector("iframe, video");
+  const videoSource = smallPlayer?.getAttribute("src");
+  const videoLink = videoCard?.querySelector(".cw2-media-card__credit a");
+  const expandVideo = videoCard?.querySelector("button[data-cw2-open-video]");
+  const canExpand = typeof mediaDialog.showModal === "function";
   const buttons = Array.from(navigation.querySelectorAll("[data-cw2-step]"));
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const desktop = window.matchMedia("(min-width: 1024px)");
@@ -19,6 +24,54 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   const slides = [];
   let current = -1;
   let slideAnimation;
+
+  function showImage(figure) {
+    const image = figure.querySelector("img");
+    const label = figure.querySelector("figcaption strong");
+    dialogTitle.textContent = label?.textContent || image.alt || "Expanded image";
+    dismissMedia.textContent = "×";
+    dismissMedia.setAttribute("aria-label", "Close image");
+    expandedImage.alt = image.alt;
+    expandedImage.src = image.currentSrc || image.src;
+    expandedImage.hidden = false;
+    mediaDialog.showModal();
+  }
+
+  function showVideo() {
+    dialogTitle.textContent = "Before you read";
+    dismissMedia.textContent = "Minimize ×";
+    dismissMedia.setAttribute("aria-label", "Minimize video");
+    const largePlayer = smallPlayer.cloneNode(false);
+    largePlayer.loading = "eager";
+    largePlayer.src = videoSource;
+    smallPlayer.pause?.();
+    smallPlayer.removeAttribute("src");
+    expandedVideo.append(largePlayer);
+    expandedVideo.hidden = false;
+    if (videoLink) {
+      videoCredit.href = videoLink.href;
+      videoCredit.textContent = videoLink.textContent;
+      videoCredit.hidden = false;
+    }
+    mediaDialog.classList.add("cw2-media-dialog--video");
+    mediaDialog.showModal();
+  }
+
+  mediaDialog.addEventListener("click", (event) => {
+    if (event.target === mediaDialog) mediaDialog.close();
+  });
+  mediaDialog.addEventListener("close", () => {
+    if (mediaDialog.open) return;
+    if (!expandedVideo.hidden) {
+      expandedVideo.replaceChildren();
+      smallPlayer.src = videoSource;
+    }
+    expandedVideo.hidden = true;
+    videoCredit.hidden = true;
+    expandedImage.hidden = true;
+    expandedImage.removeAttribute("src");
+    mediaDialog.classList.remove("cw2-media-dialog--video");
+  });
 
   function addSlide(heading) {
     const section = document.createElement("section");
@@ -73,7 +126,6 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
       destination.prepend(slide.panel);
     }
     slide.panel.classList.toggle("cw2-reader__media--left", onLeft);
-    slide.body.classList.toggle("cw2-reader__body--media-open", open && !onLeft);
     if (onLeft) alignLeftPanel();
   }
 
@@ -109,7 +161,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     media.forEach((element) => {
       const image = element.querySelector("img");
       image?.addEventListener("load", alignLeftPanel);
-      if (image && imageDialog?.showModal) {
+      if (image && canExpand) {
         const zoom = document.createElement("button");
         zoom.type = "button";
         zoom.className = "cw2-image-zoom";
@@ -120,11 +172,7 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
         hint.textContent = "Click the image to enlarge.";
         image.before(zoom);
         zoom.append(image, hint);
-        zoom.addEventListener("click", () => {
-          expandedImage.alt = image.alt;
-          expandedImage.src = image.currentSrc || image.src;
-          imageDialog.showModal();
-        });
+        zoom.addEventListener("click", () => showImage(element));
       }
       panel.append(element);
     });
@@ -177,7 +225,13 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
       const scrolled = reader.getBoundingClientRect().top < navigation.getBoundingClientRect().top - 2;
       const step = Number(button.dataset.cw2Step);
       const target = (current + step + slides.length) % slides.length;
-      if (show(target, true, step) && scrolled) reader.scrollIntoView();
+      if (!show(target, true, step)) return;
+      if (scrolled) reader.scrollIntoView();
+      if (step > 0 && canExpand && slides[target].media.length) {
+        const next = slides[target];
+        if (!next.mediaOpen) setMediaOpen(next, true);
+        showImage(next.media[0]);
+      }
     });
   });
 
@@ -191,7 +245,26 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
   }
   window.addEventListener("resize", alignLeftPanel);
   window.addEventListener("hashchange", showLinkTarget);
+  if (canExpand && videoSource) {
+    expandVideo.hidden = false;
+    reading.addEventListener("click", (event) => {
+      if (!event.target.closest("[data-cw2-open-video]")) return;
+      event.preventDefault();
+      showVideo();
+    });
+  }
   source.addEventListener("click", (event) => {
+    const figureLink = event.target.closest("[data-cw2-open-figure]");
+    if (figureLink && canExpand && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      const figure = document.getElementById(figureLink.hash.slice(1));
+      if (figure) {
+        event.preventDefault();
+        const currentSlide = slides[current];
+        if (!currentSlide.mediaOpen) setMediaOpen(currentSlide, true);
+        showImage(figure);
+        return;
+      }
+    }
     const link = event.target.closest('a[href^="#note-"]');
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const target = document.getElementById(link.hash.slice(1));
@@ -199,10 +272,10 @@ document.querySelectorAll("[data-cw2-reader]").forEach((reader) => {
     if (index < 0) return;
     event.preventDefault();
     show(index);
-    if (slides[index].media.length && !desktop.matches) setMediaOpen(slides[index], false);
     if (location.hash !== link.hash) history.pushState(null, "", link.hash);
     target.scrollIntoView({ block: "center" });
   });
   showLinkTarget();
   if (current === -1) show(0);
+  if (!location.hash && canExpand && videoSource) showVideo();
 });

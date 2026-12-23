@@ -3,8 +3,8 @@
   {% assign media_item = page.cw2_media | where: 'id', include.id | where: 'placement', 'inline' | first %}
 {% endif %}
 {% if media_item %}
-  <figure class="cw2-media-card">
-    <p class="cw2-media-card__type">{{ media_item.label | escape }}{% if page.cw2_essay and media_item.id == 'video' %} (Before you read){% endif %}</p>
+  <figure class="cw2-media-card"{% if page.cw2_essay and media_item.id == 'video' and media_item.placement == 'sidebar' %} id="before-you-read"{% endif %}>
+    <p class="cw2-media-card__type">{% if page.cw2_essay and media_item.id == 'video' %}Before you read{% else %}{{ media_item.label | escape }}{% endif %}</p>
     {% case media_item.id %}
       {% when 'image' %}
         {% if media_item.src and media_item.src != '' %}
@@ -13,6 +13,9 @@
           <p class="cw2-media-card__empty">Image coming soon.</p>
         {% endif %}
       {% when 'video' %}
+        {% if page.cw2_essay and media_item.placement == 'sidebar' %}
+          <button class="cw2-video-expand" type="button" data-cw2-open-video aria-haspopup="dialog" hidden>Watch full size</button>
+        {% endif %}
         {% if media_item.youtube_id and media_item.youtube_id != '' %}
           <iframe src="https://www.youtube-nocookie.com/embed/{{ media_item.youtube_id | url_encode }}" title="{{ media_item.title | default: 'Essay video' | escape }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
         {% elsif media_item.src and media_item.src != '' %}

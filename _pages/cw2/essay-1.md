@@ -34,6 +34,8 @@ cw2_media:
     url: https://korea.nabo.go.kr/En/report/findAnalysisAllInfo.do?bbsId=BMSR00154&boardId=3368&boardId=3370&boardId=3373&key=2510020001&pageIndex=3
 ---
 
+<p class="cw2-reading-cue">What changes under the pension reform? <a href="#before-you-read" data-cw2-open-video>Watch the Arirang News video</a>, or start reading below.</p>
+
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/seoul-older-couple-photo.webp" alt="An older couple walks with canes up a hillside street in Seoul." loading="lazy">
   <p class="cw2-figure__note">An older couple in Seoul. The essay starts from this point: your income now supports the generation before you. <a href="https://www.pexels.com/photo/elderly-couple-walking-in-seoul-street-32028728/">Photo by Theodore Nguyen (Pexels)</a></p>
@@ -61,14 +63,11 @@ cw2_media:
 
 <p>Simply, even if the fund runs out and the state has to take debt, the pension is still guaranteed. If young people still oppose the reform, their opposition cannot be explained only by fear of receiving nothing.</p>
 
-<figure class="cw2-figure">
+<p class="cw2-reading-cue">Compare opposition across the age groups in <a href="#essay-1-figure-1" data-cw2-open-figure>Figure 1</a>.</p>
+
+<figure class="cw2-figure" id="essay-1-figure-1">
   <img src="/images/cw2/pension-opposition-excel.png" alt="63%, 58%, 50%, 45%, 36%, 24%" loading="lazy">
   <figcaption class="cw2-figure__note"><strong>Figure 1.</strong> Opposition fell by 39 percentage points from the youngest to the oldest group. This was one survey conducted March 24–26, 2025. <a href="https://world.kbs.co.kr/service/news_view.htm?Seq_Code=191934&amp;lang=e">Source: National Barometer Survey figures reported by KBS World (2025)</a>.</figcaption>
-</figure>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-korean-flag.jpg" alt="The South Korean flag flying against a blue sky." loading="lazy">
-  <p class="cw2-figure__note">The South Korean flag. The revised law says the state will guarantee the pension payment. <a href="https://www.pexels.com/photo/flag-of-south-korea-19590479/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="political-perspective">Political Perspective</h2>
@@ -81,11 +80,6 @@ cw2_media:
 
 <p>This can be interpreted as generational differences having a bigger influence than party or political agenda, showing that young people's opposition cannot be reasonably explained only by political logic.</p>
 
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-yeouido.jpg" alt="The 63 Building in the Seoul skyline at dusk." loading="lazy">
-  <p class="cw2-figure__note">Yeouido, Seoul, where the National Assembly is. The reform passed there with 194 votes in favor. <a href="https://www.pexels.com/photo/63-building-in-skyline-of-seoul-south-korea-26179867/">Photo: Pexels</a></p>
-</figure>
-
 <h2 id="economic-perspective">Economic Perspective</h2>
 
 <p>Then, money itself-the most direct part, and something everyone reacts to sensitively. You may wonder why money has not appeared yet, but money is not the exact answer either.</p>
@@ -94,14 +88,11 @@ cw2_media:
 
 <p>Even with these results, only 30.8% of people in their 20's and 25.3% in their 30's said they trusted the National Pension, while 55.8% in their 50's and 62.9% of those 60 or older said they trusted it (<a href="https://en.sedaily.com/finance/2026/02/23/young-koreans-distrust-national-pension-despite-record">Kim, 2026</a>). From this view, the economic side also does not explain the issue exactly.</p>
 
-<figure class="cw2-figure">
+<p class="cw2-reading-cue">Compare how much the four age groups trust the National Pension in <a href="#essay-1-figure-2" data-cw2-open-figure>Figure 2</a>.</p>
+
+<figure class="cw2-figure" id="essay-1-figure-2">
   <img src="/images/cw2/pension-trust-excel.png" alt="30.8%, 25.3%, 55.8%, 62.9%" loading="lazy">
   <figcaption class="cw2-figure__note"><strong>Figure 2.</strong> Fewer than one in three respondents in either younger age group said they trusted the system. This survey asked a different question from Figure 1. <a href="https://en.sedaily.com/finance/2026/02/23/young-koreans-distrust-national-pension-despite-record">Source: Korea Employers Federation survey, reported in <em>Seoul Economic Daily</em></a>.</figcaption>
-</figure>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-money.jpg" alt="A stack of coins on top of banknotes." loading="lazy">
-  <p class="cw2-figure__note">Money is the most direct part, but it is not the exact answer either. <a href="https://www.pexels.com/photo/assorted-banknotes-and-round-silver-colored-coins-210574/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="moral-perspective">Moral Perspective</h2>
@@ -116,11 +107,6 @@ cw2_media:
 
 <p>Young people worried more about losing control over their own pension, while older people worried more that taxpayers might pay the cost if investment losses happened (<a href="https://www.koreajoongangdaily.com/opinion/pension-and-retirement-reform-must-address-youth-distrust/12423759">Jeon, 2025</a>). So generations differed not only in support or opposition, but also in what they thought was important when judging the same pension issue.</p>
 
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-generations.jpg" alt="An older man and a young girl walking hand in hand." loading="lazy">
-  <p class="cw2-figure__note">Two generations walking together. This part looks at the difference in values between generations. <a href="https://www.pexels.com/photo/an-elderly-man-walking-on-the-street-while-holding-hands-of-a-young-girl-8298156/">Photo: Pexels</a></p>
-</figure>
-
 <h2 id="conclusion">Conclusion</h2>
 
 <p>We looked at young people's opposition to National Pension reform from legal, political, economic, and moral views. Each factor affects the issue, but none alone fully explains the difference between generations, especially the usual political, legal, and economic views in this case.</p>
@@ -128,11 +114,6 @@ cw2_media:
 <p>Generations that lived in different times have different trust and expectations about the state, institutions, and their own future, and these differences make dissonance, and they accept the same reform differently.</p>
 
 <p>So, when we look not only at this issue but also at social conflict, especially conflict between generations, we should also pay attention to the dissonance caused by differences in values and in how each generation sees the state and the future.</p>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-seoul-crossing.jpg" alt="People crossing a busy street in Seoul." loading="lazy">
-  <p class="cw2-figure__note">People crossing a street in Seoul. Generations that lived in different times accept the same reform differently. <a href="https://www.pexels.com/photo/bustling-seoul-street-scene-in-springtime-31680705/">Photo: Pexels</a></p>
-</figure>
 
 <h2 id="references">References</h2>
 
@@ -157,8 +138,3 @@ cw2_media:
 <p class="cw2-reference">Song, H.-S. (2026, June 24). Politics that demands taking sides and the anger of the 2030 generation. Kyunghyang Shinmun. <a href="https://www.khan.co.kr/en/article/202606242304017">https://www.khan.co.kr/en/article/202606242304017</a></p>
 
 <p class="cw2-reference">Yi, W. (2025, March 20). National Assembly passes pension reform proposal; 1st overhaul in nearly two decades. Yonhap News Agency. <a href="https://en.yna.co.kr/view/AEN20250320002352315">https://en.yna.co.kr/view/AEN20250320002352315</a></p>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-newspapers.jpg" alt="Bundled stacks of old newspapers." loading="lazy">
-  <p class="cw2-figure__note">Old newspapers. Many of the sources for this essay are news articles. <a href="https://www.pexels.com/photo/a-stack-of-newspapers-sitting-on-top-of-a-wooden-crate-27794812/">Photo: Pexels</a></p>
-</figure>

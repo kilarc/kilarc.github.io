@@ -29,6 +29,8 @@ cw2_media:
 
 <h2 id="1-introduction">1. Introduction</h2>
 
+<p class="cw2-reading-cue">What happens when a shared bike blocks the way? <a href="#before-you-read" data-cw2-open-video>Watch the KBS News video</a>, or start reading below.</p>
+
 <figure class="cw2-figure cw2-photo">
   <img src="/images/cw2/rental-scooter-sidewalk-photo.webp" alt="A green and white Lime rental scooter parked on a pedestrian sidewalk." loading="lazy">
   <p class="cw2-figure__note">A rental scooter on a sidewalk, the kind of scene this essay starts from. <a href="https://commons.wikimedia.org/wiki/File:Lime_electric_scooter_for_rent_parked_on_a_sidewalk_(50722767922).jpg">Photo by Ivan Radic (CC BY 2.0)</a></p>
@@ -42,7 +44,9 @@ cw2_media:
 
 <p>Reporting such devices does not always solve the problem quickly. Although residents raised 141,031 complaints through Seoul’s reporting system in 2023, the city’s towing rate fell from 70 percent in 2021 to 44 percent in 2023, and some residents found the illegally parked devices still in the same place (<a href="https://www.asiae.co.kr/en/article/2024041817251735049">Asia Business Daily, 2024</a>). This delay leaves the personal mobilities on routes and increases the chance of an accident.</p>
 
-<figure class="cw2-figure">
+<p class="cw2-reading-cue">Compare Seoul’s towing rates in 2021 and 2023 in <a href="#essay-2-figure-1" data-cw2-open-figure>Figure 1</a>.</p>
+
+<figure class="cw2-figure" id="essay-2-figure-1">
   <figcaption><strong>&lt;Figure 01&gt;</strong> <em>Fluctuation of Towing Rates from 2021 to 2023 in Seoul</em></figcaption>
   <img src="/images/cw2/essay-2-figure-1.png" alt="Fluctuation of Towing Rates from 2021 to 2023 in Seoul — 2021: 70%, 2023: 44%." loading="lazy">
   <p class="cw2-figure__note">Seoul’s reported towing share fell by 26 percentage points. <a href="https://view.asiae.co.kr/en/article/2024041817251735049">Source: <em>The Asia Business Daily</em> (2024)</a>.</p>
@@ -62,7 +66,9 @@ cw2_media:
 
 <p>Yet the results leave room for improvements. Seoul received 141,031 complaints through its parking-violation reporting system in 2023, which was a 49.7 percent increase from 94,181 complaints in 2022 (<a href="https://www.asiae.co.kr/en/article/2024041817251735049">Asia Business Daily, 2024</a>). The number shows that, rather than people’s becoming familiarized with the reporting system, many citizens still see parking the personal mobilities in undesignated zone as a dire problem.</p>
 
-<figure class="cw2-figure">
+<p class="cw2-reading-cue">Compare the number of parking reports in 2022 and 2023 in <a href="#essay-2-figure-2" data-cw2-open-figure>Figure 2</a>.</p>
+
+<figure class="cw2-figure" id="essay-2-figure-2">
   <figcaption><strong>&lt;Figure 02&gt;</strong> <em>Increase in Parking Violation Reports between 2022 and 2023</em></figcaption>
   <img src="/images/cw2/essay-2-figure-2.png" alt="Increase in Parking Violation Reports between 2022 and 2023 — 2022: 94,181; 2023: 141,031." loading="lazy">
   <p class="cw2-figure__note">Scooter parking reports rose by nearly half in one year. The figures count reports, including complaints from people who were not injured. <a href="https://view.asiae.co.kr/en/article/2024041817251735049">Source: <em>The Asia Business Daily</em> (2024)</a>.</p>
@@ -76,21 +82,11 @@ cw2_media:
 
 <p>A recent study also points out that Seoul’s complaint-based towing process is mainly reactive. In other words, the city usually acts after someone reports a problem, which means there can be a delay before the obstruction is addressed (<a href="https://www.jkst.or.kr/articles/article/mVM2/">Journal of Korean Society of Transportation, 2026</a>). This delay matters since a shared bicycle may block a sidewalk for hours before collected, and during that time a pedestrian could be a victim.</p>
 
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-scooters-pole.jpg" alt="Electric scooters left beside a pole on a promenade." loading="lazy">
-  <p class="cw2-figure__note">Electric scooters by a pole. This part looks at fines and towing for devices parked in the wrong place. <a href="https://www.pexels.com/photo/electric-scooters-by-pole-on-promenade-15148536/">Photo: Pexels</a></p>
-</figure>
-
 <h2 id="3-the-need-for-post-damage-compensation-and-related-procedures">3. The Need for Post-Damage Compensation and Related Procedures</h2>
 
 <p>Because prevention has not fully solved the problem, Korea needs a stronger system for dealing with harm after it occurs. This does not mean that fines and towing are useless. They should remain important.</p>
 
 <p>On the other hand, a fair policy needs to protect those who accidentally were damaged by an illegally-parked shared bicycle or scooter. The procedures for post-damage compensation needs to be simple, based on evidence and to be used by everyone.</p>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-scooter-helmet.jpg" alt="A rental scooter and a helmet on a sidewalk." loading="lazy">
-  <p class="cw2-figure__note">A scooter on a sidewalk. Prevention has not fully solved the problem, so this part is about what happens after the harm. <a href="https://www.pexels.com/photo/scooter-and-helmet-on-sidewalk-15780914/">Photo: Pexels</a></p>
-</figure>
 
 <h2 id="31-procedure-for-medical-expenses">3.1. Procedure for Medical Expenses</h2>
 
@@ -116,15 +112,12 @@ cw2_media:
 
 <p>Even if the injury is minor, medical costs, time when the victim could not work and stress can be a large burden. Therefore, the process should be made simple so that ordinary citizens can actually request compensation.</p>
 
-<figure class="cw2-figure">
+<p class="cw2-reading-cue">Follow the proposed steps for claiming medical expenses in <a href="#essay-2-figure-3" data-cw2-open-figure>Figure 3</a>.</p>
+
+<figure class="cw2-figure" id="essay-2-figure-3">
   <figcaption><strong>&lt;Figure 03&gt;</strong> <em>Proposed Compensation Procedure for Medical Expense Compensation</em></figcaption>
   <img src="/images/cw2/essay-2-figure-3.png" alt="1. Document: Treatment, receipts, photos → 2. Report: App or service center → 3. Claim: Submit evidence and costs → 4. Investigate: Identify responsibility" loading="lazy">
   <p class="cw2-figure__note">The operator is the point of contact because it can connect evidence from the scene with the trip record.</p>
-</figure>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-crutches.jpg" alt="A leg in a medical boot next to a pair of crutches." loading="lazy">
-  <p class="cw2-figure__note">A medical boot and crutches. An injured person should keep all receipts and medical records. <a href="https://www.pexels.com/photo/human-with-broken-leg-with-orthopedic-crutches-4067795/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="32-procedure-for-work-related-losses">3.2. Procedure for Work-Related Losses</h2>
@@ -151,15 +144,12 @@ cw2_media:
 
 <p>Several factors can influence a dismissal, so the compensation range should also be limited to the loss clearly caused by the obstruction. For example, if there is a specific loss, such as a commission the worker did not receive, it would be easier to calculate than the total value of future employment. Through this, actual victims can be protected while exaggerated claims can also be reduced.</p>
 
-<figure class="cw2-figure">
+<p class="cw2-reading-cue">Follow the proposed steps for claiming work-related losses in <a href="#essay-2-figure-4" data-cw2-open-figure>Figure 4</a>.</p>
+
+<figure class="cw2-figure" id="essay-2-figure-4">
   <figcaption><strong>&lt;Figure 04&gt;</strong> <em>Proposed Compensation Procedure for Work-Related Losses</em></figcaption>
   <img src="/images/cw2/essay-2-figure-4.png" alt="1. Collect evidence: Photos, time records, messages → 2. Make a claim: Explain the blockage and delay → 3. Independent review: Check causation and proven loss" loading="lazy">
   <p class="cw2-figure__note">Independent review checks the connection between an obstruction, the delay and the documented financial loss.</p>
-</figure>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-seoul-alley.jpg" alt="A narrow alley in Seoul." loading="lazy">
-  <p class="cw2-figure__note">A narrow alley in Seoul. In the example, a shared bicycle blocks an alley and the worker becomes late. <a href="https://www.pexels.com/photo/picturesque-alleyway-scene-in-seoul-south-korea-31680696/">Photo: Pexels</a></p>
 </figure>
 
 <h2 id="4-conclusion">4. Conclusion</h2>
@@ -173,11 +163,6 @@ cw2_media:
 <p>For work-related losses, whether compensation should be given must be judged after checking the connection between the illegally parked device, the delay and the financial loss through evidence.</p>
 
 <p>In future research, it is necessary to check how often these devices cause injuries to pedestrians and what kinds of injuries happen most often. It should also examine whether requiring operating companies to have insurance can make compensation simpler, and whether accident reports through apps and return photos can be used as reliable evidence. This research can help prepare a system that goes further than moving abandoned devices and protects the people who use the same sidewalks every day.</p>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-seoul-pedestrians.jpg" alt="Pedestrians walking along a street in Seoul." loading="lazy">
-  <p class="cw2-figure__note">Pedestrians in Seoul. This problem is connected to daily life. <a href="https://www.pexels.com/photo/pedestrians-walking-on-the-streets-of-seoul-south-korea-19271586/">Photo: Pexels</a></p>
-</figure>
 
 <h2 id="references">References</h2>
 
@@ -196,8 +181,3 @@ cw2_media:
 <p id="note-1"><a href="#note-ref-1">[1]</a> In this essay, shared bicycles and scooters refer to conventional bicycles, electric bicycles, and electric scooters that users can rent through dedicated applications.</p>
 
 <p id="note-2"><a href="#note-ref-2">[2]</a> Other cities such as Daejeon and Suwon have used similar methods. They have designated parking zones, required users to take photos after parking, and increased the number of workers who collect shared bicycles and electric scooters placed in undesignated zones.</p>
-
-<figure class="cw2-figure cw2-photo">
-  <img src="/images/cw2/photo-books.jpg" alt="Books and magazines stacked together." loading="lazy">
-  <p class="cw2-figure__note">Books and magazines, for the list of sources used in this essay. <a href="https://www.pexels.com/photo/photo-of-books-stacked-together-3747565/">Photo: Pexels</a></p>
-</figure>

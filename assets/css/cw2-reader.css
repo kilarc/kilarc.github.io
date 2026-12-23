@@ -96,10 +96,6 @@
   grid-area: 1 / 1;
 }
 
-.cw2-reader__body--media-open .cw2-reader__text {
-  display: none;
-}
-
 .page__content .cw2-reader__text p,
 .page__content .cw2-reader__text li {
   margin-block-end: 0.65em;
@@ -116,7 +112,7 @@
 }
 
 .cw2-reader__media {
-  grid-area: 1 / 1;
+  grid-area: 2 / 1;
   justify-self: start;
   z-index: 1;
   width: 100%;
@@ -126,6 +122,28 @@
   border: 1px solid var(--global-border-color);
   border-radius: 0.55rem;
   box-shadow: 0 0.28rem 0.9rem rgba(0, 0, 0, 0.09);
+}
+
+.cw2-reader__media:not(.cw2-reader__media--left) {
+  margin-block-start: 0.85rem;
+}
+
+.cw2-reading-cue {
+  padding-inline-start: 0.6rem;
+  border-inline-start: 2px solid var(--global-border-color);
+  font-size: 0.9em;
+}
+
+.cw2-video-expand {
+  margin-block: 0 0.5rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--global-border-color);
+  border-radius: 0.35rem;
+  color: var(--global-link-color);
+  background: var(--global-bg-color);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
 }
 
 .cw2-reader .cw2-reader__media > figure {
@@ -164,7 +182,7 @@
   color: var(--global-text-color-light);
 }
 
-.cw2-image-dialog {
+.cw2-media-dialog {
   position: fixed;
   inset: 0;
   width: max-content;
@@ -178,17 +196,25 @@
   background: var(--global-bg-color);
 }
 
-.cw2-image-dialog::backdrop {
+.cw2-media-dialog::backdrop {
   background: rgba(0, 0, 0, 0.76);
 }
 
-.cw2-image-dialog form {
+.cw2-media-dialog form {
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
   margin: 0 0 0.5rem;
 }
 
-.cw2-image-dialog img {
+.cw2-media-dialog form button {
+  flex-shrink: 0;
+  min-width: 2.4rem;
+  min-height: 2.4rem;
+}
+
+.cw2-media-dialog img {
   display: block;
   width: auto;
   height: auto;
@@ -196,6 +222,24 @@
   max-height: calc(94dvh - 4rem);
   margin: 0 auto;
   object-fit: contain;
+}
+
+.cw2-media-dialog--video {
+  width: min(94vw, 76rem, calc((94dvh - 7rem) * 16 / 9));
+}
+
+.cw2-media-dialog__video iframe,
+.cw2-media-dialog__video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.cw2-media-dialog__credit {
+  display: inline-block;
+  margin-block-start: 0.5rem;
+  font-size: 0.82rem;
 }
 
 .cw2-reader__media--left {

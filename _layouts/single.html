@@ -79,9 +79,14 @@ layout: default
                     <button type="button" data-cw2-step="1">Next <span aria-hidden="true">→</span></button>
                   </nav>
                   <div class="cw2-reader__source">{{ content }}</div>
-                  <dialog class="cw2-image-dialog" aria-label="Expanded image">
-                    <form method="dialog"><button type="submit" autofocus>Close</button></form>
-                    <img alt="">
+                  <dialog class="cw2-media-dialog" aria-labelledby="cw2-media-dialog-title">
+                    <form method="dialog">
+                      <strong id="cw2-media-dialog-title"></strong>
+                      <button type="submit" autofocus aria-label="Close media">×</button>
+                    </form>
+                    <img alt="" hidden>
+                    <div class="cw2-media-dialog__video" hidden></div>
+                    <a class="cw2-media-dialog__credit" target="_blank" rel="noopener" hidden></a>
                   </dialog>
                 </div>
                 <script defer src="{{ '/assets/js/cw2-reader.js' | relative_url }}?v={{ cw2_reader_version }}"></script>
@@ -143,7 +148,9 @@ layout: default
 
       {% if page.share %}{% include social-share.html %}{% endif %}
 
-      {% include post_pagination.html %}
+      {% unless portfolio_group %}
+        {% include post_pagination.html %}
+      {% endunless %}
     </div>
 
     {% if site.comments.provider and page.comments %}
